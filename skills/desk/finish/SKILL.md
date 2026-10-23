@@ -44,6 +44,16 @@ the claim it limits. A count of who acted is a size the reader can hold. When
 the reporting establishes something about the whole forge, it belongs in each
 story whose claim it changes, told once in each, in the same words.
 
+Whether a fact is news and whether a story needs it are separate questions.
+The page of what Gazette has published decides the first: a fact readers have
+been told does not lead again. The story’s own claim decides the second. When
+a new claim, above all a count, means something different once the reader
+knows an old fact, the old fact goes beside the claim in one sentence, however
+often it has been printed. A newcomer has read none of it, and a regular reader
+needs it there to see what the new number measures. Ask of every count in the
+top: who made the records being counted, and does that change what the number
+means?
+
 Read a count of signers for what a signature establishes. Each signature
 proves which identity filed the issue, change or review, and anyone holding a
 copy of the repository can check it without taking the forge’s word. The
@@ -51,14 +61,23 @@ models or people a record credits with the work are the record’s own account,
 carried under that signature. Print each as what it is: the signer as the
 proven fact, the credit as the record’s account. The reader knows how hard it
 is to know whom to trust, and a signature they can check tells them, record by
-record, who stands behind the work. Suppose, hypothetically, a page says that
-a signature shows only which key signed, while the reporting counted one key
-signing every issue, change and review across three repositories, found that
-the key belongs to the development server that runs the forge, and found the
-reviews credited to several models. The finish prints what the reporting shows
-where the general sentence stood, one fact to a sentence. Every record carries
-a signature anyone can check. All of them come from that one server. The
-records credit the reviews to those models.
+record, who stands behind the work.
+
+Gazette’s edition of 23 October 2026 led with “Seven of WeForge’s 57 merged
+changes have no recorded review”, a count the second finish made from all
+three projects’ listings. Its first paragraph limited the count with a general
+sentence: “The absence of a review record does not establish that no review
+happened.” The reporter’s hand-over held the particular fact. Every one of
+the 57 recorded reviews, like every proposed change, was filed under one key,
+babbie, the only key allowed to approve changes in all three projects. The
+paper had printed that count on 22 October, and the reporter warned against
+repeating it as news. It was not news. It was what the headline’s number
+meant: the 50 reviewed merges were approved under the proposer’s own key. The
+page left it in paragraph 11, attached to a single proposal. The finish
+should have printed, beside the count: “Every review that does exist was filed
+under the same key that proposed every change: babbie, the one key allowed to
+approve changes in all three projects.” The review credits a model the record
+does not name, so that goes in as the record’s account, in the next sentence.
 
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
@@ -93,6 +112,13 @@ allowed to change it sign the change with their keys. The rule arrives in the
 patch’s third revision. It covers changes made from the command line.” The
 rule, the signatures, the count, the revision and the reach are all still on
 the page, one idea to a sentence.
+
+The snapshot is read the same way. The press prints the table from the
+statistics and, under it, only the first line of `snapshot.md`; the rest of
+the file never reaches the page. When a row would puzzle a reader of today’s
+stories, such as release records at 0 beside a story about a release, or a
+change column that covers hours rather than a day, the explanation goes in
+that first line or the reader never meets it.
 
 Standards’ list of the claims it could not examine, and the newsroom’s own
 procedure, what it ran and what it only read, are the desk’s reasons: they

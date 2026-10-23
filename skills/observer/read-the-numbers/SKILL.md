@@ -20,9 +20,27 @@ what they intend takes reporting. A quiet total can also hide a consequential
 release. Read the entries behind it.
 
 Say what moved in the first line of `snapshot.md`, in the unit the statistics
-count. Record the captures behind the comparison. Keep comparisons and
-promising leads in `notebook.md`, and offer a discovery that deserves its own
-account in the budget.
+count. That line is the only sentence of the file the reader meets: the press
+prints the table, the first line under it and its own source and date, and
+nothing else. So the first line also carries what the table alone would
+mislead about. Check the span between the two readings, since the table heads
+its change column with the previous edition’s date whatever the span was. Set
+each row beside the day’s likely stories, and when a row seems to contradict
+one, say in the same line what that row counts. Keep the line to one or two
+short sentences. Record the captures behind the comparison below it, and keep
+comparisons and promising leads in `notebook.md`. Offer a discovery that
+deserves its own account in the budget.
+
+Gazette’s first two editions printed “Release records 0” beside stories about
+WeForge’s client release and its registration service’s releases. On
+23 October the change column read “+0” under “Change since October 22, 2026”,
+though the two readings were nine hours and thirteen minutes apart. The
+explanation was in `snapshot.md`, but in the paragraph below the first line,
+and the reader got only “… are unchanged since the previous capture.” A first
+line that does the whole job: “Nothing moved in the nine hours between
+WeForge’s two October 22 readings. ‘Release records’ counts files attached to
+the network; WeForge’s client and services ship as tagged versions, which it
+does not count.”
 
 Suppose, hypothetically, the release total rises from twelve to thirteen while
 the repository total stays at eight. WeForge’s release total counts the
