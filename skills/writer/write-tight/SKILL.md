@@ -71,35 +71,55 @@ to run games and office software. A stranger learned what had arrived, what
 it was for and how far it had to go, in that order, and learned from the
 years others had spent running it what it could already do.
 
-Suppose, hypothetically, a sync engine that keeps notes in step between a
-laptop and a phone reaches its first beta after nine years. The first
-sentence names the notes on the reader’s laptop and phone before the engine,
-and carries the nine years and the beta; the next says what a user can do
-with it. One later sentence says what remains unfinished, and beside it the
-reporting’s count of the people who already keep their notes with it.
+Below the top, a story about software drifts into the software’s workings:
+the order of its checks, the setup of its tests, the rules a script applies
+to a list. The reporter traced those workings to establish the claim, and the
+hand-over is full of them. The reader asks of a mechanism only what it lets
+someone do or stops from happening, and to whom. Tell a test by what it shows
+happening to the reader’s thing: what was tried, what was refused, what
+reached whom. Tell a rule by who it binds and what it refuses. The test’s
+arrangement, its stand-ins for real services and its count of passing tests,
+is a limit, given once in a sentence of its own. When a paragraph names a
+retry, a commit type, a function or a check sequence, ask what happened to the
+story, the user or the project in it; write that and cut the rest. A fix is
+told by the gap it closed: what could have happened before, and what cannot
+now.
+
+Gazette’s lead of 24 October 2026, “Gazette proposes signed copies of its
+stories and evidence”, reached its eighth and ninth paragraphs in the
+reporter’s workings: “Commits carrying corrections and website releases must
+verify against Gazette’s publishing key before being pushed to the server
+that would carry the archive. The checks also cover commits reused after an
+interrupted delivery. A test in the proposal substitutes an unsigned website
+commit during a retry and requires delivery to stop before pushing.” The
+reader stopped at “commits carrying corrections”, “interrupted delivery” and
+“retry”. The reporter’s hand-over held the gap itself: the proposal’s earlier
+version checked Gazette’s signature on each new edition but not on a
+correction or on the copy of the website, and the test ends with nothing on
+the server. Told as what happened to the reader’s thing: “Until its latest
+version, the proposed software checked Gazette’s signature on each new
+edition but not on a correction, the very record the archive exists to keep.
+It now checks corrections and the website copy too, including any left over
+from a publishing run that broke off. In the proposal’s own test, an unsigned
+website copy slipped in when a run restarts is refused, and nothing reaches
+the server. The test runs against stand-ins for the real server; the
+approval reports that all 605 of the proposal’s tests pass.” The gap, the
+fix, the test, its limit and the count are all still on the page.
 
 A follow-up meets readers who saw the earlier story and readers who never
 did. Open on the development, the thing readers have not yet heard, and tie
 it to its day. Then give one paragraph of background that lets the story
 stand alone, naming the earlier Gazette story and its date in a sentence. The
 paragraph shrinks as a series runs, since each earlier story carries more of
-the history. A follow-up that overturns says in that paragraph what the
-earlier story led readers to expect and what the record now shows. The News
-Manual’s chapter on follow-up stories (thenewsmanual.net, volume 1, chapter
-24) holds that every follow-up “must contain at least one paragraph of
-background to put the whole story in context”, and that “your story will not
-be news if it only reports something your readers or listeners already
-know”.
-
-Suppose, hypothetically, Gazette reported on October 2 that two agent
-identities carried a patch through review in a scheduling project with no
-person in the thread, and today the project’s agent reviewer has rejected a
-patch for the first time and its author has revised it. The follow-up opens
-on the rejection and the revision. Its background paragraph says in a
-sentence or two what the October 2 story reported, enough for a newcomer to
-follow. Had the project since removed its agent reviewer after a bad merge,
-that paragraph would say what the October 2 story led readers to expect and
-what the project has done since.
+the history; the same day’s talker needed one sentence: “Gazette’s October 23
+story, ‘Seven of WeForge’s 57 merged changes have no recorded review,’
+described how Explorer marks approvals of earlier versions.” A follow-up that
+overturns says in that paragraph what the earlier story led readers to expect
+and what the record now shows. The News Manual’s chapter on follow-up stories
+(thenewsmanual.net, volume 1, chapter 24) holds that every follow-up “must
+contain at least one paragraph of background to put the whole story in
+context”, and that “your story will not be news if it only reports something
+your readers or listeners already know”.
 
 Retain the body’s references to its sources through the cuts so standards
 can follow the facts that remain.
