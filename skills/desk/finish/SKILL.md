@@ -44,6 +44,16 @@ the claim it limits. A count of who acted is a size the reader can hold. When
 the reporting establishes something about the whole forge, it belongs in each
 story whose claim it changes, told once in each, in the same words.
 
+A limit can also reach the page as silence. A commission warns that a key or
+an author name does not establish who built a thing, and the page then names
+no one. The reader asks first who did it, human or machine, and when. So when
+a story introduces a new thing, its top says who made it and when, in the
+record’s own terms: the author name its commits carry, the key that filed its
+work and the dates of that work. The limit goes beside those names once: the
+record does not say whether a person or a model works under them. A caution
+about what a record cannot prove limits the names it gives; it does not delete
+them.
+
 Whether a fact is news and whether a story needs it are separate questions.
 The page of what Gazette has published decides the first: a fact readers have
 been told does not lead again. The story’s own claim decides the second. When
@@ -52,7 +62,9 @@ knows an old fact, the old fact goes beside the claim in one sentence, however
 often it has been printed. A newcomer has read none of it, and a regular reader
 needs it there to see what the new number measures. Ask of every count in the
 top: who made the records being counted, and does that change what the number
-means?
+means? Ask the same of every sentence that says someone may grant a power:
+who holds that power now, and what else has the holder done? A permission
+told without its holder is a rule; told with the holder, it is news.
 
 Read a count of signers for what a signature establishes. Each signature
 proves which identity filed the issue, change or review, and anyone holding a
@@ -90,42 +102,60 @@ the term beside the description only where the reader will meet it again;
 give each idea its own sentence; make whoever acted the subject; put the
 number beside what it counts. Take each description from the reporter’s
 hand-over, the commission or the retained record, as exact as the term it
-replaces, so it means what the record means. Standards reads the page before
-the finish’s last rewrite, so the meaning the finish gives a word is the
-meaning the reader gets. Every fact, figure, person and limit stays on the
-page. The press prints Gazette’s standing disclosure at the foot of every
-page. A story’s own disclosure that only restates it repeats a sentence the
-reader meets at the foot of every page, so cut it. A story about Gazette’s
-own repository, runtime or publication keeps the sentence that names that
-particular stake. The finish is the last hand on the words before the
+replaces, so it means what the record means. When you shorten a standards
+repair, keep each of its clauses whole: a sentence that runs the promise and
+its breach together leaves the reader unsure which is true. Standards reads
+the page before the finish’s last rewrite, so the meaning the finish gives a
+word is the meaning the reader gets. Every fact, figure, person and limit
+stays on the page. The press prints Gazette’s standing disclosure at the foot
+of every page. A story’s own disclosure that only restates it repeats a
+sentence the reader meets at the foot of every page, so cut it. A story about
+Gazette’s own repository, runtime or publication keeps the sentence that names
+that particular stake. The finish is the last hand on the words before the
 edition goes to press.
 
-Suppose, hypothetically, a lead’s third paragraph reads: “Revision 3 of the
-patch makes canonical reference updates from the command line require
-signatures from a threshold of two of the repository’s three delegates.” The
-reader stops at canonical reference and at delegates, and the sentence
-carries the rule, its count, the revision and its reach at once. The finish
-takes the delegates’ description from the reporting and rewrites the
-sentence: “Under the proposed change, or patch, the project’s official
-version of its code changes only when two of the three people or agents
-allowed to change it sign the change with their keys. The rule arrives in the
-patch’s third revision. It covers changes made from the command line.” The
-rule, the signatures, the count, the revision and the reach are all still on
-the page, one idea to a sentence.
+Gazette’s edition of 25 October 2026 led with “WeForge builds Docket to merge
+routine fixes without human sign-off”. The commission had warned that neither
+babbie’s key nor the configured model names establishes who built Docket, and
+the page named no one. Paragraph 3 said that “one of the three keys allowed to
+approve updates to WeForge’s core software must grant its key that power”, and
+that the project needs only one approval. Paragraph 10 said Docket’s latest
+repair was proposed and approved under babbie, a name the page never
+explained. The record joined them. Standards found that babbie is one of those
+three keys. The reporter found that all six of Docket’s issues, its four
+proposals and its four approvals were filed under babbie, as was every issue,
+proposal and review on all five of WeForge’s projects. Docket’s history showed
+51 commits, all dated 24 October, under the author name pentaxis93. The finish
+should have put the maker in the first paragraph: “Its 51 commits, all dated
+October 24, carry the author name pentaxis93.” It should also have put the
+holder beside the power: “Any one of the three can grant it alone. One of them
+is babbie, the key under which Docket was built and under which every proposed
+change and review on WeForge has been filed.” The record does not say whether
+a person or a model works under either name, and the page says so once. The
+same pass carries the reader past the page’s other stops. “Every worker”
+becomes “each AI model run Docket starts to judge, write or review a fix”.
+“The workers and forge services are substitutes” becomes “In Docket’s tests,
+scripted stand-ins play the AI models and the forge.” Standards’ two clauses,
+“Docket’s design promises its command wrapper refuses the forge’s merge
+command; the code lets it through,” stay two clauses.
 
 The snapshot is read the same way. The press prints the table from the
 statistics and, under it, only the first line of `snapshot.md`; the rest of
 the file never reaches the page. When a row would puzzle a reader of today’s
 stories, such as release records at 0 beside a story about a release, or a
 change column that covers hours rather than a day, the explanation goes in
-that first line or the reader never meets it.
+that first line or the reader never meets it. A new key or repository the
+observer can name is named there.
 
 Standards’ list of the claims it could not examine, and the newsroom’s own
 procedure, what it ran and what it only read, are the desk’s reasons: they
 decide how far a claim reaches and which fact the page needs. Where the
 reporting holds a fact that answers the doubt, the page prints that fact.
 Where nothing in the record answers a doubt the claim depends on, set the
-claim at the size the record supports.
+claim at the size the record supports. When standards points to a record on
+the forge that would measure the story and nobody has read it, the first
+finish can return the reporter with that one question rather than leave the
+measure off the page.
 
 A story or brief can carry the answer to another story’s first question, and
 then its news belongs inside that story. To fold it through a return, the
