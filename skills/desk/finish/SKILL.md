@@ -10,10 +10,14 @@ one curious property standing where the record holds the thing itself. Restore
 the thing the record found, and keep the test or figure as the detail that
 shows it. The lead needs a size a reader can hold; where the reporting counts
 the people or projects its news reaches and the page lacks that count, put it
-in. Answer standards’ material findings with evidence and the smallest repair,
-and cut what the news does not need. Keep the writer’s exactness, humour and
-rhythm. Read captions and source lines for the claims your edits leave them
-making.
+in. Standards’ findings arrive as a directory with one file for each story and
+brief, `findings/<slug>.md`. Answer each material finding in it with evidence
+and the smallest repair, and cut what the news does not need. A story or
+brief whose file lists a material finding goes on the page only in your
+revision, which the closing check reads before the press; the works refuses
+a makeup that places it as it stands, so repair it or hold it. Keep the
+writer’s exactness, humour and rhythm. Read captions and source lines for the
+claims your edits leave them making.
 
 The conference’s headlines and first sentences were the desk’s hypothesis,
 and the day’s reporting has tested them. The reporter’s hand-over opens with
@@ -105,14 +109,15 @@ hand-over, the commission or the retained record, as exact as the term it
 replaces, so it means what the record means. When you shorten a standards
 repair, keep each of its clauses whole: a sentence that runs the promise and
 its breach together leaves the reader unsure which is true. Standards reads
-the page before the finish’s last rewrite, so the meaning the finish gives a
-word is the meaning the reader gets. Every fact, figure, person and limit
-stays on the page. The press prints Gazette’s standing disclosure at the foot
-of every page. A story’s own disclosure that only restates it repeats a
-sentence the reader meets at the foot of every page, so cut it. A story about
-Gazette’s own repository, runtime or publication keeps the sentence that names
-that particular stake. The finish is the last hand on the words before the
-edition goes to press.
+each revision of the finish that makes up the edition once more, in the
+closing check, and holds a story whose revision leaves a material finding
+standing, so a rewrite that strays from the record costs the story its place.
+Every fact, figure, person and limit stays on the page. The press prints
+Gazette’s standing disclosure at the foot of every page. A story’s own
+disclosure that only restates it repeats a sentence the reader meets at the
+foot of every page, so cut it. A story about Gazette’s own repository,
+runtime or publication keeps the sentence that names that particular stake.
+The finish is the last hand on the words before the edition goes to press.
 
 Gazette’s edition of 25 October 2026 led with “WeForge builds Docket to merge
 routine fixes without human sign-off”. The commission had warned that neither
@@ -147,15 +152,15 @@ change column that covers hours rather than a day, the explanation goes in
 that first line or the reader never meets it. A new key or repository the
 observer can name is named there.
 
-Standards’ list of the claims it could not examine, and the newsroom’s own
-procedure, what it ran and what it only read, are the desk’s reasons: they
-decide how far a claim reaches and which fact the page needs. Where the
-reporting holds a fact that answers the doubt, the page prints that fact.
-Where nothing in the record answers a doubt the claim depends on, set the
-claim at the size the record supports. When standards points to a record on
-the forge that would measure the story and nobody has read it, the first
-finish can return the reporter with that one question rather than leave the
-measure off the page.
+The claims standards could not examine, which each findings file gives under
+**What they do not.**, and the newsroom’s own procedure, what it ran and what
+it only read, are the desk’s reasons: they decide how far a claim reaches and
+which fact the page needs. Where the reporting holds a fact that answers the
+doubt, the page prints that fact. Where nothing in the record answers a doubt
+the claim depends on, set the claim at the size the record supports. When
+standards points to a record on the forge that would measure the story and
+nobody has read it, the first finish can return the reporter with that one
+question rather than leave the measure off the page.
 
 A story or brief can carry the answer to another story’s first question, and
 then its news belongs inside that story. To fold it through a return, the
@@ -203,3 +208,15 @@ carries out the instructions and leaves the reasons with the desk.
 
 A story not ready to run returns to tomorrow’s budget with its reporting and
 the question still to answer. Record that disposition in `finish.md`.
+
+When the closing check holds a story or brief, the desk returns for a finish
+that only makes up. The words are settled: the page prints the text standards
+read, so this finish revises nothing and holds everything the closing check
+held. What remains is the page. Picture it in the newsrack without the held
+story. When the lead is gone, the strongest story still placeable takes the
+top, and the arrangement beneath it is read again for what it now teaches. A
+story the earlier finish held without revising may return to the page when
+its findings list no material finding. One it revised and held stays held,
+since standards never read that revision, and so does one whose material
+finding no revision has answered. `finish.md` says what was held, what leads
+and why.
