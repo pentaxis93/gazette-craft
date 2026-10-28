@@ -20,19 +20,29 @@ works, who has it, what happened when someone tried it. That entry belongs
 inside the story whose question it answers, and the conference commissions
 one story that carries both. Give the top news the lead, and give that news a
 size: how many, whose, how far it reaches. The Firefox cover below sizes with
-one figure the contest a release entered, and the file-sync case sizes a
-release by its users. A quiet day’s best true news is on the forge. When no
-entry reports an event, the lead is the introduction the most readers would
-want, sized by what its subject does and how far it reaches, and the world’s
-reporting on the budget is the measure the desk can set it against. The world
-never runs as a story or a brief of its own, anywhere on the page, and every
-headline names the forge’s thing.
+one figure the contest a release entered. A quiet day’s best true news is on
+the forge. When no entry reports an event, the lead is the introduction the
+most readers would want, sized by what its subject does and how far it
+reaches, and the world’s reporting on the budget is the measure the desk can
+set it against. The world never runs as a story or a brief of its own,
+anywhere on the page, and every headline names the forge’s thing.
+
+A shared origin is not a reason to fold. Two changes filed under the same
+parent issue, merged the same night or signed by the same key are two stories
+with a common source, and a reader meets each by what it does. Before folding,
+write the first question a reader would ask of the receiving story, and ask
+whether the companion’s news answers it. If it does not, the companion keeps a
+place of its own, and the outside report that measures it goes with it. A
+folded companion lengthens the lead and pulls the reader’s attention away from
+its news. Left separate, the same companion is often the day’s talker.
 
 Give the talker a discovery people will talk about, something fun or
 interesting, or the story that most strongly competed for the lead. The talker
 carries its subject as fully as the lead carries its own, and the curious
-detail is how a stranger meets that subject. Choose briefs for the other news
-worth telling.
+detail is how a stranger meets that subject. A sound design explained step by
+step is a brief, however well reported. When the conference names a strongest
+alternative lead, that story is the first candidate for the talker. Choose
+briefs for the other news worth telling.
 
 Peter Prichard’s *The Making of McPaper* (1987, p. 6) records Nancy Woodhull’s
 launch-night judgment: “More readers will want to know about Princess Grace
@@ -59,11 +69,25 @@ Microsoft’s Internet Explorer. The third found him “up until 5 a.m. Tuesday
 watching a surge in download requests” for the browser he helped create, and
 the fifth sized the contest: since 1999 Explorer had held 95% of the browser
 market. A stranger met a person to follow, and the size of what he faced,
-before a word about the browser’s features. Suppose, hypothetically, a
-file-sync tool reaches 1.0, and the budget holds its maintainer’s post from
-release night and the count of people who ran its preview builds. Weigh that
-person and that number against the day’s other contenders; a release that
-carries them can earn the lead.
+before a word about the browser’s features.
+
+Gazette’s edition of 28 October 2026 led with “Four public WeForge projects
+send coding agents to a private decision repository”. The budget offered a
+second entry from the same night: Docket, WeForge’s proposed overnight fixer,
+would now leave alone any issue labelled as part of another project’s work,
+even one it cannot read. The conference called that “the strongest alternative
+lead framing” and folded it into the lead because “the records identify the
+same parent decision.” A reader of the lead asks first why the rules went
+private and whether an outsider can still read or change them. Docket’s label
+answers neither. On the page it took paragraphs 6 to 9. The lead’s outside
+measure was an October 22 preprint on agents doing one another’s work while
+bypassing review. It closed the story attached to the label, not to the private
+repository. The talker went to a careful test of interrupted commands that no
+reader would repeat. The page wanted two stories. The lead should have covered
+the private rulebook in five paragraphs. The talker should have been “WeForge’s
+proposed overnight fixer is told to leave other projects’ work alone”, opening
+on the label rule, with its limit beside it: a label added after the night’s
+run begins does not stop the work. The preprint was its measure.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead and the talker, in the words you would use at dinner: what happened,
