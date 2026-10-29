@@ -1,0 +1,5 @@
+{
+  "name": "gazette",
+  "description": "The craft of Gazette's newsroom: the charter, the reader page and what each role reads before it judges.",
+  "skills": ["./skills"]
+}

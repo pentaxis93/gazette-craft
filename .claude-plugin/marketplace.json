@@ -1,0 +1,7 @@
+{
+  "name": "gazette",
+  "owner": {"name": "Gazette"},
+  "plugins": [
+    {"name": "gazette", "source": "./"}
+  ]
+}
