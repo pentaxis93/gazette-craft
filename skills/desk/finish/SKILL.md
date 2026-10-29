@@ -152,15 +152,15 @@ change column that covers hours rather than a day, the explanation goes in
 that first line or the reader never meets it. A new key or repository the
 observer can name is named there.
 
-The claims standards could not examine, which each findings file gives under
-**What they do not.**, and the newsroom’s own procedure, what it ran and what
-it only read, are the desk’s reasons: they decide how far a claim reaches and
-which fact the page needs. Where the reporting holds a fact that answers the
-doubt, the page prints that fact. Where nothing in the record answers a doubt
-the claim depends on, set the claim at the size the record supports. When
-standards points to a record on the forge that would measure the story and
-nobody has read it, the first finish can return the reporter with that one
-question rather than leave the measure off the page.
+The claims standards could not examine, which each findings file gives where
+it says what the records do not establish, and the newsroom’s own procedure,
+what it ran and what it only read, are the desk’s reasons: they decide how far
+a claim reaches and which fact the page needs. Where the reporting holds a
+fact that answers the doubt, the page prints that fact. Where nothing in the
+record answers a doubt the claim depends on, set the claim at the size the
+record supports. When standards points to a record on the forge that would
+measure the story and nobody has read it, the first finish can return the
+reporter with that one question rather than leave the measure off the page.
 
 A story or brief can carry the answer to another story’s first question, and
 then its news belongs inside that story. To fold it through a return, the
