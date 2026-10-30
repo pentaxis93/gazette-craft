@@ -45,9 +45,20 @@ Give the talker a discovery people will talk about, something fun or
 interesting, or the story that most strongly competed for the lead. The talker
 carries its subject as fully as the lead carries its own, and the curious
 detail is how a stranger meets that subject. A sound design explained step by
-step is a brief, however well reported. When the conference names a strongest
-alternative lead, that story is the first candidate for the talker. Choose
-briefs for the other news worth telling.
+step is a brief, however well reported.
+
+Rank the contenders by what is left of each once its own limits are taken
+away. A leak, a deletion that failed or a copy that survived sounds large
+because of its kind, and its reporting often removes the consequence: nobody
+reached the copy, nothing was disclosed beyond a name, the claim rests on an
+account whose author could not look. Write for each contender the sentence a
+stranger would repeat after those limits are applied, and compare those
+sentences, not the categories. A story whose limits leave it small is a
+brief, however alarming its kind. A plainer discovery that keeps its whole
+meaning, such as a rule agents never saw or a promise the record shows unkept,
+can be the stronger story. The contender whose sentence is strongest once its
+limits are applied is the strongest alternative lead, and the first candidate
+for the talker. Choose briefs for the other news worth telling.
 
 Peter Prichard’s *The Making of McPaper* (1987, p. 6) records Nancy Woodhull’s
 launch-night judgment: “More readers will want to know about Princess Grace
@@ -93,6 +104,30 @@ the private rulebook in five paragraphs. The talker should have been “WeForge�
 proposed overnight fixer is told to leave other projects’ work alone”, opening
 on the label rule, with its limit beside it: a label added after the night’s
 run begins does not stop the work. The preprint was its measure.
+
+Gazette’s edition of 30 October 2026 ran as its talker “WeForge says public
+servers kept a reference to a private repository”. The conference named it
+the strongest alternative lead because “copying frustrates deletion”, and
+wrote its limits beside it: a report of retained copies, not an observed
+download. Once those limits were applied, little was left. Design documents
+had named a private repository as the source of their book citations. The
+session that wrote WeForge’s account could not reach the server it said kept
+the copies, and nobody was shown to have fetched them. The same budget held
+two entries the conference judged separately. WeForge’s October 29 decision
+on task names said its agents had missed a rule because it sat in a
+contributor guide they never read: they read their projects’ instructions and
+WeForge Method, and the rule moved into Method. The task-brief entry said
+Method is private and agents must load it before acting on any request. The
+conference called the naming discovery “the repeatable detail” and made it a
+brief; the task-brief story ran with its private dependency in paragraph 5.
+Together they answer the task-brief story’s first question, whether an
+outsider can start from a public brief. On the day WeForge made public issues
+the starting point for its work, it recorded that its agents do not read the
+guide it gives contributors, and it put the rule they had missed in
+instructions outsiders cannot read. With its limits applied, that story keeps
+its whole meaning. It was the talker: “WeForge’s agents never read the guide
+it gives contributors; the rule they missed now sits in a private playbook.”
+The citation story was a brief.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead and the talker, in the words you would use at dinner: what happened,
