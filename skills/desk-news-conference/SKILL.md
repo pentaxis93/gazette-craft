@@ -44,8 +44,10 @@ its news. Left separate, the same companion is often the day’s talker.
 Give the talker a discovery people will talk about, something fun or
 interesting, or the story that most strongly competed for the lead. The talker
 carries its subject as fully as the lead carries its own, and the curious
-detail is how a stranger meets that subject. A sound design explained step by
-step is a brief, however well reported.
+detail is how a stranger meets that subject. It is the page’s second reason to
+stop, so a talker about the lead’s own example spends that place on something
+the reader has just met. A sound design explained step by step is a brief,
+however well reported.
 
 Rank the contenders by what is left of each once its own limits are taken
 away. A leak, a deletion that failed or a copy that survived sounds large
@@ -59,6 +61,18 @@ meaning, such as a rule agents never saw or a promise the record shows unkept,
 can be the stronger story. The contender whose sentence is strongest once its
 limits are applied is the strongest alternative lead, and the first candidate
 for the talker. Choose briefs for the other news worth telling.
+
+The subtraction can take too much. A limit removes what the record does not
+show; it does not remove what the record shows about today. A plan, a design
+or an accepted rule for work not yet built is news for what it says about the
+present: what practice it replaces or judges, who does that now, on what
+evidence. Before writing such a contender’s sentence, ask those questions of
+the budget, the reporting and the other entries, which often hold the answer.
+Put the present in the sentence and the unbuilt part beside it as its limit.
+A sentence that is only the limit (“it has drawn up a way; it has not built
+it”) has measured the plan and missed its news. A plan that names nothing
+about today is a brief; one that shows what cannot be trusted today keeps its
+meaning while unbuilt.
 
 Peter Prichard’s *The Making of McPaper* (1987, p. 6) records Nancy Woodhull’s
 launch-night judgment: “More readers will want to know about Princess Grace
@@ -87,24 +101,6 @@ the fifth sized the contest: since 1999 Explorer had held 95% of the browser
 market. A stranger met a person to follow, and the size of what he faced,
 before a word about the browser’s features.
 
-Gazette’s edition of 28 October 2026 led with “Four public WeForge projects
-send coding agents to a private decision repository”. The budget offered a
-second entry from the same night: Docket, WeForge’s proposed overnight fixer,
-would now leave alone any issue labelled as part of another project’s work,
-even one it cannot read. The conference called that “the strongest alternative
-lead framing” and folded it into the lead because “the records identify the
-same parent decision.” A reader of the lead asks first why the rules went
-private and whether an outsider can still read or change them. Docket’s label
-answers neither. On the page it took paragraphs 6 to 9. The lead’s outside
-measure was an October 22 preprint on agents doing one another’s work while
-bypassing review. It closed the story attached to the label, not to the private
-repository. The talker went to a careful test of interrupted commands that no
-reader would repeat. The page wanted two stories. The lead should have covered
-the private rulebook in five paragraphs. The talker should have been “WeForge’s
-proposed overnight fixer is told to leave other projects’ work alone”, opening
-on the label rule, with its limit beside it: a label added after the night’s
-run begins does not stop the work. The preprint was its measure.
-
 Gazette’s edition of 30 October 2026 ran as its talker “WeForge says public
 servers kept a reference to a private repository”. The conference named it
 the strongest alternative lead because “copying frustrates deletion”, and
@@ -128,6 +124,31 @@ instructions outsiders cannot read. With its limits applied, that story keeps
 its whole meaning. It was the talker: “WeForge’s agents never read the guide
 it gives contributors; the rule they missed now sits in a private playbook.”
 The citation story was a brief.
+
+Gazette’s edition of 31 October 2026 led with WeForge’s first hosted website,
+the project directory of its builder, pentaxis93, and gave the talker to that
+same directory’s contents. The conference wrote the talker’s sentence after
+its limits, as the paragraph above asks: “WeForge’s builder has put a
+50-project map online, including names of projects the webpage leaves out.”
+That sentence was the verdict, and the reader had met the site a moment
+earlier in the lead. The same budget held WeForge’s accepted rule for whose
+test results its agents should trust: only a result signed by a designated
+testing key and naming the exact commit tested, because anyone can write a
+test record. The conference’s sentence for it was its limit: “WeForge has
+drawn up a way to identify trusted test results; it has not established a
+working merge gate.” It made the rule a brief. The budget had said what the
+rule judges: review summaries on WeForge carry test claims under babbie, the
+key that proposes the work. The lead’s reporter counted babbie behind all 106
+reviews on WeForge’s nine public projects, and the day’s own records showed
+two such reviews reporting 168 and 864 passing tests under the key that filed
+each proposal. The brief commission held that contrast and offered it “if
+space permits”; the brief dropped it. With the present put back, the sentence
+keeps its meaning while the tester is unbuilt: “Reviews on WeForge report
+tests passing under the key that proposed the change; WeForge has now written
+down whose results should count instead.” That was the talker, with the
+day’s outside measure beside it: Khan and Kumar’s estimate that 23.4% of
+code-editing episodes in 45 coding-agent sessions ended with no independent
+check after the last edit. The directory was a brief.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead and the talker, in the words you would use at dinner: what happened,
