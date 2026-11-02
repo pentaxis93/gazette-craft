@@ -38,7 +38,20 @@ are the record’s own account of who did the work. Report both, the signer as
 established and the names as attributed, and state the difference once,
 beside the account. Ask the same question of the whole beat: count who
 authored or signed every issue, patch and review in the listings you hold,
-because that count gives an undertaking its real size.
+because that count gives an undertaking its real size. When the forge adopts
+a tool from outside, the people who made that tool are part of who did it.
+Find them in the tool’s own project or its makers’ own accounts. The reader
+may already know the tool, or its predecessor, by its maker’s name, and that
+name is how they place what the forge has taken on.
+
+Read every plan for where the work will happen and who will be able to see
+it. A plan that moves records, decisions or evidence into a private home, or
+stops publishing a list outsiders can read, changes what the forge’s users
+and Gazette’s readers can check. That change is news about the subject. It
+is not a note about your sourcing, even though it will also limit what later
+reporting can follow. Set it beside what Gazette has told readers about that
+project’s openness, and hand it to the desk at the size the record gives it:
+planned or done, merged or not, and which records move.
 
 Time magazine had called Linux “volunteer-created”, and in LWN.net’s “Who
 wrote 2.6.20?”, posted 21 February 2007, Jonathan Corbet set the word
@@ -70,23 +83,28 @@ applications, but most won’t run because they need a filesystem or other
 gimmicks (like, uhm, fork and exec)”. A stranger learned that the GNU
 Project’s kernel, in development since 1990, had run its first program on a
 new foundation, and how little ran on it yet. The developer’s own record
-gave the milestone its size. Suppose, hypothetically, a password manager’s
-announcement calls it community-built and says its first browser extension
-fills in a login. Count the repository’s commits by author and employer,
-and read the maintainer’s later posts for the sites the extension handles
-today. The headline claims what that record establishes: the verb and its
-reach.
+gave the milestone its size.
+
+Gazette’s edition of 2 November 2026 led with WeForge’s first trial of Gas
+City, which it adopted so that a coordinating agent, not its human operator,
+would carry briefings between agent sessions. The reporter established the
+trial’s failures exactly. The reporter also retained Steve Yegge’s April 3
+essay, which calls Gas City the “successor” to his Gas Town and names its
+co-creators, but cited it only for the job tracker beneath it. The page then
+named no maker for Gas City. The trial brief in WeForge’s public job list
+said the coordination, with “the spec, plan and evidence”, would move into
+“the private Radicle repository weforge”, and that WeForge Commons would
+delete the tracked job-list files Gazette had read the day before. Readers
+had been told on October 28 that WeForge projects send their agents to a
+private decision repository, and on October 29 that WeForge opened its
+rulebook after Gazette’s report. The hand-over filed the move under future
+sourcing (“Keep this out of the short story”), and the page never mentioned
+it. The hand-over should have opened: “WeForge is trying Gas City, the
+successor to Steve Yegge’s Gas Town, to take over its operator’s briefings.
+The trial’s revised plan, still unmerged, puts that coordination and the
+trial’s verdict in a private repository and stops publishing the job list.”
 
 Record each source a finding rests on, so anyone can check the account
 against it, and in `reporting.md` connect each consequential finding to its
 sources. Keep the interview transcript as notes, with the sources it led you
 to distinct.
-
-Suppose, hypothetically, a database release promises easier upgrades. An
-interview points to a migration guide saying service can continue while data
-moves. Read the guide and release record to establish availability. Then
-read a hospital’s migration log: if it records staff booking appointments
-throughout the move, that result gives the headline its consequence. A
-successful restart establishes that the software runs; the migration log
-establishes what happened to the hospital’s work. Retain both the promise
-and the observed result so the desk can see the discovery.
