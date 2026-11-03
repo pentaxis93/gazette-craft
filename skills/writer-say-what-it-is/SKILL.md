@@ -31,13 +31,26 @@ what it counts together. Every fact, figure, person and limit the reporting
 established stays on the page; the words they are told in and the order they
 come in are what change.
 
+The hand-over’s summary sentences need the same reading as the record. The
+reporter writes them for the desk, after days inside the record, and they can
+carry the record’s own words for its parts, or the reporter’s language for a
+check (“under the tested settings”, “the route … give outsiders”), without
+either looking like jargon. A sentence that already reads like a finding is
+the easiest one to lift whole and the likeliest to stop the reader. Before you
+borrow a sentence from the hand-over, find the line in the record it
+paraphrases, ask what that line lets someone do or stops from happening, and
+to whom, and write that. The reporter’s sentence tells you which record line
+matters; the reader gets that line in their own words.
+
 Where the reader will meet the project’s term again, on the forge itself or in
 a later story, print it once beside the plain description: the description
 first and the term after it, in the sentence that needs it, after the news.
-From that sentence on, the reader has the term. The story you file tells
-every thing in these words, with each source reference beside the sentence it
-supports, so standards can follow the plain description to the record that
-holds the term.
+From that sentence on, the reader has the term, and not before it. A term used
+a paragraph ahead of its description stops the reader as surely as one never
+described, so read the finished order for each term’s first appearance.
+The story you file tells every thing in these words, with each source
+reference beside the sentence it supports, so standards can follow the plain
+description to the record that holds the term.
 
 John Markoff reported a computer “virus” for The New York Times News Service
 in “Computer Network Disrupted by ‘Virus’” (3 November 1988; the Times printed
@@ -61,17 +74,25 @@ Living Longer”. The measure became its meaning in the reader’s life. A
 sentence that names a thing by what it does for the reader makes the same
 move at the size of a word.
 
-Suppose, hypothetically, a scheduling tool’s permission rules say that a
-“steward” whose appointment has been withdrawn may still approve a schedule by
-citing the earlier appointment. Told in the record’s words, the sentence asks
-the reader to learn what a steward is, what withdrawing an appointment does
-and what citing one proves before they reach the news. Told in theirs, it says
-that someone whose power to approve the project’s schedules was taken away can
-still approve them, because the rule accepts the old appointment as proof. If
-the reader will meet the word again, the sentence that introduces the role
-prints it once: the people the project appoints to approve its schedules, or
-stewards. The rule, the withdrawn appointment and the approval all stay on the
-page.
+Gazette’s edition of 3 November 2026 led with WeForge starting Gas City, an
+agent coordinator, in a private repository while preparing to stop
+publishing its public work list. The fifth paragraph said the plan “would
+withdraw the route WeForge’s accepted rules explicitly give outsiders for
+following work with a private home.” The sentence came almost word for word
+from the reporter’s account of why the story mattered. “Home” is WeForge’s
+word for the repository that holds a change’s specification, plan and
+evidence, and “route” was the reporter’s. The accepted rule the sentence
+paraphrased ends: “A reader of a public member whose home is private … now
+reads the change’s beads in this repository’s public export.” Asked what that
+line lets someone do, it gives the reader’s sentence: “WeForge’s own accepted
+rule tells anyone following a public project whose work is planned in a
+private repository to read that work in this public list.” The plan would end
+that list, and the reader can see what they lose. The edition before,
+2 November, had printed “did not withhold the dependent jobs under the tested
+settings”, lifted from the reporter’s line meant to put things in reader
+terms. The record line behind it gave the reader’s version: the list still
+offered a job as ready to take while the job it waited on in another project
+was unfinished.
 
 Read the story aloud, once through, to the reader on the reader page: at which
 word do they stop?
