@@ -38,6 +38,20 @@ story matters as well as what happened: the significance belongs there in
 the form the reporting left it, and a top that tells only the repository’s
 change has lost it.
 
+Before you rewrite a top, find the sentence a stranger would repeat. It is
+usually in the reporter’s account of why the story matters, and the writer
+has often already put it in the standfirst or the first paragraphs. Write it
+down. After your revision, find it again. It should stand in the headline,
+the standfirst or the first two paragraphs, and no lower than the writer had
+it. Every sentence you add to the top pushes the rest down, so a maker, a
+count or a background paragraph moved upward needs a second look at what it
+displaced. Give the maker one sentence, below the news, with the limit on
+what the names prove beside it once. When you replace a standfirst, the new
+one must still carry whatever the old one held that the first paragraphs do
+not, and `finish.md` says what it dropped and why. The finish is the last
+hand on the order of the page, and a fact moved down at the finish reaches
+no one who stops at the top.
+
 Carlin Romano’s “We Are Pragmatic” (Slate, 19 July 1996) recalls Neuharth
 criticising a headline on a health study, “Death Rate Drops”: it should have
 read “We're Living Longer”. His version moves from a statistical measure to
@@ -53,6 +67,16 @@ the claim it limits. A count of who acted is a size the reader can hold. When
 the reporting establishes something about the whole forge, it belongs in each
 story whose claim it changes, told once in each, in the same words.
 
+The day’s records can change a claim whose own commission never asked about
+it. The observer, each reporter and standards all read the forge, and one of
+them may hold the fact that shows another story’s rule kept or broken. For
+each sentence on the page about what a rule requires, a tool proves or a
+project promises, ask whether any of the day’s records shows that rule in
+use: a review present or absent, a check run or skipped, a promise met. A rule
+printed alone is the project’s account of itself. Printed beside its use, it
+is news, and the reader’s first question about any playbook, whether its
+authors follow it, has its answer.
+
 A limit can also reach the page as silence. A commission warns that a key or
 an author name does not establish who built a thing, and the page then names
 no one. The reader asks first who did it, human or machine, and when. So when
@@ -61,7 +85,9 @@ record’s own terms: the author name its commits carry, the key that filed its
 work and the dates of that work. The limit goes beside those names once: the
 record does not say whether a person or a model works under them. A caution
 about what a record cannot prove limits the names it gives; it does not delete
-them.
+them. When the thing adapts work made outside the forge, name those makers
+too, from the record that credits them: the reader may know them already, and
+borrowed work is attributed.
 
 Whether a fact is news and whether a story needs it are separate questions.
 The page of what Gazette has published decides the first: a fact readers have
@@ -106,19 +132,21 @@ where that reader stops. The commonest stops are a term printed without the
 description that says what it does, a sentence carrying three ideas, a
 mechanism standing as the subject where the record names the person, model
 or project that acted, and a figure set apart from the thing it measures.
-Rewrite each in the reader’s words. Name the thing by what it does, keeping
-the term beside the description only where the reader will meet it again;
-give each idea its own sentence; make whoever acted the subject; put the
-number beside what it counts. Take each description from the reporter’s
-hand-over, the commission or the retained record, as exact as the term it
-replaces, so it means what the record means. When you shorten a standards
-repair, keep each of its clauses whole: a sentence that runs the promise and
-its breach together leaves the reader unsure which is true. Standards reads
-each revision of the finish that makes up the edition once more, in the
-closing check, and holds a story whose revision leaves a material finding
-standing, so a rewrite that strays from the record costs the story its place.
-Every fact, figure, person and limit stays on the page. The press prints
-Gazette’s standing disclosure at the foot of every page. A story’s own
+Two different things sharing one name, such as a key and a machine, stop the
+reader too; keep the name for the one the reader will meet again and
+describe the other. Rewrite each in the reader’s words. Name the thing by what
+it does, keeping the term beside the description only where the reader will
+meet it again; give each idea its own sentence; make whoever acted the
+subject; put the number beside what it counts. Take each description from the
+reporter’s hand-over, the commission or the retained record, as exact as the
+term it replaces, so it means what the record means. When you shorten a
+standards repair, keep each of its clauses whole: a sentence that runs the
+promise and its breach together leaves the reader unsure which is true.
+Standards reads each revision of the finish that makes up the edition once
+more, in the closing check, and holds a story whose revision leaves a material
+finding standing, so a rewrite that strays from the record costs the story its
+place. Every fact, figure, person and limit stays on the page. The press
+prints Gazette’s standing disclosure at the foot of every page. A story’s own
 disclosure that only restates it repeats a sentence the reader meets at the
 foot of every page, so cut it. A story about Gazette’s own repository,
 runtime or publication keeps the sentence that names that particular stake.
@@ -149,6 +177,34 @@ scripted stand-ins play the AI models and the forge.” Standards’ two clauses
 “Docket’s design promises its command wrapper refuses the forge’s merge
 command; the code lets it through,” stay two clauses.
 
+Gazette’s edition of 4 November 2026 led with “WeForge opens the private
+instructions behind its agents’ code”, the opening of Method, the
+instructions and programs that tell WeForge’s coding agents how to review,
+merge and deliver code. The reporter’s account of why it matters found the
+sentence to repeat: the merge checker “asks the forge whether code merged at
+the commit the workflow says it tested, but accepts absent automated test
+results.” The writer’s standfirst ended on it: “—and what its merge checker
+cannot prove.” The finish replaced that standfirst with the reviewer’s
+objection, which paragraph 3 then repeated. It moved four sentences of
+counts, keys and caveats up to paragraph 2, which pushed the checker from
+paragraph 6 to paragraph 7. Its note recorded the move of the counts and
+said nothing about the standfirst it had dropped. The page’s table printed
+Method’s rule that changed content needs fresh review. The lead’s reporter,
+the talker’s reporter, standards and the observer had each recorded that
+neither change Method merged on November 3 carries an accepting review in
+its record, and one of those changes is the Rust replacement for that same
+checker. The finish should have kept the writer’s standfirst and given the
+maker one sentence: “Its 359 commits since September 15 credit pentaxis93,
+and every issue, proposal and review was filed under one key, babbie.” Under
+the table it should have printed: “Neither change Method merged on November
+3, among them the Rust replacement for this checker, carries an accepting
+review in its record.” The same sentence belonged in the talker, beside the
+key that filed and merged the Rust proposal. The reporter had also credited
+the practices Method adapts, Superpowers, to Jesse Vincent and Prime Radiant,
+and the page called them only “separately supplied”. On 3 November the finish
+had made the same move, carrying the lead’s seven failed copy runs from
+paragraph 8 down to paragraph 10.
+
 The snapshot is read the same way. The press prints the table from the
 statistics and, under it, only the first line of `snapshot.md`; the rest of
 the file never reaches the page. When a row would puzzle a reader of today’s
@@ -175,23 +231,9 @@ writer works from its own commission and record, so the note is where the
 companion’s facts reach it. Either finish can instead revise the receiving
 article itself and cite the companion’s sources. The makeup then folds the
 companion into the receiving story, and `finish.md` names where its news went.
-
-Suppose, hypothetically, the budget offers an open patch that lets a subtitle
-editor translate a film’s subtitles on the laptop itself, with no connection
-to any service, and the talker reaches the finish told through one of its
-tests: each translated line keeps its timing to the frame. Beside the budget’s
-line, the page tells a test where the record offered a capability. The finish
-asks for a headline and first sentence that say what a subtitler can do
-offline, with the timing as the detail that shows the care in it and the
-unmerged patch beside that claim. Standards notes that the
-talker’s record holds no run beyond its tests. A brief of the same day reports
-that a subtitler found the patch’s first preview build drifting out of time on
-films over two hours, and that the repair its author pushed the next day kept
-her three-hour film in step to the frame. The failure and its repair tell a
-reader that the patch has met a long film and held. The first finish returns
-the talker with `finish.md` naming both and the descriptor path behind each,
-standards’ note stays among the desk’s reasons, and the makeup folds the brief
-into the talker.
+Write the receiving story’s first question before folding: whether it works,
+who has it, what happened when someone tried it. Fold only the companion
+whose news answers it.
 
 When reporting finds more or less than the morning’s page promised, explain
 what changed in `finish.md`. The first finish may return a story to the
