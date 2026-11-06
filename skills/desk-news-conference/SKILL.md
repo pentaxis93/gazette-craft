@@ -49,6 +49,19 @@ stop, so a talker about the lead’s own example spends that place on something
 the reader has just met. A sound design explained step by step is a brief,
 however well reported.
 
+Choose the talker by the same sentences as the lead, because the reader stops
+for a discovery, not for a change of subject. A story about something other
+than the lead earns nothing by that difference alone. A companion drawn from
+the lead’s own record is not the lead’s example when it reports a different
+failure, consequence or actor. Two failures in one repair are two things a
+reader can repeat, and side by side they can show a pattern neither shows
+alone. Then ask whether the record holds the talker’s curious detail. When the
+bite is a name, a number or a document the record withholds, the headline
+promises what the page can never print, and the reader leaves asking for it.
+That story is a brief. So is an introduction of standing work whose only
+evidence is an account weeks old that measured an earlier version, on a day
+the forge brought events.
+
 Rank the contenders by what is left of each once its own limits are taken
 away. A leak, a deletion that failed or a copy that survived sounds large
 because of its kind, and its reporting often removes the consequence: nobody
@@ -101,30 +114,6 @@ the fifth sized the contest: since 1999 Explorer had held 95% of the browser
 market. A stranger met a person to follow, and the size of what he faced,
 before a word about the browser’s features.
 
-Gazette’s edition of 30 October 2026 ran as its talker “WeForge says public
-servers kept a reference to a private repository”. The conference named it
-the strongest alternative lead because “copying frustrates deletion”, and
-wrote its limits beside it: a report of retained copies, not an observed
-download. Once those limits were applied, little was left. Design documents
-had named a private repository as the source of their book citations. The
-session that wrote WeForge’s account could not reach the server it said kept
-the copies, and nobody was shown to have fetched them. The same budget held
-two entries the conference judged separately. WeForge’s October 29 decision
-on task names said its agents had missed a rule because it sat in a
-contributor guide they never read: they read their projects’ instructions and
-WeForge Method, and the rule moved into Method. The task-brief entry said
-Method is private and agents must load it before acting on any request. The
-conference called the naming discovery “the repeatable detail” and made it a
-brief; the task-brief story ran with its private dependency in paragraph 5.
-Together they answer the task-brief story’s first question, whether an
-outsider can start from a public brief. On the day WeForge made public issues
-the starting point for its work, it recorded that its agents do not read the
-guide it gives contributors, and it put the rule they had missed in
-instructions outsiders cannot read. With its limits applied, that story keeps
-its whole meaning. It was the talker: “WeForge’s agents never read the guide
-it gives contributors; the rule they missed now sits in a private playbook.”
-The citation story was a brief.
-
 Gazette’s edition of 31 October 2026 led with WeForge’s first hosted website,
 the project directory of its builder, pentaxis93, and gave the talker to that
 same directory’s contents. The conference wrote the talker’s sentence after
@@ -149,6 +138,32 @@ down whose results should count instead.” That was the talker, with the
 day’s outside measure beside it: Khan and Kumar’s estimate that 23.4% of
 code-editing episodes in 45 coding-agent sessions ended with no independent
 check after the last edit. The directory was a brief.
+
+Gazette’s edition of 6 November 2026 led with “WeForge says its trial agent
+opened a proposal under the wrong instructions”. A merged repair reported
+that project settings in Gas City, the coordinator handing out WeForge’s
+coding jobs, ranked its stock publishing steps above WeForge’s own. The same
+repair, titled “a failed publish never passes, and the pack’s formulas win in
+every rig”, reported a second failure: the coordinator took a job’s result
+from the last publishing step’s own close, so a failed build could be counted
+as passed. The conference kept the two apart, rightly, because the second
+does not answer the lead’s first question, which instructions reached the
+agent. It then made the second a brief and gave the talker to a documentation
+guide, as “a second reason to stay, independent of the coordinator’s latest
+repair”. The guide’s only trial account dated from September 19, measured an
+earlier version and, standards found, published “neither the trial documents
+nor the title involved”. The talker ran under “WeForge’s writing trial left
+the old name standing”, a name the page could never print. With their limits
+applied, the two sentences were these. “In September WeForge said an earlier
+version of its writing guide kept an unnamed inherited title until told what
+the owner wanted.” “WeForge says its agent coordinator could count a failed
+build as passed because it read only the last step’s close; it now tells
+agents to close that step as failed, and names no run where it happened.” The
+second was the talker, with the day’s outside measure beside it: Cuadron and
+Gupta’s BOBA preprint, which reports that after an agent misses a mistake the
+next request builds on broken code and fails about twice as often. Beside the
+lead, it showed the coordinator, not the agent, deciding both what the agent
+was told and whether its work counted. The documentation guide was a brief.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead and the talker, in the words you would use at dinner: what happened,
