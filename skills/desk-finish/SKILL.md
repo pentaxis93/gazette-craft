@@ -89,6 +89,42 @@ them. When the thing adapts work made outside the forge, name those makers
 too, from the record that credits them: the reader may know them already, and
 borrowed work is attributed.
 
+A decision falls silent the same way. When the news is something a review
+kept, an approval granted or a merge made, the reader’s first question is who
+decided, and the record often answers it: a reviewer agent sent by a
+controller session, a supervising agent with a name, the operator at a gate.
+Find that actor in the record the story turns on and print it beside the
+decision, in the record’s words, with what the record leaves unknown, such as
+the model, said once. A warning against inventing named or independent
+reviewers forbids adding names the record lacks; it does not license
+removing the actor the record gives. When Gazette has already told readers who
+reviews such work, that fact goes beside today’s decision in one sentence.
+Then look in the same record for another decision by the same actor. Two
+rulings side by side show what the actor actually defers to.
+
+Gazette’s edition of 7 November 2026 led with “WeForge’s review kept a checker
+that accepted February 30”. The page said review kept the weaker date and
+document rules because the plan specified them, and that WeForge’s account
+“reports approval without naming its reviewer”. The account itself says the
+work ran “from one controller session that dispatched an implementer and a
+fresh reviewer for each task”, and that the controller “opened, reviewed and
+fast-forward merged every part’s patch” under the operator’s authority.
+Gazette’s November 5 story, drawn from the same file, had already printed
+that one controller session dispatched implementer and fresh reviewer agents.
+The reporter had warned against turning the account into named independent
+reviewers, and the writer and the first finish turned that warning into
+silence. The same account held the comparison that gave the decision its
+meaning. On another tool, review caught that the plan’s code would have
+failed open where the Python refused, because “the port must add no
+behaviour”, and the port departed from the plan. In the rulebook, review kept
+February 30 “as the plan’s hand parse specifies”. The finish should have
+printed, as paragraph 2: “The review was an agent’s. WeForge’s record says one
+controller session sent each task to an implementer and a fresh reviewer
+agent, then opened, reviewed and merged every patch under the operator’s
+authority. On another tool, review overruled a plan that would have failed
+open; here it kept February 30 ‘as the plan’s hand parse specifies’.” The
+account does not name the reviewing model, and the page says so once.
+
 Whether a fact is news and whether a story needs it are separate questions.
 The page of what Gazette has published decides the first: a fact readers have
 been told does not lead again. The story’s own claim decides the second. When
@@ -151,31 +187,6 @@ disclosure that only restates it repeats a sentence the reader meets at the
 foot of every page, so cut it. A story about Gazette’s own repository,
 runtime or publication keeps the sentence that names that particular stake.
 The finish is the last hand on the words before the edition goes to press.
-
-Gazette’s edition of 25 October 2026 led with “WeForge builds Docket to merge
-routine fixes without human sign-off”. The commission had warned that neither
-babbie’s key nor the configured model names establishes who built Docket, and
-the page named no one. Paragraph 3 said that “one of the three keys allowed to
-approve updates to WeForge’s core software must grant its key that power”, and
-that the project needs only one approval. Paragraph 10 said Docket’s latest
-repair was proposed and approved under babbie, a name the page never
-explained. The record joined them. Standards found that babbie is one of those
-three keys. The reporter found that all six of Docket’s issues, its four
-proposals and its four approvals were filed under babbie, as was every issue,
-proposal and review on all five of WeForge’s projects. Docket’s history showed
-51 commits, all dated 24 October, under the author name pentaxis93. The finish
-should have put the maker in the first paragraph: “Its 51 commits, all dated
-October 24, carry the author name pentaxis93.” It should also have put the
-holder beside the power: “Any one of the three can grant it alone. One of them
-is babbie, the key under which Docket was built and under which every proposed
-change and review on WeForge has been filed.” The record does not say whether
-a person or a model works under either name, and the page says so once. The
-same pass carries the reader past the page’s other stops. “Every worker”
-becomes “each AI model run Docket starts to judge, write or review a fix”.
-“The workers and forge services are substitutes” becomes “In Docket’s tests,
-scripted stand-ins play the AI models and the forge.” Standards’ two clauses,
-“Docket’s design promises its command wrapper refuses the forge’s merge
-command; the code lets it through,” stay two clauses.
 
 Gazette’s edition of 4 November 2026 led with “WeForge opens the private
 instructions behind its agents’ code”, the opening of Method, the
