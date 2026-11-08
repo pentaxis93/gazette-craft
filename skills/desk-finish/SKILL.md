@@ -77,6 +77,19 @@ printed alone is the project’s account of itself. Printed beside its use, it
 is news, and the reader’s first question about any playbook, whether its
 authors follow it, has its answer.
 
+That use is sometimes a reading of code: a reporter traces what a program,
+merged or proposed, does when the thing the rule counts on fails. Find the
+rule’s own words for the safeguard the code passes over and print them beside
+the finding. Then tell the finding as what it lets happen, and to whom: a
+proposal passes that the person never received, a release ships that no test
+ran on. The conditions under which it happens are its limit. Give them one
+sentence after the consequence, in the reader’s words, with who found it and
+whether it was run or only read. A paragraph that opens on the conditions has
+made the mechanism its subject, and a reader who stops there never learns
+that the safeguard can fail. Such a finding usually answers two stories’
+questions: whether the rule holds, and whether the person it protects is
+reached. It goes in each, told once, in the same words.
+
 A limit can also reach the page as silence. A commission warns that a key or
 an author name does not establish who built a thing, and the page then names
 no one. The reader asks first who did it, human or machine, and when. So when
@@ -85,9 +98,11 @@ record’s own terms: the author name its commits carry, the key that filed its
 work and the dates of that work. The limit goes beside those names once: the
 record does not say whether a person or a model works under them. A caution
 about what a record cannot prove limits the names it gives; it does not delete
-them. When the thing adapts work made outside the forge, name those makers
-too, from the record that credits them: the reader may know them already, and
-borrowed work is attributed.
+them. The same holds in a headline: a caution that the record does not name
+every sender forbids saying it does, not saying who was told to write. When
+the thing adapts work made outside the forge, name those makers too, from the
+record that credits them: the reader may know them already, and borrowed work
+is attributed.
 
 A decision falls silent the same way. When the news is something a review
 kept, an approval granted or a merge made, the reader’s first question is who
@@ -100,7 +115,10 @@ reviewers forbids adding names the record lacks; it does not license
 removing the actor the record gives. When Gazette has already told readers who
 reviews such work, that fact goes beside today’s decision in one sentence.
 Then look in the same record for another decision by the same actor. Two
-rulings side by side show what the actor actually defers to.
+rulings side by side show what the actor actually defers to. When a person
+gives up a power, look in the same record for their own words and their
+reason. The reader asks why anyone would agree, and a design or decision
+record often says.
 
 Gazette’s edition of 7 November 2026 led with “WeForge’s review kept a checker
 that accepted February 30”. The page said review kept the weaker date and
@@ -144,23 +162,34 @@ models or people a record credits with the work are the record’s own account,
 carried under that signature. Print each as what it is: the signer as the
 proven fact, the credit as the record’s account. The reader knows how hard it
 is to know whom to trust, and a signature they can check tells them, record by
-record, who stands behind the work.
+record, who stands behind the work. A key named on the page gets its
+description the first time: what it files, and how much.
 
-Gazette’s edition of 23 October 2026 led with “Seven of WeForge’s 57 merged
-changes have no recorded review”, a count the second finish made from all
-three projects’ listings. Its first paragraph limited the count with a general
-sentence: “The absence of a review record does not establish that no review
-happened.” The reporter’s hand-over held the particular fact. Every one of
-the 57 recorded reviews, like every proposed change, was filed under one key,
-babbie, the only key allowed to approve changes in all three projects. The
-paper had printed that count on 22 October, and the reporter warned against
-repeating it as news. It was not news. It was what the headline’s number
-meant: the 50 reviewed merges were approved under the proposer’s own key. The
-page left it in paragraph 11, attached to a single proposal. The finish
-should have printed, beside the count: “Every review that does exist was filed
-under the same key that proposed every change: babbie, the one key allowed to
-approve changes in all three projects.” The review credits a model the record
-does not name, so that goes in as the record’s account, in the next sentence.
+Gazette’s edition of 8 November 2026 led with “WeForge adopts a rule: three
+days of human silence lets an agent proceed”. Its talker reported WeForge’s
+own design saying that nobody read the inbox called “human” that its agents
+were told to write to. The talker’s reporter traced the deadline service still
+awaiting merge and found that when sending a proposal and its reminder both
+failed quickly, the service still told the coordinator at the deadline that
+the proposal had passed. The finish rightly carried the finding into the
+lead, as paragraph 5: “For an open proposal with readable records, no
+operator comment awaiting attention and no act reserved for a person, a
+failed retry can be followed by a passage message once the deadline
+expires.” The rule held the words that gave the finding its meaning: “The
+floor of 24 hours, the reminder and the exception bound it.” The finish should
+have printed, as paragraph 4: “WeForge’s rule names three limits on that cost:
+the 24-hour floor, a reminder two-thirds through the window and the exception
+for acts only a person can do. In the deadline service still awaiting merge,
+the reminder can fail without stopping the clock. Gazette’s reading of its
+code finds that when sending the proposal and its reminder both fail quickly,
+the service still tells the coordinator at the deadline that the proposal
+passed. WeForge has recorded no such case, and the service is not installed.”
+The talker should have ended on the same finding: the replacement, as
+proposed, can count the silence of an operator it never reached. The same
+design opened “The city has no way to reach the operator” and recorded the
+operator’s reason for giving up the gates, “the more the human can be
+leveraged remotely, the higher the city’s throughput”, and neither page
+printed either.
 
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
@@ -177,16 +206,19 @@ subject; put the number beside what it counts. Take each description from the
 reporter’s hand-over, the commission or the retained record, as exact as the
 term it replaces, so it means what the record means. When you shorten a
 standards repair, keep each of its clauses whole: a sentence that runs the
-promise and its breach together leaves the reader unsure which is true.
-Standards reads each revision of the finish that makes up the edition once
-more, in the closing check, and holds a story whose revision leaves a material
-finding standing, so a rewrite that strays from the record costs the story its
-place. Every fact, figure, person and limit stays on the page. The press
-prints Gazette’s standing disclosure at the foot of every page. A story’s own
-disclosure that only restates it repeats a sentence the reader meets at the
-foot of every page, so cut it. A story about Gazette’s own repository,
-runtime or publication keeps the sentence that names that particular stake.
-The finish is the last hand on the words before the edition goes to press.
+promise and its breach together leaves the reader unsure which is true. When
+the same repair applies to two stories, give it to the one whose news it
+finishes; two pages carrying one sentence word for word spend the reader’s
+minutes twice. Standards reads each revision of the finish that makes up the
+edition once more, in the closing check, and holds a story whose revision
+leaves a material finding standing, so a rewrite that strays from the record
+costs the story its place. Every fact, figure, person and limit stays on the
+page. The press prints Gazette’s standing disclosure at the foot of every
+page. A story’s own disclosure that only restates it repeats a sentence the
+reader meets at the foot of every page, so cut it. A story about Gazette’s own
+repository, runtime or publication keeps the sentence that names that
+particular stake. The finish is the last hand on the words before the edition
+goes to press.
 
 Gazette’s edition of 4 November 2026 led with “WeForge opens the private
 instructions behind its agents’ code”, the opening of Method, the
