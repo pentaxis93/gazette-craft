@@ -43,14 +43,18 @@ usually in the reporter’s account of why the story matters, and the writer
 has often already put it in the standfirst or the first paragraphs. Write it
 down. After your revision, find it again. It should stand in the headline,
 the standfirst or the first two paragraphs, and no lower than the writer had
-it. Every sentence you add to the top pushes the rest down, so a maker, a
-count or a background paragraph moved upward needs a second look at what it
-displaced. Give the maker one sentence, below the news, with the limit on
-what the names prove beside it once. When you replace a standfirst, the new
-one must still carry whatever the old one held that the first paragraphs do
-not, and `finish.md` says what it dropped and why. The finish is the last
-hand on the order of the page, and a fact moved down at the finish reaches
-no one who stops at the top.
+it. When the record holds a project’s own claim about itself and an event
+that tests it, the claim and the event together are often that sentence: a
+homepage’s boast beside the job the boast describes. Read the reporter’s
+quotation of the claim against the page’s; a page that keeps one of two
+quoted words may have dropped the one the event answers. Every sentence you
+add to the top pushes the rest down, so a maker, a count or a background
+paragraph moved upward needs a second look at what it displaced. Give the
+maker one sentence, below the news, with the limit on what the names prove
+beside it once. When you replace a standfirst, the new one must still carry
+whatever the old one held that the first paragraphs do not, and `finish.md`
+says what it dropped and why. The finish is the last hand on the order of the
+page, and a fact moved down at the finish reaches no one who stops at the top.
 
 Carlin Romano’s “We Are Pragmatic” (Slate, 19 July 1996) recalls Neuharth
 criticising a headline on a health study, “Death Rate Drops”: it should have
@@ -82,13 +86,32 @@ merged or proposed, does when the thing the rule counts on fails. Find the
 rule’s own words for the safeguard the code passes over and print them beside
 the finding. Then tell the finding as what it lets happen, and to whom: a
 proposal passes that the person never received, a release ships that no test
-ran on. The conditions under which it happens are its limit. Give them one
+ran on. When the record also holds the instruction that tells an agent what
+to do with the program’s answer, that instruction belongs beside the
+consequence in the agent’s own words, because it turns a code path into an
+act. The conditions under which it happens are its limit. Give them one
 sentence after the consequence, in the reader’s words, with who found it and
-whether it was run or only read. A paragraph that opens on the conditions has
-made the mechanism its subject, and a reader who stops there never learns
-that the safeguard can fail. Such a finding usually answers two stories’
-questions: whether the rule holds, and whether the person it protects is
-reached. It goes in each, told once, in the same words.
+whether it was run or only read. A paragraph that opens on the conditions, or
+a paragraph made of nothing else, has made the mechanism its subject, and a
+reader who stops there never learns that the safeguard can fail. Such a
+finding usually answers two stories’ questions: whether the rule holds, and
+whether the person it protects is reached. It goes in each, told once, in the
+same words.
+
+A status word is a claim about the moment the reader meets the page.
+“Unmerged”, “still a proposal”, “not installed” and “remains open” were true
+when the observer or the reporter last looked, and a proposal filed minutes
+before that look can merge before the press. For each such word, find the
+time of the record behind it, and ask whether the record could have moved
+since: an open proposal with a fresh revision, a plan whose next step is a
+merge. Where it could, tie the status to the time it was seen, “still open
+when Gazette checked at 23:58 UTC”, rather than to the present. When a
+follow-up says a thing “is now” merged or installed after an earlier story
+said it was not, set the merge time beside the earlier edition’s publication
+time. If the earlier status was already wrong when it was printed, the page
+says so in one sentence and the reader’s editor’s correction does the rest;
+“now” alone tells the reader the change came after Gazette’s report and hides
+the error.
 
 A limit can also reach the page as silence. A commission warns that a key or
 an author name does not establish who built a thing, and the page then names
@@ -168,28 +191,34 @@ description the first time: what it files, and how much.
 Gazette’s edition of 8 November 2026 led with “WeForge adopts a rule: three
 days of human silence lets an agent proceed”. Its talker reported WeForge’s
 own design saying that nobody read the inbox called “human” that its agents
-were told to write to. The talker’s reporter traced the deadline service still
-awaiting merge and found that when sending a proposal and its reminder both
-failed quickly, the service still told the coordinator at the deadline that
-the proposal had passed. The finish rightly carried the finding into the
-lead, as paragraph 5: “For an open proposal with readable records, no
-operator comment awaiting attention and no act reserved for a person, a
-failed retry can be followed by a passage message once the deadline
+were told to write to. The talker’s reporter traced the deadline service,
+filed for merge late on November 7, and found that when sending a proposal and
+its reminder both failed quickly, the service still told the coordinator at
+the deadline that the proposal had passed. The finish rightly carried the
+finding into the lead, as paragraph 5: “For an open proposal with readable
+records, no operator comment awaiting attention and no act reserved for a
+person, a failed retry can be followed by a passage message once the deadline
 expires.” The rule held the words that gave the finding its meaning: “The
 floor of 24 hours, the reminder and the exception bound it.” The finish should
 have printed, as paragraph 4: “WeForge’s rule names three limits on that cost:
 the 24-hour floor, a reminder two-thirds through the window and the exception
-for acts only a person can do. In the deadline service still awaiting merge,
-the reminder can fail without stopping the clock. Gazette’s reading of its
-code finds that when sending the proposal and its reminder both fail quickly,
-the service still tells the coordinator at the deadline that the proposal
-passed. WeForge has recorded no such case, and the service is not installed.”
-The talker should have ended on the same finding: the replacement, as
-proposed, can count the silence of an operator it never reached. The same
-design opened “The city has no way to reach the operator” and recorded the
-operator’s reason for giving up the gates, “the more the human can be
-leveraged remotely, the higher the city’s throughput”, and neither page
-printed either.
+for acts only a person can do. In the deadline service WeForge merged at
+00:02 UTC today, the reminder can fail without stopping the clock. Gazette’s
+reading of its code finds that when sending the proposal and its reminder
+both fail quickly, the service still tells the coordinator at the deadline
+that the proposal passed. WeForge has recorded no such case, and the service
+is not yet installed.” Both pages instead called the service unmerged. The
+reporting had last seen it open; it merged at 00:02:45 UTC, 48 minutes before
+the edition went out, and neither page tied the status to the time it was
+seen. The next day’s talker said so openly, “described this failure path but
+wrongly called the service unmerged”, where the writer’s “The service is now
+merged” would have hidden it. That talker printed the rule’s words in
+paragraph 2, and the move worked. It left the coordinator’s new instruction,
+to “proceed, and close it” when the service announces a pass, in paragraph 5,
+and gave the conditions a paragraph of three sentences of their own. Its
+first paragraph should have ended: “WeForge’s new instructions tell the
+coordinator to ‘proceed, and close it’ when that message arrives.” The
+conditions belonged in one sentence after it.
 
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
@@ -204,21 +233,23 @@ it does, keeping the term beside the description only where the reader will
 meet it again; give each idea its own sentence; make whoever acted the
 subject; put the number beside what it counts. Take each description from the
 reporter’s hand-over, the commission or the retained record, as exact as the
-term it replaces, so it means what the record means. When you shorten a
-standards repair, keep each of its clauses whole: a sentence that runs the
-promise and its breach together leaves the reader unsure which is true. When
-the same repair applies to two stories, give it to the one whose news it
-finishes; two pages carrying one sentence word for word spend the reader’s
-minutes twice. Standards reads each revision of the finish that makes up the
-edition once more, in the closing check, and holds a story whose revision
-leaves a material finding standing, so a rewrite that strays from the record
-costs the story its place. Every fact, figure, person and limit stays on the
-page. The press prints Gazette’s standing disclosure at the foot of every
-page. A story’s own disclosure that only restates it repeats a sentence the
-reader meets at the foot of every page, so cut it. A story about Gazette’s own
-repository, runtime or publication keeps the sentence that names that
-particular stake. The finish is the last hand on the words before the edition
-goes to press.
+term it replaces, so it means what the record means. The press prints text as
+it stands: brackets, asterisks and link markup reach the reader as written,
+so give an address in plain words or leave it to the sources. When you
+shorten a standards repair, keep each of its clauses whole: a sentence that
+runs the promise and its breach together leaves the reader unsure which is
+true. When the same repair applies to two stories, give it to the one whose
+news it finishes; two pages carrying one sentence word for word spend the
+reader’s minutes twice. Standards reads each revision of the finish that
+makes up the edition once more, in the closing check, and holds a story whose
+revision leaves a material finding standing, so a rewrite that strays from
+the record costs the story its place. Every fact, figure, person and limit
+stays on the page. The press prints Gazette’s standing disclosure at the foot
+of every page. A story’s own disclosure that only restates it repeats a
+sentence the reader meets at the foot of every page, so cut it. A story about
+Gazette’s own repository, runtime or publication keeps the sentence that names
+that particular stake. The finish is the last hand on the words before the
+edition goes to press.
 
 Gazette’s edition of 4 November 2026 led with “WeForge opens the private
 instructions behind its agents’ code”, the opening of Method, the
