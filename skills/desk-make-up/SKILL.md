@@ -1,6 +1,6 @@
 ---
 name: desk-make-up
-description: Place the day's finished stories and briefs so their order and prominence tell the reader what matters most, after re-ranking the contenders on what the reporting returned.
+description: Place the day's finished stories and briefs so their order and prominence tell the reader what matters most, after re-ranking the contenders on what the reporting returned and linking the pieces that share one event.
 ---
 
 # Make up the edition
@@ -46,6 +46,22 @@ than either instance alone, and the earlier story's own words often give the
 lead its size. Either finish may move a story between places. A top revised
 for its new place goes through the closing check like any other revision.
 
+Before placing anything, ask whether two of the day's pieces are parts of one
+undertaking that today's event tested: a build that carried several of a
+plan's tasks, or a design whose first use another story reports. Pieces that
+answer different questions keep their own places, but the reader meets them
+side by side and cannot see the link unless the page prints it. A reader
+told three fragments learns three small facts. Told they are one build, the
+reader learns what the undertaking did today and why it stopped. Look for the
+link where it usually sits. One place is a reporter's line handing a fact to
+the companion story. Another is every sentence saying a design "would
+remove" something, a system "remains a plan" or a program is "planned". For
+each, ask whether another of today's stories reports that work being built,
+tried or stopped. When it does, each piece gets one sentence naming the other
+event, in the same words. The lead's top also says what the stalled or
+finished work was for. A status tied to the hour it was seen is still true.
+The sentence beside it tells the reader what happened after that hour.
+
 `make_up` answers with any story or brief left unplaced or placed twice. A
 story or brief whose findings list a material finding takes a place only in
 the finish's revision, which the closing check reads; otherwise it is held. A
@@ -89,3 +105,28 @@ out was blocked, and no change has yet been shown delivered through it." The
 second was the lead, under "WeForge's agent trial hits a second block on every
 job". The first, told through Gas City's own instructions, which start every
 task from the latest main branch, was the talker or the first brief.
+
+Gazette's edition of 10 November 2026 led with "WeForge's coding trial
+stalled over review notes its agent could not find". A Codex reviewer had
+failed six times because its notes sat on another record, and the
+coordinating agent stopped the build and freed its locked tasks by hand. The
+talker reported WeForge's recovery design for holding failed work, and ended
+"At 00:00 UTC on November 10, the complete recovery system remained a plan".
+The second brief said the design "would remove" the work-record publisher's
+job of reopening expired claims, "but the code captured on November 10 still
+contains it". All three were one build. WeForge's revised plan lists the
+stalled run as part 3, "one convoy of five tasks". Those tasks included the
+parking and resuming the talker described, the stop program the lead called
+"planned but not written", and the publisher without its reclaim job. The
+lead's reporter had written that the build "was intended to repair
+publishing, failed-work handling, stopping and related instructions", and
+offered the companion story "the manual stop and reservation finding". The
+finish judged that "neither answers the other" and kept both places, which
+was right. But it printed no sentence joining them. The lead should have
+opened: "WeForge's agents began building the system meant to keep failed
+work from wasting tokens, and the first build stalled in its first task." It
+should have added that stopping the build left its tasks locked until the
+coordinating agent freed them, and that the plan now gives that job to the
+stop program the build was meant to write. The talker needed "WeForge's
+first attempt to build it stalled in review the same night." The brief
+needed "Removing it was one of the five tasks in that build."
