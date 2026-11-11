@@ -88,29 +88,55 @@ releases is still running. The record establishes an exposed token with
 the power to publish; the headline’s verb carries that at full force, and
 a verb of harm waits for the audit to find a release published with it.
 
-Each limit the page states is a claim about the subject, traced like any
-other. The patch the page calls unmerged is open in the record; the beta is
-the version the project released as one. The registry’s unfinished audit is
-a limit of this kind, a fact about the registry that the page can print
-beside the exposed token. A sentence about what the newsroom read, ran or
-left untested describes the paper, and the reader finishes it knowing no
-more about the software. Its repair is the fact about the subject that the
-record holds, such as a run someone recorded or a count of the people using
-it, or else a cut. Where the claim that sentence hedged then reaches past
-the record, the claim itself is the finding.
+Each limit the page states is a claim about the subject, traced like any other.
+The patch the page calls unmerged is open in the record; the beta is the
+version the project released as one. The registry’s unfinished audit is a limit
+of this kind, a fact about the registry that the page can print beside the
+exposed token. A sentence about what the newsroom read, ran or left untested
+describes the paper, and the reader finishes it knowing no more about the
+software. Its repair is the fact about the subject that the record holds, such
+as a run someone recorded or a count of the people using it, or else a cut.
+Where the claim that sentence hedged then reaches past the record, the claim
+itself is the finding. One such sentence stays: a searched first’s statement of
+what was searched, when, and the nearest thing found is the claim’s scope, a
+fact about how far the claim reaches, and the charter requires it beside the
+claim. A searched first printed without it is the finding.
 
-Wider reporting on the page brings two checks of its own. What another
-outlet reported is attributed in the sentence as that outlet’s, and what
-Gazette established is told as Gazette’s, so a reader knows whose work
-stands behind each claim. A connection the page draws between an event on
-WeForge and a development elsewhere rests on sources that establish both the
-development and the bearing: a report of a problem elsewhere shows the
-problem, and the record on the forge has to show what the event does about
-it. Suppose, hypothetically, a page says a project’s agents avoided the
-duplicated work a research group reported among agents in another tracker.
-The group’s report establishes the duplication it measured; the project’s
-own record establishes how its agents divided their work, and a record of one
-task supports a claim about one task.
+Wider reporting on the page brings two checks of its own. What another outlet
+reported is attributed in the sentence as that outlet’s, and what Gazette
+established is told as Gazette’s, so a reader knows whose work stands behind
+each claim. A connection the page draws between an event on WeForge and a
+development elsewhere rests on sources that establish both the development and
+the bearing: a report of a problem elsewhere shows the problem, and the record
+on the forge has to show what the event does about it. Suppose, hypothetically,
+a page says a project’s agents avoided the duplicated work a research group
+reported among agents in another tracker. The group’s report establishes the
+duplication it measured; the project’s own record establishes how its agents
+divided their work, and a record of one task supports a claim about one task.
+Check that each outside report bears on the part of the story it is set beside:
+it measures what the forge’s event is like, unlike, ahead of or behind, there
+and not somewhere else on the page. A report that bears on no part of the story
+is cut.
+
+Read every first and every superlative against the ladder the reporter climbs.
+A first stated flat is enumerated: check it against the forge’s own record, the
+page of what Gazette has published and the repositories’ history, which hold
+the forge’s past whole. A searched first is checked against the page of what
+Gazette has read of the world and the reporting’s record of the search, and
+carries on the page what was searched, when, and the nearest thing found. A
+scoped first is checked for its scope, and an attributed claim for whose it is.
+A claim stated on a rung higher than its evidence reaches is material, and its
+repair moves it down to the rung the evidence holds, or to the particulars.
+Largest, fastest and without precedent are read the same way. Recalculate each
+count from the page of counts, or run again the query the reporting shows, and
+recalculate its denominator: a share whose denominator the page does not name,
+or names wrongly, is a finding. Read the top against the body. A claim at the
+top that a later paragraph qualifies or takes back is material, and its repair
+brings the top to what the body supports. A claim that work ran without people
+states in the same passage what people did: who set the work, who approved it
+and who can stop it. Without that, the claim is the finding. An agent given a
+motive or a state of mind the record does not hold is a finding too; its
+repair is what the record shows the agent was told, may decide and did.
 
 Keep the trace in the findings file for the page. Each material finding
 opens with what the reader would have believed differently, then gives the
