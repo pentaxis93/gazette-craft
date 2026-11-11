@@ -62,7 +62,13 @@ saying what the piece would show. A candidate rests on more than one example
 and more than one kind of evidence; two events that only share an origin are
 two stories, not a pattern. File the candidates the record supports, at least
 one, and on a quiet day the modest one: an update on whether an earlier repair
-held, or an account of how something on the forge works.
+held, or an account of how something on the forge works. Where the record
+supports more than one, file them in different forms, so the desk chooses
+between kinds of news and not only between subjects: a continuing event pulled
+together, a promise come due, a thing explained, one project’s record. Read the
+earlier long views on the page of what Gazette has published for the form each
+took. A subject a long view has already pulled together comes back as what has
+moved since, or as one thing in it told whole.
 
 On a newsroom with no history, a candidate is an explainer or a profile of what
 stands on the forge: how a thing there works, or the record of one project,

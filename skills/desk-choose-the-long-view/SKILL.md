@@ -50,11 +50,19 @@ forced into an analysis claims a meaning its record does not hold, and an
 explainer forced into a roundup invents the events it needs.
 
 Read the earlier long views on the page of what Gazette has published, which
-says where each story ran. A long view does not repeat one unless something
-has moved since, and then what moved is its news. A comparison printed as the
-main point of one long view does not become the main point of another; the
-same wide paragraph or the same outside measure printed day after day stops
-telling the reader anything. Apply the measure whichever way it cuts: the
+says where each story ran. A long view does not repeat one unless something has
+moved since, and then what moved is its news. A comparison printed as the main
+point of one long view does not become the main point of another; the same wide
+paragraph or the same outside measure printed day after day stops telling the
+reader anything. Read their forms as well. A situationer serves the reader who
+might not have kept track; once a long view has pulled a continuing event
+together, its readers have been kept track for, and the next long view on that
+event tells what has moved since, as an update, or takes one thing in it whole:
+how it works, as an explainer, or one project’s or agent’s record, as a
+profile. Where the earlier long views took one form, ask first what each other
+form would make of today’s material, and choose the one the record carries
+best. A run of one form gives the reader the same kind of knowledge each day,
+however its subjects differ. Apply the measure whichever way it cuts: the
 record can show a promise broken or a pattern that did not form as surely as
 one that did.
 
@@ -83,11 +91,15 @@ factory as a lead, a second full story and a brief, after stories on the same
 factory on November 5 and November 9. The record across those days had dates,
 several programs and several agents, each met by the reader once, in a
 different story. That is the material of a situationer: what the factory was
-meant to do, each attempt and where it stopped, and what remains. It is not
-yet an analysis. Saying what the stalls mean for agent-run building would need
-a count of builds against completions and a measure from outside the forge,
-and the record held neither; the situationer that tells the reader where the
-factory stands is the true story at that size.
+meant to do, each attempt and where it stopped, and what remains. It is not yet
+an analysis. Saying what the stalls mean for agent-run building would need a
+count of builds against completions and a measure from outside the forge, and
+the record held neither; the situationer that tells the reader where the
+factory stands is the true story at that size. A reader who has read it no
+longer needs the factory pulled together. The factory’s next long view asks
+whether the recovery the stall prompted has held, an update, or how the factory
+hands one task to one worker, an explainer, and waits for a record that can
+carry one of them.
 
 Suppose, hypothetically, the budget offers two candidates. One says agents on
 a forge are increasingly abandoning their own patches, and rests on one
