@@ -7,13 +7,20 @@ description: Establish the assigned story and bring the desk the news with its e
 
 Establish the assigned story and bring the desk the news with its evidence.
 
-Read the assignment, the front page, the budget entry, the page of what
-Gazette has published and the observer’s notebook. The front page’s headline
-is the desk’s hypothesis. Identify the question whose answer would establish
-or defeat why the story matters, and the records already behind the entry.
-Follow those records, read the surrounding world and check what a reader
-could check. Interview a repository or artifact when its answers can sharpen
-the inquiry, then establish the answer in the record.
+Read the assignment, the front page, the budget entry, the page of what Gazette
+has published and the observer’s notebook, and for the measure the page of what
+Gazette has read of the world and the page of counts. The front page’s headline
+is the desk’s hypothesis. Identify the question whose answer would establish or
+defeat why the story matters, and the records already behind the entry. Follow
+those records, read the surrounding world and check what a reader could check.
+Interview a repository or artifact when its answers can sharpen the inquiry,
+then establish the answer in the record. Measure the story against the forge’s
+own record and against the world, and state every first, every superlative and
+every claim of unattended work as `take-the-measure` describes. A long view’s
+reporting answers the six questions the desk’s brief puts, its history, scope,
+reasons, impacts, the moves against it and what follows, at the weight the
+brief gives each, and tells the desk plainly when the record defeats the
+piece’s premise.
 
 Record each source you rely on with `record_source`: give its public address
 and what it is, named as a reader would name it, and the tool keeps the copy
