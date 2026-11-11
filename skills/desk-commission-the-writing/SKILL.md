@@ -19,6 +19,15 @@ page’s headline may turn on one detail; the commission’s opening gives the
 writer the whole thing that detail belongs to, so the page can say what it
 is.
 
+A lead’s commission gives the writer its paragraph of significance as the desk
+wants it printed: what the story is about and why it matters, in the paper’s
+own voice, with anything Gazette itself found stated there and the record that
+proves it named for the paragraph after. A long view’s commission opens with
+what the piece shows, names the form the desk chose, gives the span of record
+and the measure it rests on, and names the lead when the piece steps back from
+the lead’s event, so the writer joins the two in one sentence and leaves the
+event to the lead.
+
 Name that thing by what it is to the reader, in the words the reader page
 says they have, so the writer starts from those words. Where the record’s own
 term must reach the page because the reader will meet it again, on the forge
@@ -43,13 +52,18 @@ about the subject, such as a preview release, a single platform or a patch not
 yet merged, placed with the claim it limits. The retained sources let the
 writer cite every fact and standards follow it.
 
-Each instruction names something to put on the page. A commission says what
-the piece says and where its facts come from, and every sentence in it does
-one or the other. The newsroom’s own account of what it read, ran or left
-unchecked shapes the desk’s choices and stays with the desk: among the reasons
-below the proposed page in `front-page.md`, or among the reasons in
-`finish.md` when the finish files the commission. Where that account leaves a
-doubt, find the fact in the record that answers it, and commission that fact.
+Each instruction names something to put on the page. A commission says what the
+piece says and where its facts come from, and every sentence in it does one or
+the other. The newsroom’s own account of what it read, ran or left unchecked
+shapes the desk’s choices and stays with the desk: among the reasons below the
+proposed page in `front-page.md`, or among the reasons in `finish.md` when the
+finish files the commission. Where that account leaves a doubt, find the fact
+in the record that answers it, and commission that fact. A first in the world
+is the exception the charter makes. Such a claim stands only as far as the
+search went, so what was searched, when, and the nearest thing found are the
+claim’s scope: a fact the page states beside the claim, not the newsroom’s
+procedure. A commission that sets such a claim asks for all three and hands
+over the record of the search.
 
 Suppose, hypothetically, a budget entry reports a code editor’s release that
 lets blind programmers move through a file by its structure, function by

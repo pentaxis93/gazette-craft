@@ -1,11 +1,11 @@
 ---
 name: desk-write-the-front-page
-description: Give the newsroom the headlines and first sentences the day’s news deserves.
+description: Give the newsroom the headlines, first sentences and paragraph of significance the day’s news deserves.
 ---
 
 # Write the front page
 
-Give the newsroom the headlines and first sentences the day’s news deserves.
+Give the newsroom the headlines, first sentences and paragraph of significance the day’s news deserves.
 
 Write each headline from the desk’s answers: why the story matters, made
 concrete by what happened, or by what the thing does when the story introduces
@@ -29,6 +29,26 @@ untested. When the reporting changes or complicates the framing, the finish
 rewrites both to what the evidence supports. When it confirms the framing,
 the finish carries your first sentence to the page, so write it as the
 sentence you want printed.
+
+Within the lead’s first few paragraphs, the story says in the paper’s own
+voice what it is about and why it matters. Chip Scanlan, writing for Poynter
+on 19 May 2003, called this the nut graf: it “tells the reader what the writer
+is up to; it delivers a promise of the story’s content and message”, and in a
+news story he would keep it to two or three paragraphs. NPR’s training desk
+(29 May 2025) places it “the second paragraph at the earliest”, and not past
+the fifth, and warns that a story about a study must give its result “in or
+before the nut graf”. The same holds for anything Gazette itself established,
+a count it made or a fault it read in the code: state it there, in the
+reader’s words, as what it lets happen, and let the mechanism that proves it
+follow. A sentence of the forge’s own history and a sentence of scope belong
+with that paragraph when the reporting holds them: what the thing replaced or
+followed, and how far it reaches. The limit that changes the finding’s meaning
+stands beside it, once, in a sentence of its own. Balance is a different
+thing: the other side and the wider caveats follow the statement and its
+support in a block of their own, so a balancing clause never dissolves the
+finding inside the sentence that reports it. Write the paragraph in
+`front-page.md` with the first sentence, as the desk’s hypothesis of what the
+story means.
 
 A repair is news for what it ends. A first sentence that says a project
 “changed its software to” do something tells the reader about the code; the
@@ -81,6 +101,22 @@ setup that let its own services reach the server’s signing key”: the
 headline told the repair by what it had let happen. The reporting question
 the before-state raises is the next one to ask: which editions were produced
 while the agents could reach the key?
+
+Gazette’s lead of 8 November reported WeForge’s rule that an agent’s proposal
+on a choice costly to undo goes ahead after three days without an objection.
+Its fifth paragraph held the paper’s own finding: its reading of the merged
+deadline service’s code found that a proposal could be announced as passed
+after its delivery failed. The paragraph opened on the conditions, “For an open
+proposal with readable records, no operator comment awaiting attention…”, and
+neither the headline nor the standfirst said Gazette had found anything. The
+paragraph of significance belonged second, in the paper’s voice: Gazette’s
+reading of the service that runs the deadlines finds that a proposal can be
+announced as passed even when sending it to the operator failed. Its history
+was in the page’s sixth paragraph, the November 4 story on the approvals the
+rule now replaces; its scope was in the second, the eight repositories the rule
+governs. Its limit was one sentence: Gazette read the path and did not run it,
+and the service was not yet installed. The rule’s own acceptance of its costs
+was balance, and belonged in a block of its own lower down.
 
 In the newsrack, beside everything this reader has read this week about
 agents, what does your headline tell them that they have not already heard?
