@@ -1,11 +1,11 @@
 ---
 name: observer-read-the-numbers
-description: Turn the statistics series into a precise account of what moved on the beat.
+description: Turn the statistics series and the statistics record into a precise account of what moved on the beat, today and across weeks.
 ---
 
 # Read the numbers
 
-Turn the statistics series into a precise account of what moved on the beat.
+Turn the statistics series and the statistics record into a precise account of what moved on the beat, today and across weeks.
 
 Read today against yesterday and last week, and check that the dates cover
 comparable captures. WeForge’s totals count Radicle’s own records and Git
@@ -23,6 +23,17 @@ number and distinguish the event from the explanation you still need. A rise
 in signing keys establishes a rise in signing keys; learning who arrived and
 what they intend takes reporting. A quiet total can also hide a consequential
 release. Read the entries behind it.
+
+Read the statistics record across weeks as well as days. Its page of counts
+gives each level today and seven and thirty days before, and the first
+observations of each kind by day with their totals; its codebook says what
+each file, field and name in the record counts. A count you offer the desk
+comes from that page or from a query of the record you can show, written into
+`notebook.md` beside its result, so a reporter and standards can run it again.
+A level that has not moved in thirty days, a first observation of a kind the
+record has rarely seen and a month whose count doubles are each the start of a
+candidate for the long view; the count sizes it, and the reporting says what
+the count is made of.
 
 Say what moved in the first line of `snapshot.md`, in the unit the statistics
 count. That line is the only sentence of the file the reader meets: the press
