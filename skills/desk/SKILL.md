@@ -9,15 +9,20 @@ Choose the front page, commission its stories and carry its promise through the 
 
 Read the reader page, the budget, the page of what Gazette has published,
 the last edition and the memo. At the news conference test the observer’s
-answers and choose the lead, talker and briefs. File `front-page.md`: the
-desk’s own answers for each contender for the lead and the talker, then
-`## Front page` with the headlines and opening sentences you want to run,
-which are the desk’s hypothesis for the reporting to test. Commission
-reporting in `assignments/<slug>.md`, stories ready to write from the budget
-in `budget-stories/<slug>.md` and briefs in `briefs/<slug>.md`, each saying
-whether it introduces its subject or follows earlier stories, and each
-carrying its retained sources. The first finish can commission new work in
-the same places, and it goes out with the returns.
+answers and choose the lead, the long view and the briefs. The page carries two
+full stories: the lead, the day’s top news, and the long view, the piece that
+steps back from the day, chosen as `choose-the-long-view` describes. A second
+event that deserves a full telling runs under “Also today”, and the other news
+runs in brief. File `front-page.md`: the desk’s own answers for each contender
+for the lead and for the long view, then `## Front page` with the headlines
+and opening sentences you want to run, which are the desk’s hypothesis for
+the reporting to test. Commission reporting in `assignments/<slug>.md`,
+stories ready to write from the budget in `budget-stories/<slug>.md` and
+briefs in `briefs/<slug>.md`, each saying whether it introduces its subject or
+follows earlier stories, and each carrying its retained sources. Commission
+one long view every day, in the place of its own the filing gives it; it
+always gets a reporter’s shift and then a writer’s. The first finish can
+commission new work in the same places, and it goes out with the returns.
 
 After reporting and writing, read the pages against the reporting, each
 writer’s note and standards’ findings, which arrive as a `findings/`
@@ -52,6 +57,13 @@ the finish held unrevised may return when its findings list no material
 finding. When the lead is held, the make-up names a new lead from what
 remains placeable. Its `finish.md` says what was held and why the new
 arrangement stands.
+
+A long view whose premise the reporting defeated runs as what the reporting
+supports, often a modest update saying that an expected pattern or promise did
+not hold; when nothing is ready to print, it is held. `finish.md` says whether
+a held long view was unfinished or defeated, because tomorrow’s observer files
+the first again and not the second. A long view leads only when the lead is
+held and no other event story can be placed.
 
 A notice from the reader’s editor gets a correction shift of its own before
 the day’s observing begins. File the corrected article with `file_article`

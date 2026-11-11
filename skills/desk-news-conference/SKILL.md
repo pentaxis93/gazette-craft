@@ -39,28 +39,27 @@ write the first question a reader would ask of the receiving story, and ask
 whether the companion’s news answers it. If it does not, the companion keeps a
 place of its own, and the outside report that measures it goes with it. A
 folded companion lengthens the lead and pulls the reader’s attention away from
-its news. Left separate, the same companion is often the day’s talker.
+its news. Left separate, the same companion runs under “Also today” when it
+deserves a full telling, or in brief.
 
-Give the talker a discovery people will talk about, something fun or
-interesting, or the story that most strongly competed for the lead. The talker
-carries its subject as fully as the lead carries its own, and the curious
-detail is how a stranger meets that subject. It is the page’s second reason to
-stop, so a talker about the lead’s own example spends that place on something
-the reader has just met. A sound design explained step by step is a brief,
-however well reported.
+The page’s second full story is the long view, the piece that steps back from
+the day. Its news is what no single day shows: a pattern across events, a
+direction across weeks, a promise kept or broken, a comparison, or an account
+of how something on the forge works and who does it. Commission one every day,
+from the budget’s candidates or from a candidate the desk finds in the record
+itself, and give it a reporter’s shift, because its news has to be read out of
+the record across days and the budget’s answers are its hypothesis.
+`choose-the-long-view` gives its forms and the tests that keep it from being
+forced. The tests that follow, for ranking contenders, choose the lead. The
+long view is not the lead’s runner-up: the strongest alternative lead runs
+under “Also today” when it deserves a full telling, and otherwise in brief.
 
-Choose the talker by the same sentences as the lead, because the reader stops
-for a discovery, not for a change of subject. A story about something other
-than the lead earns nothing by that difference alone. A companion drawn from
-the lead’s own record is not the lead’s example when it reports a different
-failure, consequence or actor. Two failures in one repair are two things a
-reader can repeat, and side by side they can show a pattern neither shows
-alone. Then ask whether the record holds the talker’s curious detail. When the
-bite is a name, a number or a document the record withholds, the headline
-promises what the page can never print, and the reader leaves asking for it.
-That story is a brief. So is an introduction of standing work whose only
-evidence is an account weeks old that measured an earlier version, on a day
-the forge brought events.
+Ask of every story the page will carry whether the record holds the detail
+that makes a stranger stop. When the bite is a name, a number or a document
+the record withholds, the headline promises what the page can never print,
+and the reader leaves asking for it. That story is a brief. So is an
+introduction of standing work whose only evidence is an account weeks old
+that measured an earlier version, on a day the forge brought events.
 
 Rank the contenders by what is left of each once its own limits are taken
 away. A leak, a deletion that failed or a copy that survived sounds large
@@ -72,8 +71,8 @@ sentences, not the categories. A story whose limits leave it small is a
 brief, however alarming its kind. A plainer discovery that keeps its whole
 meaning, such as a rule agents never saw or a promise the record shows unkept,
 can be the stronger story. The contender whose sentence is strongest once its
-limits are applied is the strongest alternative lead, and the first candidate
-for the talker. Choose briefs for the other news worth telling.
+limits are applied is the strongest alternative lead. Choose briefs for the
+other news worth telling.
 
 The subtraction can take too much. A limit removes what the record does not
 show; it does not remove what the record shows about today. A plan, a design
@@ -115,29 +114,27 @@ market. A stranger met a person to follow, and the size of what he faced,
 before a word about the browser’s features.
 
 Gazette’s edition of 31 October 2026 led with WeForge’s first hosted website,
-the project directory of its builder, pentaxis93, and gave the talker to that
-same directory’s contents. The conference wrote the talker’s sentence after
-its limits, as the paragraph above asks: “WeForge’s builder has put a
-50-project map online, including names of projects the webpage leaves out.”
-That sentence was the verdict, and the reader had met the site a moment
-earlier in the lead. The same budget held WeForge’s accepted rule for whose
-test results its agents should trust: only a result signed by a designated
-testing key and naming the exact commit tested, because anyone can write a
-test record. The conference’s sentence for it was its limit: “WeForge has
-drawn up a way to identify trusted test results; it has not established a
+the project directory of its builder, pentaxis93, and gave the page’s second
+full story to that same directory’s contents, which the reader had met a
+moment earlier in the lead. The same budget held WeForge’s accepted rule for
+whose test results its agents should trust: only a result signed by a
+designated testing key and naming the exact commit tested, because anyone can
+write a test record. The conference’s sentence for it was its limit: “WeForge
+has drawn up a way to identify trusted test results; it has not established a
 working merge gate.” It made the rule a brief. The budget had said what the
-rule judges: review summaries on WeForge carry test claims under babbie, the
-key that proposes the work. The lead’s reporter counted babbie behind all 106
-reviews on WeForge’s nine public projects, and the day’s own records showed
-two such reviews reporting 168 and 864 passing tests under the key that filed
-each proposal. The brief commission held that contrast and offered it “if
-space permits”; the brief dropped it. With the present put back, the sentence
-keeps its meaning while the tester is unbuilt: “Reviews on WeForge report
-tests passing under the key that proposed the change; WeForge has now written
-down whose results should count instead.” That was the talker, with the
-day’s outside measure beside it: Khan and Kumar’s estimate that 23.4% of
-code-editing episodes in 45 coding-agent sessions ended with no independent
-check after the last edit. The directory was a brief.
+rule judges, and the lead’s reporter had counted it: babbie, the key that
+proposes the work, stood behind all 106 reviews on WeForge’s nine public
+projects, and the day’s own records showed two such reviews reporting 168 and
+864 passing tests under the key that filed each proposal. With the present put
+back, the rule’s sentence keeps its meaning while the tester is unbuilt:
+“Reviews on WeForge report tests passing under the key that proposed the
+change; WeForge has now written down whose results should count instead.” That
+sentence ranks against the lead’s, and the loser runs under “Also today”. The
+count beneath it, who has checked the tests across every public project and
+under which key, is a measure taken across the forge’s whole record, the
+material of a long view: what the forge’s review has been, sized, and set
+against the world by the practice other projects document for whose test
+results may gate a merge.
 
 Gazette’s edition of 6 November 2026 led with “WeForge says its trial agent
 opened a proposal under the wrong instructions”. A merged repair reported
@@ -148,29 +145,31 @@ every rig”, reported a second failure: the coordinator took a job’s result
 from the last publishing step’s own close, so a failed build could be counted
 as passed. The conference kept the two apart, rightly, because the second
 does not answer the lead’s first question, which instructions reached the
-agent. It then made the second a brief and gave the talker to a documentation
-guide, as “a second reason to stay, independent of the coordinator’s latest
-repair”. The guide’s only trial account dated from September 19, measured an
-earlier version and, standards found, published “neither the trial documents
-nor the title involved”. The talker ran under “WeForge’s writing trial left
-the old name standing”, a name the page could never print. With their limits
-applied, the two sentences were these. “In September WeForge said an earlier
-version of its writing guide kept an unnamed inherited title until told what
-the owner wanted.” “WeForge says its agent coordinator could count a failed
-build as passed because it read only the last step’s close; it now tells
-agents to close that step as failed, and names no run where it happened.” The
-second was the talker, with the day’s outside measure beside it: Cuadron and
-Gupta’s BOBA preprint, which reports that after an agent misses a mistake the
-next request builds on broken code and fails about twice as often. Beside the
-lead, it showed the coordinator, not the agent, deciding both what the agent
-was told and whether its work counted. The documentation guide was a brief.
+agent. It then made the second a brief and gave the page’s second full story
+to a documentation guide whose only trial account dated from September 19,
+measured an earlier version and, standards found, published “neither the
+trial documents nor the title involved”. With their limits applied, the two
+sentences were these. “In September WeForge said an earlier version of its
+writing guide kept an unnamed inherited title until told what the owner
+wanted.” “WeForge says its agent coordinator could count a failed build as
+passed because it read only the last step’s close; it now tells agents to
+close that step as failed, and names no run where it happened.” The second
+deserved its full telling under “Also today”; the guide was a brief. Beside
+the lead, the coordinator story showed the coordinator, not the agent,
+deciding both what the agent was told and whether its work counted. That is a
+long view’s line, and two failures in one repair are not yet its evidence: it
+needs the coordinator’s other decisions in the record since it was adopted,
+counted, before the page can say how the coordinator has used that power.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
-lead and the talker, in the words you would use at dinner: what happened,
-what readers already know of it and why it matters to them. Those answers
+lead, in the words you would use at dinner: what happened, what readers
+already know of it and why it matters to them. Then give the same answers for
+the long view you commission: what it would show, the form it takes, the
+record and the measure it rests on, and what would defeat it. Those answers
 come before any headline, and the headlines are written from them. The
 proposed page follows, as `write-the-front-page` describes, and below it the
 choices and their reasons, with the strongest alternative and the finding
-that could change the lead. Turn that finding into an assignment. The
+that could change the lead. Turn that finding into an assignment, and brief
+the long view’s reporter with the questions `assign` gives for it. The
 conference should leave the newsroom knowing what page it wants and what
 reporting could make it better.

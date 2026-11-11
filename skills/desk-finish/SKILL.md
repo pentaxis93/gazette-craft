@@ -63,6 +63,20 @@ its meaning in a reader’s life. Find that meaning in your own reporting and ca
 through the top of the page. Check the population and period behind such a
 claim so the more arresting headline remains the supported one.
 
+The long view is finished by the same tests and two of its own. When it steps
+back from the event the lead reports, each names the other in one sentence, and
+the long view does not retell the event: cut a retelling to the sentence that
+names the lead, since the reader has just met it there. When the reporting
+defeated its premise, the finding is the news, and the desk’s first choice is
+to run the piece the reporting supports, often a modest update saying that an
+expected pattern or promise did not hold, at the size the record gives it.
+Rewrite its top to that finding; a top that still announces the pattern over a
+body that reports its absence claims what the body takes back. When nothing is
+ready to print, hold it, and say in `finish.md` whether it was held as
+unfinished or because its premise was defeated. An unfinished long view returns
+to tomorrow’s budget with its reporting and the question still open; a defeated
+one does not return as it was, and its finding goes to the notebook.
+
 A limit can reach the page as a general truth where the reporting holds the
 particular fact. A sentence true of every key on every forge tells the reader
 nothing about this one. Find each such sentence, ask what the reporting
@@ -189,36 +203,36 @@ record, who stands behind the work. A key named on the page gets its
 description the first time: what it files, and how much.
 
 Gazette’s edition of 8 November 2026 led with “WeForge adopts a rule: three
-days of human silence lets an agent proceed”. Its talker reported WeForge’s
-own design saying that nobody read the inbox called “human” that its agents
-were told to write to. The talker’s reporter traced the deadline service,
-filed for merge late on November 7, and found that when sending a proposal and
-its reminder both failed quickly, the service still told the coordinator at
-the deadline that the proposal had passed. The finish rightly carried the
-finding into the lead, as paragraph 5: “For an open proposal with readable
-records, no operator comment awaiting attention and no act reserved for a
-person, a failed retry can be followed by a passage message once the deadline
-expires.” The rule held the words that gave the finding its meaning: “The
-floor of 24 hours, the reminder and the exception bound it.” The finish should
-have printed, as paragraph 4: “WeForge’s rule names three limits on that cost:
-the 24-hour floor, a reminder two-thirds through the window and the exception
-for acts only a person can do. In the deadline service WeForge merged at
-00:02 UTC today, the reminder can fail without stopping the clock. Gazette’s
-reading of its code finds that when sending the proposal and its reminder
-both fail quickly, the service still tells the coordinator at the deadline
-that the proposal passed. WeForge has recorded no such case, and the service
-is not yet installed.” Both pages instead called the service unmerged. The
-reporting had last seen it open; it merged at 00:02:45 UTC, 48 minutes before
-the edition went out, and neither page tied the status to the time it was
-seen. The next day’s talker said so openly, “described this failure path but
-wrongly called the service unmerged”, where the writer’s “The service is now
-merged” would have hidden it. That talker printed the rule’s words in
-paragraph 2, and the move worked. It left the coordinator’s new instruction,
-to “proceed, and close it” when the service announces a pass, in paragraph 5,
-and gave the conditions a paragraph of three sentences of their own. Its
-first paragraph should have ended: “WeForge’s new instructions tell the
-coordinator to ‘proceed, and close it’ when that message arrives.” The
-conditions belonged in one sentence after it.
+days of human silence lets an agent proceed”. Its second full story reported
+WeForge’s own design saying that nobody read the inbox called “human” that its
+agents were told to write to. That story’s reporter traced the deadline
+service, filed for merge late on November 7, and found that when sending a
+proposal and its reminder both failed quickly, the service still told the
+coordinator at the deadline that the proposal had passed. The finish rightly
+carried the finding into the lead, as paragraph 5: “For an open proposal with
+readable records, no operator comment awaiting attention and no act reserved
+for a person, a failed retry can be followed by a passage message once the
+deadline expires.” The rule held the words that gave the finding its meaning:
+“The floor of 24 hours, the reminder and the exception bound it.” The finish
+should have printed, as paragraph 4: “WeForge’s rule names three limits on that
+cost: the 24-hour floor, a reminder two-thirds through the window and the
+exception for acts only a person can do. In the deadline service WeForge merged
+at 00:02 UTC today, the reminder can fail without stopping the clock. Gazette’s
+reading of its code finds that when sending the proposal and its reminder both
+fail quickly, the service still tells the coordinator at the deadline that the
+proposal passed. WeForge has recorded no such case, and the service is not yet
+installed.” Both pages instead called the service unmerged. The reporting had
+last seen it open; it merged at 00:02:45 UTC, 48 minutes before the edition
+went out, and neither page tied the status to the time it was seen. The next
+day’s follow-up said so openly, “described this failure path but wrongly called
+the service unmerged”, where the writer’s “The service is now merged” would
+have hidden it. That follow-up printed the rule’s words in paragraph 2, and the
+move worked. It left the coordinator’s new instruction, to “proceed, and close
+it” when the service announces a pass, in paragraph 5, and gave the conditions
+a paragraph of three sentences of their own. Its first paragraph should have
+ended: “WeForge’s new instructions tell the coordinator to ‘proceed, and close
+it’ when that message arrives.” The conditions belonged in one sentence after
+it.
 
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
@@ -252,32 +266,32 @@ that particular stake. The finish is the last hand on the words before the
 edition goes to press.
 
 Gazette’s edition of 4 November 2026 led with “WeForge opens the private
-instructions behind its agents’ code”, the opening of Method, the
-instructions and programs that tell WeForge’s coding agents how to review,
-merge and deliver code. The reporter’s account of why it matters found the
-sentence to repeat: the merge checker “asks the forge whether code merged at
-the commit the workflow says it tested, but accepts absent automated test
-results.” The writer’s standfirst ended on it: “—and what its merge checker
-cannot prove.” The finish replaced that standfirst with the reviewer’s
-objection, which paragraph 3 then repeated. It moved four sentences of
-counts, keys and caveats up to paragraph 2, which pushed the checker from
-paragraph 6 to paragraph 7. Its note recorded the move of the counts and
-said nothing about the standfirst it had dropped. The page’s table printed
-Method’s rule that changed content needs fresh review. The lead’s reporter,
-the talker’s reporter, standards and the observer had each recorded that
-neither change Method merged on November 3 carries an accepting review in
-its record, and one of those changes is the Rust replacement for that same
-checker. The finish should have kept the writer’s standfirst and given the
-maker one sentence: “Its 359 commits since September 15 credit pentaxis93,
-and every issue, proposal and review was filed under one key, babbie.” Under
-the table it should have printed: “Neither change Method merged on November
-3, among them the Rust replacement for this checker, carries an accepting
-review in its record.” The same sentence belonged in the talker, beside the
-key that filed and merged the Rust proposal. The reporter had also credited
-the practices Method adapts, Superpowers, to Jesse Vincent and Prime Radiant,
-and the page called them only “separately supplied”. On 3 November the finish
-had made the same move, carrying the lead’s seven failed copy runs from
-paragraph 8 down to paragraph 10.
+instructions behind its agents’ code”, the opening of Method, the instructions
+and programs that tell WeForge’s coding agents how to review, merge and deliver
+code. The reporter’s account of why it matters found the sentence to repeat:
+the merge checker “asks the forge whether code merged at the commit the
+workflow says it tested, but accepts absent automated test results.” The
+writer’s standfirst ended on it: “—and what its merge checker cannot prove.”
+The finish replaced that standfirst with the reviewer’s objection, which
+paragraph 3 then repeated. It moved four sentences of counts, keys and caveats
+up to paragraph 2, which pushed the checker from paragraph 6 to paragraph 7.
+Its note recorded the move of the counts and said nothing about the standfirst
+it had dropped. The page’s table printed Method’s rule that changed content
+needs fresh review. The lead’s reporter, the second story’s reporter, standards
+and the observer had each recorded that neither change Method merged on
+November 3 carries an accepting review in its record, and one of those changes
+is the Rust replacement for that same checker. The finish should have kept the
+writer’s standfirst and given the maker one sentence: “Its 359 commits since
+September 15 credit pentaxis93, and every issue, proposal and review was filed
+under one key, babbie.” Under the table it should have printed: “Neither change
+Method merged on November 3, among them the Rust replacement for this checker,
+carries an accepting review in its record.” The same sentence belonged in the
+day’s second full story, beside the key that filed and merged the Rust
+proposal. The reporter had also credited the practices Method adapts,
+Superpowers, to Jesse Vincent and Prime Radiant, and the page called them only
+“separately supplied”. On 3 November the finish had made the same move,
+carrying the lead’s seven failed copy runs from paragraph 8 down to paragraph
+10.
 
 The snapshot is read the same way. The press prints the table from the
 statistics and, under it, only the first line of `snapshot.md`; the rest of
@@ -335,9 +349,12 @@ that only makes up. The words are settled: the page prints the text standards
 read, so this finish revises nothing and holds everything the closing check
 held. What remains is the page. Picture it in the newsrack without the held
 story. When the lead is gone, the strongest story still placeable takes the
-top, and the arrangement beneath it is read again for what it now teaches. A
-story the earlier finish held without revising may return to the page when
-its findings list no material finding. One it revised and held stays held,
-since standards never read that revision, and so does one whose material
-finding no revision has answered. `finish.md` says what was held, what leads
-and why.
+top, and the arrangement beneath it is read again for what it now teaches. The
+long view takes the top only when no other event story can be placed, and it
+then runs as a lead, without its label. When the closing check holds the long
+view, its place stays empty only because the piece is held; another full story
+the reporting showed to be a long view may take it. A story the earlier finish
+held without revising may return to the page when its findings list no material
+finding. One it revised and held stays held, since standards never read that
+revision, and so does one whose material finding no revision has answered.
+`finish.md` says what was held, what leads and why.
