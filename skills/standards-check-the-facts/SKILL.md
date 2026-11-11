@@ -50,6 +50,23 @@ what it already does and how far it reaches, and keeps the status the record
 gives it: an open patch is restored as an open patch doing all its record
 shows, and a release as a release.
 
+Read the top for its subject before its numbers. Find the story’s central
+noun, the thing its headline counts, measures or follows, and ask whether a
+reader who knows nothing of WeForge could say, from the page, what that thing
+is and how it works by the time the page first counts or measures it. An
+everyday word passes this no more than a project’s term does: “copies” tells
+the reader there are copies, not what they copy or what is done with them. A
+page that counts its subject before it says what the subject is and how it
+works, or never says how it works, has never said what its subject is, and
+the finding is material. Its repair is that account in the reader’s words,
+taken from the reporting and the retained sources and set before the first
+count; where the top has to be rewritten around it, the desk returns the
+piece to its writer. The craft’s own trial of the long view, on its replayed
+page of 11 November 2026, counted “19 local copies” in its headline and first
+two paragraphs, said in its third what they were copies of, and never said
+how a copy works. Its findings checked every count and passed the page, and a
+reader finished it unable to say what had grown to 19.
+
 A description in the reader’s words is checked for its meaning. Where the
 page names a thing by what it does and the record names it by the project’s
 own term, read the description against the record: it means what the record
