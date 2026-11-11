@@ -11,13 +11,19 @@ Decide what the reader will understand at the end and choose one idea to carry
 it. The headline is a promise the first paragraph keeps. Make the headline,
 standfirst and first paragraph tell a stranger what happened and why it
 matters, with each adding something. Order the rest by what that reader will
-want to understand next.
+want to understand next. In a lead, the paragraph that says in the paper’s own
+voice what the story is about and why it matters follows the news, within the
+first few paragraphs and never past the fifth. Anything Gazette itself
+established, a count it made or a fault it read in the code, is stated there as
+what it lets happen, and the mechanism that proves it follows. The limit that
+changes its meaning stands beside it once; the other side and the wider caveats
+follow in a block of their own.
 
-A lead or talker runs as long as its news and rarely past six hundred words;
-a brief is a paragraph. Keep the detail that reveals a consequence or makes a
-difficult relationship clear. Read sentences aloud and give each one a job.
-Keep attribution where the reader needs to know who recorded, released, wrote
-or reported a thing, and for any claim, allegation or theory; trust the
+A lead or a long view runs as long as its news and rarely past six hundred
+words; a brief is a paragraph. Keep the detail that reveals a consequence or
+makes a difficult relationship clear. Read sentences aloud and give each one a
+job. Keep attribution where the reader needs to know who recorded, released,
+wrote or reported a thing, and for any claim, allegation or theory; trust the
 reader with the rest. Wider reporting earns a place when it helps the reader
 see why the story matters. Attribute it in the sentence to the outlet that
 reported it, and keep it apart from what Gazette established.
@@ -111,12 +117,12 @@ the server. The test runs against stand-ins for the real server; the
 approval reports that all 605 of the proposal’s tests pass.” The gap, the
 fix, the test, its limit and the count are all still on the page.
 
-A follow-up meets readers who saw the earlier story and readers who never
-did. Open on the development, the thing readers have not yet heard, and tie
-it to its day. Then give one paragraph of background that lets the story
-stand alone, naming the earlier Gazette story and its date in a sentence. The
-paragraph shrinks as a series runs, since each earlier story carries more of
-the history; the same day’s talker needed one sentence: “Gazette’s October 23
+A follow-up meets readers who saw the earlier story and readers who never did.
+Open on the development, the thing readers have not yet heard, and tie it to
+its day. Then give one paragraph of background that lets the story stand alone,
+naming the earlier Gazette story and its date in a sentence. The paragraph
+shrinks as a series runs, since each earlier story carries more of the history;
+the same day’s second full story needed one sentence: “Gazette’s October 23
 story, ‘Seven of WeForge’s 57 merged changes have no recorded review,’
 described how Explorer marks approvals of earlier versions.” A follow-up that
 overturns says in that paragraph what the earlier story led readers to expect
