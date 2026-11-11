@@ -52,6 +52,16 @@ The story you file tells every thing in these words, with each source
 reference beside the sentence it supports, so standards can follow the plain
 description to the record that holds the term.
 
+An everyday word can still leave the reader without the thing. The story’s
+central noun, the thing its headline counts, measures or follows, reaches the
+reader first as what it is and how it works, and only then as a number: what
+it is made of or a copy of, who made it, and what it does when it works, in a
+sentence or two the reader could repeat. The count, the growth and the cost
+follow, and mean something because the reader knows what is being counted. A
+count printed ahead of that account asks the reader to hold a number for a
+thing they cannot picture, and a reader who stops there has learned only that
+something grew.
+
 John Markoff reported a computer “virus” for The New York Times News Service
 in “Computer Network Disrupted by ‘Virus’” (3 November 1988; the Times printed
 it the next day). Its first sentence told the news: a nationwide Department of
@@ -94,5 +104,23 @@ terms. The record line behind it gave the reader’s version: the list still
 offered a job as ready to take while the job it waited on in another project
 was unfinished.
 
+The craft’s own trial of the long view, on its replayed page of 11 November
+2026, ran “WeForge keeps 19 local copies to adapt its borrowed agent
+workflow”. Its first paragraph said the forge’s “lists of modified copies
+grew from five files to 19”, and its second that Gazette “undid the specified
+edits” and found every file matched “the fingerprints WeForge recorded”. Only
+the third said what the copies were copies of, and no paragraph said how a
+copy works. Every word was an everyday one, and a reader finished the top
+knowing that a number had grown and not what it counted. The reporting held
+the account. Each copy is WeForge’s own copy of a file from Gas City or
+Superpowers, a workflow definition or a prompt, with one small edit, and Gas
+City loads it in place of the original. Two lists record each edit and a
+fingerprint of the original file, and a test undoes each edit and checks
+that what remains is the original. Told in that order, the news is plain: to
+fit borrowed tools to its own use, WeForge keeps edited copies of their
+files, the copies grew from 5 to 19 between 9 and 10 November, and each
+must be checked again whenever the borrowed tools are upgraded.
+
 Read the story aloud, once through, to the reader on the reader page: at which
-word do they stop?
+word do they stop, and before the first number, can they say what the story’s
+subject is and how it works?
