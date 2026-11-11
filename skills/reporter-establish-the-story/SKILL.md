@@ -16,9 +16,23 @@ undertaking’s purpose with what it actually makes available. A finding that
 defeats the premise is the news, and it goes to the desk as news. Outside
 reporting, research and comparable attempts can reveal the question a
 repository’s own account leaves untouched; record each such report as the
-outlet’s own, so the page can attribute it to them. Read the page of what
-Gazette has published for what readers have been told, so you know when your
-evidence takes an earlier story further or overturns it.
+outlet’s own, so the page can attribute it to them.
+
+Read the page of what Gazette has published twice. Read it first for the
+undertaking: what readers have been told about this project and this piece of
+work, so you know when your evidence takes an earlier story further or
+overturns it. Then read it for the kind of event: what else the paper has
+reported failing, or working, for the same reason somewhere else on the forge.
+One failure is an incident. The same failure in a second project, a week
+apart, is something the forge’s agents do, and that is what the event
+demonstrates. The reader follows agents and wants to know which of the two
+they are reading. Test the likeness by cause, not by outcome. Two builds that
+stopped are not alike, but two agents that each followed the instruction that
+ranked highest and failed their task are alike. When the likeness holds, name
+the earlier stories in the hand-over by date and headline, and write the one
+sentence that joins them. The paper’s own record of the same failure measures
+the event on the forge where it happened. An outside study measures it only
+from a distance, so give the desk both, the paper’s record first.
 
 An interview can lead you to the right files or explain how a mechanism
 works. Follow those leads until the retained record establishes the finding.
@@ -71,19 +85,26 @@ still a significant share. The claim came from outside the project; the
 repository and the reporting behind it tested the claim, with the unknowns
 in plain view.
 
-Wikinews reported “GNU Hurd operating system: first user program run using
-L4 microkernel” (5 February 2005, Creative Commons Attribution 2.5): Marcus
-Brinkmann had finished the process initialization code, and a program
-called banner became the first user application to run on the GNU Hurd over
-the L4 microkernel. The story quoted his message to the project’s mailing
-list, “The dinner is prepared!”, and stated the limit in its next sentence:
-“However, the kernel’s current feature set is very limited.” Then it quoted
-Brinkmann’s later posting: “With my glibc port, I can already build simple
-applications, but most won’t run because they need a filesystem or other
-gimmicks (like, uhm, fork and exec)”. A stranger learned that the GNU
-Project’s kernel, in development since 1990, had run its first program on a
-new foundation, and how little ran on it yet. The developer’s own record
-gave the milestone its size.
+Gazette’s edition of 11 November 2026 led with “WeForge says its recovery
+build stalled because its agent followed the rules”. A Codex worker had
+refused an update its task required, because its general instructions let it
+update only its own step. The reporter’s account of what readers had been
+told listed this build’s stories of November 9 and 10 and an earlier
+delivered repair. It did not list three earlier items. On November 6 Gazette
+had reported a trial agent that opened a proposal under the wrong
+instructions, because project settings ranked Gas City’s defaults above
+WeForge’s own. On November 7 it had reported “WeForge’s review kept a checker
+that accepted February 30”, where review kept the weaker checks “because its
+plan specified them”. On November 8 a brief had reported that WeForge’s
+finishing guide says following the plan is not enough. In the first two, as
+in this one, an agent did what its instructions said and failed the work, and
+the third shows WeForge already knew the risk. The page measured the clash against a preprint finding that fixed
+agent-control mechanisms help some tasks and hurt others, and it never told
+the reader that this was the third case in six days. The hand-over should
+have carried: “This is the third time in six days Gazette has reported a
+WeForge agent failing its work by obeying its instructions: on November 6 a
+trial agent followed the settings that ranked highest, and on November 7 a
+review kept a checker that accepted February 30 because the plan said so.”
 
 Gazette’s edition of 2 November 2026 led with WeForge’s first trial of Gas
 City, which it adopted so that a coordinating agent, not its human operator,
