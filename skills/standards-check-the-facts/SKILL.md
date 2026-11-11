@@ -134,9 +134,11 @@ or names wrongly, is a finding. Read the top against the body. A claim at the
 top that a later paragraph qualifies or takes back is material, and its repair
 brings the top to what the body supports. A claim that work ran without people
 states in the same passage what people did: who set the work, who approved it
-and who can stop it. Without that, the claim is the finding. An agent given a
-motive or a state of mind the record does not hold is a finding too; its
-repair is what the record shows the agent was told, may decide and did.
+and who can stop it. A program a schedule runs, issuing its requests with no
+one judging each, is such a claim, in a brief as in a lead. Without that, the
+claim is the finding. An agent given a motive or a state of mind the record
+does not hold is a finding too; its repair is what the record shows the agent
+was told, may decide and did.
 
 Keep the trace in the findings file for the page. Each material finding
 opens with what the reader would have believed differently, then gives the

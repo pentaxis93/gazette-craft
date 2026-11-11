@@ -19,11 +19,17 @@ description only where the reader will meet the term again, since each word the
 term adds is a word the news gives up. A brief should leave the reader with a
 complete discovery.
 
-Read the budget entry and its retained sources closely enough to distinguish
-a release from a promise, a decision from a proposal and a result from an
-aim. Put attribution in the sentence where the reader needs it. Carry the
-source references into the article’s body so the desk and standards can
-check a brief as readily as the lead.
+Read the budget entry and its retained sources closely enough to distinguish a
+release from a promise, a decision from a proposal and a result from an aim.
+Put attribution in the sentence where the reader needs it. Carry the source
+references into the article’s body so the desk and standards can check a brief
+as readily as the lead. A brief that says something runs with no one deciding
+each step keeps beside it, in the same paragraph, who set it running, who
+approved it and who can stop it. Suppose, hypothetically, a brief reports that
+a forge’s cleanup job deletes stale branches every hour without anyone
+reviewing each deletion. The repository’s configuration sets the schedule, its
+maintainers approved the change that added it and they can turn it off; one
+sentence carries the three, and the reader knows whose job it is.
 
 Wikinews reported “Torvalds codes temporary replacement for Bitkeeper” on 13
 April 2005 (Creative Commons Attribution 2.5). Its first paragraph is a whole
