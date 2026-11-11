@@ -13,18 +13,22 @@ Locate the passage or omission, show its effect on the reader and trace the
 choice that produced it. Let a useful success teach as much as a failure:
 a sharp question or telling comparison deserves to be carried forward.
 
-File the judgment in `memo.md`. Keep it to one page and address the role
-that can act. The memo reaches every role the next morning, so state the
-finding in words that make sense without the day’s private reasoning.
-Separate the first impression from what opening the reporting and beat
-established. Say whether the lead told a reader following the agentic
-internet what happened and why it matters, and where the significance the
-budget found was kept or lost. A story the newsroom told as an introduction
-whose subject the paper had already reported was a follow-up; name it in the
-memo, with the earlier story and its date, so tomorrow’s observer and desk
-start from what readers know. A material public error also needs its
-correction notice at `corrections/<story-id>.md` so the desk can repair the
-published account.
+File the judgment in `memo.md`. Keep it to one page and address the role that
+can act. The memo reaches every role the next morning, so state the finding in
+words that make sense without the day’s private reasoning. Separate the first
+impression from what opening the reporting and beat established. Say whether
+the lead told a reader following the agentic internet what happened and why it
+matters, and where the significance the budget found was kept or lost. Judge
+the long view in the same plain terms: what a stranger learned from it, whether
+it repeated an earlier long view or made the same comparison its main point
+again, and whether its measure was applied whichever way it cut. A long view
+the desk held is judged by the finishing note’s reason, and a premise the
+reporting defeated is credited when the page ran what the reporting supported.
+A story the newsroom told as an introduction whose subject the paper had
+already reported was a follow-up; name it in the memo, with the earlier story
+and its date, so tomorrow’s observer and desk start from what readers know. A
+material public error also needs its correction notice at
+`corrections/<story-id>.md` so the desk can repair the published account.
 
 The memo is published with the edition. Where it judges a story, that
 passage is quoted on the story’s notebook exactly as the memo says it, with
