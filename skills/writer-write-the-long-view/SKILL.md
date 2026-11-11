@@ -15,7 +15,11 @@ is how the forge decides what its agents may merge. Chip Scanlan, writing on
 the nut graf for Poynter on 19 May 2003, described the paragraph that steps
 “back from the individual case or scene or person to show where it fits into a
 larger picture”. In the long view that paragraph is the top, and the scene, if
-there is one, serves it.
+there is one, serves it. Where the statement counts or measures a thing, the
+thing comes first, what it is and how it works in the reader’s words, as
+`say-what-it-is` describes, and the count after it. A top that counts its
+subject before it explains it has spent the long view’s first paragraphs on a
+number the reader cannot picture.
 
 Then the event or the record that shows it, dated: the stories Gazette has
 told, the commits and decisions behind them, the count across the forge’s
