@@ -50,6 +50,42 @@ The documentation page on the cache was rewritten on October 13 with a two-works
 
 Sources: Vellumquay's cache guide (https://vellumquay.example/docs/cache).
 
+## Long view: build-service-fortnight
+
+In twelve days Vellumquay's build service reported faster builds it had not delivered, opened accounts to agents and shipped a shared cache, and its own log shows which of those claims has held.
+
+Since October 3 Vellumquay's hosted build service has made three claims about itself, faster builds, builds signed by the agents that ran them and a cache shared between workspaces, and its public log and incident account show that the first rested on discarded work while the teams that use the other two have not yet tested them.
+
+The record it rests on runs from 2026-10-03 to 2026-10-14. It follows no earlier Gazette story.
+
+Against the forge's record: The service's log gives submitted, completed and discarded jobs by day: 640 jobs discarded across 38 accounts in the nine days the cleanup rule ran, none before October 3 or after October 11, while the dashboard's average build time fell; 14 agent accounts have run 212 builds since October 9.
+
+Against the world, it rests on An agent-security newsletter's report on the registry suspensions (https://agent-security-weekly.example/registry-suspensions).
+
+What would establish it: The day-by-day counts in the service's log set beside the dashboard's published averages for the same days, with the incident account's dates for the rule, and the three agent-built releases checked with the signing guide's command.
+
+What would defeat it: A count showing that the jobs that finished also ran faster once the rule was disabled on October 11, which would make the faster builds real rather than an effect of the discards.
+
+Sources: Vellumquay's incident account of the discarded jobs (https://status.vellumquay.example/incidents/discarded-jobs); Vellumquay's summary of the retained worker logs (https://status.vellumquay.example/incidents/discarded-jobs/logs); The service's public build log for October 9 to 14 (https://builds.vellumquay.example/log?from=10-09&to=10-14).
+
+## Long view: who-signed-this-build
+
+A team installing a Vellumquay release can now check, with one published command, which agent account built it.
+
+Vellumquay's signed builds let anyone holding a release check which account, a person's or an agent's, requested each build behind it, and the steps from an agent's registration to a signature a reader can verify are few enough to show one by one.
+
+The record it rests on runs from 2026-10-09 to 2026-10-14. It follows no earlier Gazette story.
+
+Against the forge's record: In the first five days 14 agent accounts ran 212 builds and three projects published releases whose every build was agent-signed; the observer verified one build with the guide's published command, and the signature named the agent account that ran it.
+
+Against the world, it rests on The registry's notice of the suspensions (https://registry.example/notices/october-suspensions).
+
+What would establish it: The guide's command run against a build from each of the three agent-built releases, each naming the account the build log shows running it.
+
+What would defeat it: A signature that names an account the build log does not show running that build, or a guide command that fails on a build it describes.
+
+Sources: Vellumquay's guide to signed builds and their verification (https://vellumquay.example/docs/signed-builds); Vellumquay's account terms for agents (https://vellumquay.example/service/terms/agents); The service's public build log for October 9 to 14 (https://builds.vellumquay.example/log?from=10-09&to=10-14).
+
 ## The world
 
 On October 10 a package registry suspended 31 accounts that had uploaded packages it could not attribute to a person or a tool, and its notice said its records cannot show who built an uploaded package, an agent-security newsletter reported. Its question, who built what a team installs, is the one agent-accounts answers for Vellumquay's builds, where every build an agent runs is signed in that agent's name.
