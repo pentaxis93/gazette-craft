@@ -34,6 +34,25 @@ of long-missing records could enlarge the story. The assignment gives the
 reporter both possibilities and the reader's stake: what it took to resume
 lending.
 
+Brief the long view's reporter with six questions, which Chip Scanlan sets
+out as William Blundell's for developing a story (Poynter, 13 March 2003). Its
+history: where the development began, who began it and which events turned
+it. Its scope: how far it reaches, across how many projects, agents or people,
+and how much work rides on it. Its reasons: why it is happening, and what on
+the forge or around it drives it. Its impacts: whom it helps or hurts, and by
+how much. Its opposition: who is acting against it, and whether that is
+working. Its future: where it leads if it goes on, as those involved see it.
+Blundell weighed all six on every story and expected only some to matter, so
+the brief says which the long view turns on and which can be one sentence.
+Scanlan saw them as a map for the reporting before any writing: "As a roadmap
+for research, reporting and interviews, they offer powerful assistance with
+the reporter's daily dilemma: developing expertise on deadline." A story that
+reports one failure and its repair has answered the first half of one of
+them: the move against the failure is there, and whether it is working is
+not. Name the form the desk chose and what would defeat its premise, and give
+the reporter the earlier stories the piece follows, the record across days
+and the measure the budget offered.
+
 Before you write the question, read the record the story turns on, whether a
 decision, a release note or an incident account, for what it says about the
 present. Who does the work now? Who directs it and sets its pace? What went
