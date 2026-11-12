@@ -60,6 +60,22 @@ ended it. When the reporting holds a second program that made the opposite
 choice, say why each chose as it did, from each one’s own record, so the
 reader meets two decisions rather than one program that missed a fix.
 
+Standing work is news for the day something touched it. A brief that
+introduces a mechanism the reader has not met, such as a check, a rule or a
+record kept since last week, owes the reader a reason it is in today’s paper.
+A sentence that opens “Since November 9” tells them the news is old. The
+reason is usually in the day’s own record: the change the mechanism checked,
+the job it stopped, the failure it let through, the program that changed
+around it. Ask of every standing mechanism what today’s record did to it or
+with it, and look in the other stories’ reporting as well as its own entry,
+since the day’s event is often another story’s subject. Put that event in the
+first sentence and let the mechanism follow as what it does to that event. A
+check the newsroom ran on the mechanism, however clean its result, is the
+measure, a sentence after; it is rarely the opening. When a peg is named in
+the commission, it is the opening, not the closing limit. When nothing in the
+day touched the mechanism, tell it by what it lets someone do, at that size,
+and say why it matters now.
+
 Peter Prichard’s *The Making of McPaper* (1987, p. 6) tells how the Malaga
 crash reached USA Today’s first edition. The first try, “55 die in fiery
 crash”, was “old news that had been in newspapers and on radio and
@@ -117,6 +133,24 @@ rule now replaces; its scope was in the second, the eight repositories the rule
 governs. Its limit was one sentence: Gazette read the path and did not run it,
 and the service was not yet installed. The rule’s own acceptance of its costs
 was balance, and belonged in a block of its own lower down.
+
+Gazette’s edition of 12 November 2026 ran the brief “WeForge checks the edits
+it makes to borrowed instructions”. WeForge keeps edited copies of instruction
+files borrowed from other projects, records each edit beside a fingerprint of
+the original, and tests that undoing the edits gives back the original. The
+conference’s commission named the peg, the worker rule WeForge had repaired
+again on November 11. Its proposed opening, though, made Gazette’s own check
+the news: all 19 copies matched. The brief opened “Since November 9” and
+reached the peg in its last sentence. The long view’s reporter had read that
+repair’s commit the same morning. It changed the borrowed worker rules and, in
+the same commit, amended the record of declared edits the check tests. The
+opening should have read: “When WeForge rewrote its agents’ borrowed worker
+rules on November 11, it recorded the edit, and its test checks that the file
+differs from the original only by the edits WeForge has declared.” Gazette’s
+recomputation of all 19 copies was the measure for the next sentence. The
+edition before had made the same move. Its second brief described a rule
+“implemented November 8”, when the same program had lost one of its duties
+on the morning of November 10 and changed again that evening.
 
 In the newsrack, beside everything this reader has read this week about
 agents, what does your headline tell them that they have not already heard?
