@@ -63,8 +63,14 @@ profile. Where the earlier long views took one form, ask first what each other
 form would make of today’s material, and choose the one the record carries
 best. A run of one form gives the reader the same kind of knowledge each day,
 however its subjects differ. Apply the measure whichever way it cuts: the
-record can show a promise broken or a pattern that did not form as surely as
-one that did.
+record can show a promise kept or broken, a pattern that formed or did not,
+a repair that held or failed. A long view that reads the record only for what
+went wrong has forced its piece as surely as one that found a trend the record
+does not hold. Gazette’s first long view, of 12 November, was headlined “Four
+WeForge failures began with agents following instructions” over a body that
+reported the fourth attempt at the recovery tools reaching merge on November
+10; the week’s record held the mending as well as the failures, and the piece
+owed the reader both at their size.
 
 A thin day makes a modest long view. When the candidates are weak, choose the
 update or the explainer the record supports, at the size the record gives it:
