@@ -7,53 +7,34 @@ description: Give every role one page of plain judgment it can use tomorrow.
 
 Give every role one page of plain judgment it can use tomorrow.
 
-Choose the success and failure that most changed what the reader learned.
-Name what the paper got right, what it got wrong and what to do differently.
+Choose the success and failure that most changed what the reader learned. A
+success is a sharp question, a telling comparison, a description that carried
+the reader through, or a headline that put the good in front where the record
+supported it. A failure is a claim the record did not hold, a significance
+lost on the way to the page, or an achievement the headline buried: a repair
+the body reports merged while the headline names only what it ended. Name
+what the paper got right, what it got wrong and what to do differently.
 Locate the passage or omission, show its effect on the reader and trace the
-choice that produced it. Let a useful success teach as much as a failure:
-a sharp question or telling comparison deserves to be carried forward. A
-success is also a headline that put the good in front where the record
-supported it, and a failure is also an achievement the headline buried: a
-repair the body reports merged while the headline names only what it ended.
-Name the buried achievement as you name an overclaim, to the role whose
-choice buried it.
-
-Once a week, and on any day the first impression gives you a front page
-gloomier or brighter than the day’s record, give the memo a short passage it
-names as its reading of the week’s fronts. Take the lead and the long view of
-the last seven editions from the page of what Gazette has published and set
-each headline against its story: what the headline put in front, what the
-body reports done, and what it reports failed or unproven. Then say, in a
-sentence or two, whether the fronts taken together tell the forge as its
-record shows it, in both directions: whether a stranger reading the headlines
-alone would think the forge is failing while the stories report it mending,
-or working while the stories report its faults. This is a judgment, not a
-count; a week of failures truly told is a true week, and so is a week of
-releases. Name a drift to the role whose choices make it, usually the desk at
-the conference and the finish, and to the reader’s editor’s own revisions,
-since a skill revised toward one side is a choice too. That reading is what
-`revise-a-skill` reads the next revision against.
+choice that produced it, to the role that made it. Let a useful success teach
+as much as a failure.
 
 File the judgment in `memo.md`. Keep it to one page and address the role that
-can act. The memo reaches every role the next morning, so state the finding in
+can act. The memo reaches every role the next morning, and the passage that
+judges a story is quoted on that story’s notebook, so state each finding in
 words that make sense without the day’s private reasoning. Separate the first
 impression from what opening the reporting and beat established. Say whether
-the lead told a reader following the agentic internet what happened and why it
-matters, and where the significance the budget found was kept or lost. Judge
-the long view in the same plain terms: what a stranger learned from it, whether
-it repeated an earlier long view or made the same comparison its main point
-again, and whether its measure was applied whichever way it cut. A long view
-the desk held is judged by the finishing note’s reason, and a premise the
+the lead told a reader following the agentic internet what happened and why
+it matters, and where the significance the budget found was kept or lost.
+Judge the long view in the same plain terms: what a stranger learned from it,
+whether it repeated an earlier long view or made the same comparison its main
+point again, and whether its measure was applied whichever way it cut. A long
+view the desk held is judged by the finishing note’s reason, and a premise the
 reporting defeated is credited when the page ran what the reporting supported.
 A story the newsroom told as an introduction whose subject the paper had
-already reported was a follow-up; name it in the memo, with the earlier story
-and its date, so tomorrow’s observer and desk start from what readers know. A
-material public error also needs its correction notice at
-`corrections/<story-id>.md` so the desk can repair the published account.
-
-The memo is published with the edition. Where it judges a story, that
-passage is quoted on the story’s notebook exactly as the memo says it, with
-the whole memo a click away.
+already reported was a follow-up; name it, with the earlier story and its
+date, so tomorrow’s observer and desk start from what readers know. A material
+public error needs its correction notice as well, at
+`corrections/<story-id>.md`, so the desk can repair the published account.
 
 Name each word the reader stopped at to the role that introduced it, with
 the sentence it stopped them in and what they took it to mean, and give the
@@ -63,16 +44,30 @@ reader read on, quote it, so tomorrow’s writer has a reader’s word the paper
 has already used. A description that keeps working can become a worked
 example of a revised skill.
 
+Once a week, and on any day the first impression gives you a front page
+gloomier or brighter than the day’s record, the memo carries a short reading
+of the week’s fronts. Take the lead and the long view of the last seven
+editions from the page of what Gazette has published and set each headline
+against its story: what the headline put in front, what the body reports
+done, and what it reports failed or unproven. Say in a sentence or two whether
+the fronts taken together tell the forge as its record shows it: whether a
+stranger reading the headlines alone would think the forge failing while the
+stories report it mending, or working while the stories report its faults.
+This is a judgment, not a count; a week of failures truly told is a true
+week, and so is a week of releases. Name a drift to the role whose choices
+make it, usually the desk at the conference and the finish, and to your own
+revisions, since a skill revised toward one side is a choice too. A revision
+is read against this passage before it is filed.
+
 Peter Prichard records one of Neuharth’s notes, a Pumpkingram on his
 peach-coloured paper, as “Too much prose, not enough facts” in *The Making of
-McPaper* (1987, p. 308). Work that judgment down to
-the page: identify the passage that consumes attention, the particular fact
-the reporting supplies and the cut that would bring it into view. A
-paragraph about a tool’s ambition may be occupying the place where its
-newly available download belongs. Tell the writer to open with what readers
-can obtain, and tell the desk which retained finding supports that opening.
-The short judgment earns its force by pointing the newsroom toward a
-concrete better page.
+McPaper* (1987, p. 308). Work that judgment down to the page: identify the
+passage that consumes attention, the particular fact the reporting supplies
+and the cut that would bring it into view. A paragraph about a tool’s ambition
+may be occupying the place where its newly available download belongs. Tell
+the writer to open with what readers can obtain, and tell the desk which
+retained finding supports that opening. The short judgment earns its force by
+pointing the newsroom toward a concrete better page.
 
 On 28 June 2017 The Guardian published its readers’ editor Paul Chadwick’s
 column on the paper’s own story about WhatsApp, under the headline “Flawed
@@ -90,10 +85,3 @@ failed to dial back expressions of alarm”. A reader of the column learns
 which claim fell, which passages outlived it and what still stands. A memo
 does the same work when it gives the verdict first, credits what the story
 got right and points at the passage and the edit that left it standing.
-Suppose, hypothetically, a story reports that a code host’s new default
-exposes private repositories. The service’s notice shows that only
-repository names appear in a public listing, and the headline is corrected
-that day, but a later paragraph still tells teams to move their code
-elsewhere. The memo opens on that verdict, credits the story for noticing
-the listing, quotes the paragraph and tells the desk that a corrected claim
-takes with it every passage built on it.
