@@ -104,6 +104,14 @@ publishing token appeared in a public build log, and its audit of the
 releases is still running. The record establishes an exposed token with
 the power to publish; the headline’s verb carries that at full force, and
 a verb of harm waits for the audit to find a release published with it.
+Then read the headline against the strongest sentence the record supports.
+A headline that names a failure the body reports ended, Gazette’s 7 November
+“WeForge’s review kept a checker that accepted February 30” over a body whose
+repair merged the day before, announces less than the record, and that
+finding is material as an overclaim is. Its repair brings the end into the
+headline and keeps the failure in it at its size. A verb of repair is printed
+the day the record shows the repair merged; what is not yet installed or
+proven live is its limit, stated beside it, not a reason to hold the verb.
 
 Each limit the page states is a claim about the subject, traced like any other.
 The patch the page calls unmerged is open in the record; the beta is the
@@ -147,9 +155,13 @@ repair moves it down to the rung the evidence holds, or to the particulars.
 Largest, fastest and without precedent are read the same way. Recalculate each
 count from the page of counts, or run again the query the reporting shows, and
 recalculate its denominator: a share whose denominator the page does not name,
-or names wrongly, is a finding. Read the top against the body. A claim at the
-top that a later paragraph qualifies or takes back is material, and its repair
-brings the top to what the body supports. A claim that work ran without people
+or names wrongly, is a finding. Read the top against the body, in both
+directions. A claim at the top that a later paragraph qualifies or takes back
+is material, and its repair brings the top down to what the body supports. A
+top that withholds what a later paragraph establishes, a repair merged, a
+drill that caught its fault, a run that succeeded, is material in the same
+way, and its repair brings the top up to what the body supports. A claim that
+work ran without people
 states in the same passage what people did: who set the work, who approved it
 and who can stop it. A program a schedule runs, issuing its requests with no
 one judging each, is such a claim, in a brief as in a lead. Without that, the
