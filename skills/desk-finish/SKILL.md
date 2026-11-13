@@ -33,7 +33,11 @@ carry it through the top of the page. Where it changed or complicated the
 framing, rewrite the headline and first sentence to what the evidence
 supports, taking the reporter’s or the writer’s where it is the stronger, and
 say in `finish.md` what the reporting changed. A finding that defeats the
-premise is the news, and the page leads with it. Read the top for why the
+premise is the news, and the page leads with it. So is a finding that ends
+it: when the reporting returns the repair of the failure the morning’s
+headline named, that headline has become old news, and the finish rewrites it
+as `write-the-front-page` asks, the end in front and the failure kept in it
+at its size. Read the top for why the
 story matters as well as what happened: the significance belongs there in
 the form the reporting left it, and a top that tells only the repository’s
 change has lost it.
@@ -61,7 +65,9 @@ criticising a headline on a health study, “Death Rate Drops”: it should have
 read “We're Living Longer”. His version moves from a statistical measure to
 its meaning in a reader’s life. Find that meaning in your own reporting and carry it
 through the top of the page. Check the population and period behind such a
-claim so the more arresting headline remains the supported one.
+claim so the more arresting headline remains the supported one. A repair is
+read the same way: “accepted February 30” is the measure, and what the reader
+has now, checks that refuse it, is its meaning.
 
 The long view is finished by the same tests and two of its own. When it steps
 back from the event the lead reports, each names the other in one sentence, and
