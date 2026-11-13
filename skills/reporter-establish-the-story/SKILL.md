@@ -28,7 +28,10 @@ apart, is something the forge’s agents do, and that is what the event
 demonstrates. The reader follows agents and wants to know which of the two
 they are reading. Test the likeness by cause, not by outcome. Two builds that
 stopped are not alike, but two agents that each followed the instruction that
-ranked highest and failed their task are alike. When the likeness holds, name
+ranked highest and failed their task are alike. Read for the repair that held
+as for the failure that recurred: a fix the paper reported, followed by the
+same job running clean, is the forge’s agents at work too, and the reader who
+met the failure is owed it. When the likeness holds, name
 the earlier stories in the hand-over by date and headline, and write the one
 sentence that joins them. The paper’s own record of the same failure measures
 the event on the forge where it happened. An outside study measures it only
