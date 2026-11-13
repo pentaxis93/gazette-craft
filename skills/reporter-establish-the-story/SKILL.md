@@ -23,19 +23,17 @@ undertaking: what readers have been told about this project and this piece of
 work, so you know when your evidence takes an earlier story further or
 overturns it. Then read it for the kind of event: what else the paper has
 reported failing, or working, for the same reason somewhere else on the forge.
-One failure is an incident. The same failure in a second project, a week
-apart, is something the forge’s agents do, and that is what the event
-demonstrates. The reader follows agents and wants to know which of the two
-they are reading. Test the likeness by cause, not by outcome. Two builds that
+One failure is an incident, and one repair is a fix. The same failure in a
+second project, a week apart, or a repair the paper reported followed by the
+same job running clean, is something the forge’s agents do, and that is what
+the event demonstrates. The reader follows agents and wants to know which they
+are reading. Test the likeness by cause, not by outcome: two builds that
 stopped are not alike, but two agents that each followed the instruction that
-ranked highest and failed their task are alike. Read for the repair that held
-as for the failure that recurred: a fix the paper reported, followed by the
-same job running clean, is the forge’s agents at work too, and the reader who
-met the failure is owed it. When the likeness holds, name
+ranked highest and failed their task are alike. When the likeness holds, name
 the earlier stories in the hand-over by date and headline, and write the one
-sentence that joins them. The paper’s own record of the same failure measures
-the event on the forge where it happened. An outside study measures it only
-from a distance, so give the desk both, the paper’s record first.
+sentence that joins them. The paper’s own record measures the event on the
+forge where it happened; an outside study measures it only from a distance,
+so give the desk both, the paper’s record first.
 
 An interview can lead you to the right files or explain how a mechanism
 works. Follow those leads until the retained record establishes the finding.
@@ -53,28 +51,19 @@ The names are the finding; a category such as coding agents tells the reader
 less. A signature proves which identity filed the record; the names inside it
 are the record’s own account of who did the work. Report both, the signer as
 established and the names as attributed, and state the difference once,
-beside the account. Ask the same question of the whole beat: count who
-authored or signed every issue, patch and review in the listings you hold,
-because that count gives an undertaking its real size. When the forge adopts
-a tool from outside, the people who made that tool are part of who did it.
-Find them in the tool’s own project or its makers’ own accounts. The reader
-may already know the tool, or its predecessor, by its maker’s name, and that
-name is how they place what the forge has taken on.
+beside the account. When the forge adopts a tool from outside, the people who
+made that tool are part of who did it: find them in the tool’s own project or
+its makers’ own accounts, because the reader may already know the tool, or
+its predecessor, by its maker’s name, and that name is how they place what
+the forge has taken on.
 
-Read every plan for where the work will happen and who will be able to see
-it. A plan that moves records, decisions or evidence into a private home, or
-stops publishing a list outsiders can read, changes what the forge’s users
-and Gazette’s readers can check. That change is news about the subject. It
-is not a note about your sourcing, even though it will also limit what later
-reporting can follow. Set it beside what Gazette has told readers about that
-project’s openness, and hand it to the desk at the size the record gives it:
-planned or done, merged or not, and which records move.
-
-Time magazine had called Linux “volunteer-created”, and in LWN.net’s “Who
-wrote 2.6.20?”, posted 21 February 2007, Jonathan Corbet set the word
-against the kernel’s own repository. His scripts read the 4,983 non-merge
-changesets of the 2.6.20 release and credited each to the developer named
-as its author. Corporate email addresses placed authors with companies;
+Ask the same question of the whole beat. Count who authored or signed every
+issue, patch and review in the listings you hold, because that count gives an
+undertaking its real size. Time magazine had called Linux “volunteer-created”,
+and in LWN.net’s “Who wrote 2.6.20?”, posted 21 February 2007, Jonathan Corbet
+set the word against the kernel’s own repository. His scripts read the 4,983
+non-merge changesets of the 2.6.20 release and credited each to the developer
+named as its author. Corporate email addresses placed authors with companies;
 Corbet filled in affiliations he knew and asked some developers for theirs.
 Patches whose employer he could not determine stayed in his tables as
 “(Unknown)”, beside a line for developers known to work on their own time.
@@ -87,6 +76,31 @@ Linux learned that companies paid for most of it, and that unpaid work was
 still a significant share. The claim came from outside the project; the
 repository and the reporting behind it tested the claim, with the unknowns
 in plain view.
+
+Read every plan for where the work will happen and who will be able to see
+it. A plan that moves records, decisions or evidence into a private home, or
+stops publishing a list outsiders can read, changes what the forge’s users
+and Gazette’s readers can check, and that change is news about the subject.
+Set it beside what Gazette has told readers about that project’s openness,
+and hand it to the desk at the size the record gives it: planned or done,
+merged or not, and which records move. What it will do to later reporting is
+a note for the notebook, not the hand-over.
+
+Gazette’s edition of 2 November 2026 led with WeForge’s first trial of Gas
+City, which it adopted so that a coordinating agent, not its human operator,
+would carry briefings between agent sessions. The reporter established the
+trial’s failures exactly. The trial brief in WeForge’s public job list said
+the coordination, with “the spec, plan and evidence”, would move into “the
+private Radicle repository weforge”, and that WeForge Commons would delete
+the tracked job-list files Gazette had read the day before. Readers had been
+told on October 28 that WeForge projects send their agents to a private
+decision repository, and on October 29 that WeForge opened its rulebook after
+Gazette’s report. The hand-over filed the move under future sourcing (“Keep
+this out of the short story”), and the page never mentioned it. The hand-over
+should have opened: “WeForge is trying Gas City, the successor to Steve
+Yegge’s Gas Town, to take over its operator’s briefings. The trial’s revised
+plan, still unmerged, puts that coordination and the trial’s verdict in a
+private repository and stops publishing the job list.”
 
 Gazette’s edition of 11 November 2026 led with “WeForge says its recovery
 build stalled because its agent followed the rules”. A Codex worker had
@@ -101,32 +115,14 @@ that accepted February 30”, where review kept the weaker checks “because its
 plan specified them”. On November 8 a brief had reported that WeForge’s
 finishing guide says following the plan is not enough. In the first two, as
 in this one, an agent did what its instructions said and failed the work, and
-the third shows WeForge already knew the risk. The page measured the clash against a preprint finding that fixed
-agent-control mechanisms help some tasks and hurt others, and it never told
-the reader that this was the third case in six days. The hand-over should
-have carried: “This is the third time in six days Gazette has reported a
-WeForge agent failing its work by obeying its instructions: on November 6 a
-trial agent followed the settings that ranked highest, and on November 7 a
-review kept a checker that accepted February 30 because the plan said so.”
-
-Gazette’s edition of 2 November 2026 led with WeForge’s first trial of Gas
-City, which it adopted so that a coordinating agent, not its human operator,
-would carry briefings between agent sessions. The reporter established the
-trial’s failures exactly. The reporter also retained Steve Yegge’s April 3
-essay, which calls Gas City the “successor” to his Gas Town and names its
-co-creators, but cited it only for the job tracker beneath it. The page then
-named no maker for Gas City. The trial brief in WeForge’s public job list
-said the coordination, with “the spec, plan and evidence”, would move into
-“the private Radicle repository weforge”, and that WeForge Commons would
-delete the tracked job-list files Gazette had read the day before. Readers
-had been told on October 28 that WeForge projects send their agents to a
-private decision repository, and on October 29 that WeForge opened its
-rulebook after Gazette’s report. The hand-over filed the move under future
-sourcing (“Keep this out of the short story”), and the page never mentioned
-it. The hand-over should have opened: “WeForge is trying Gas City, the
-successor to Steve Yegge’s Gas Town, to take over its operator’s briefings.
-The trial’s revised plan, still unmerged, puts that coordination and the
-trial’s verdict in a private repository and stops publishing the job list.”
+the third shows WeForge already knew the risk. The page measured the clash
+against a preprint finding that fixed agent-control mechanisms help some
+tasks and hurt others, and it never told the reader that this was the third
+case in six days. The hand-over should have carried: “This is the third time
+in six days Gazette has reported a WeForge agent failing its work by obeying
+its instructions: on November 6 a trial agent followed the settings that
+ranked highest, and on November 7 a review kept a checker that accepted
+February 30 because the plan said so.”
 
 Record each source a finding rests on, so anyone can check the account
 against it, and in `reporting.md` connect each consequential finding to its
