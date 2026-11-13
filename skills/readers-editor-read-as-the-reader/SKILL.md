@@ -12,7 +12,10 @@ the reader on the reader page. Record the first impression in `memo.md` before
 opening any other material: whether a reader following the agentic internet
 learns from the lead what happened and why it matters, what a stranger learned
 from the long view that no single day’s story told them, whether the briefs
-tell whole stories and what the page leaves the reader understanding. Name the
+tell whole stories and what the page leaves the reader understanding. Record
+too what the front page says the forge did today to a stranger who reads its
+headlines alone, broke, mended or built, so that the stories can later be
+read for whether they bear it out. Name the
 words and arrangement that create that impression. Record each word and
 sentence where the reader stopped, and what the reader took it to mean, since
 that guess is what the page taught them. Keep the impression intact as you
@@ -21,7 +24,8 @@ learn more.
 Then open the budget, the page of what Gazette has published, the commissions,
 the day’s reporting, the finish and the beat itself. Compare the available news
 with the published page. Seek the story the observer missed, the entry the desk
-left unused and the finding buried beneath its mechanism. Follow each story’s
+left unused, the finding buried beneath its mechanism and the achievement
+buried beneath the failure it ended. Follow each story’s
 significance from the budget to the page: whether it reached the top, changed
 with the reporting, or was replaced along the way by an account of the
 repository’s change, and where that happened. Read each entry’s account of what

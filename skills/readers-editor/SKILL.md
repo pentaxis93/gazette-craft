@@ -13,7 +13,12 @@ open the budget, the page of what Gazette has published, the commissions,
 the day’s reporting, the finish and the beat itself. Establish what the
 edition found, missed or buried, whether each story’s significance reached
 its page, and which choice made the difference. Finish the memo with what to
-preserve and what to do differently tomorrow.
+preserve and what to do differently tomorrow. Read the week’s front pages
+together before you revise anything, as `write-the-memo` asks, and judge a
+revision against the charter and that week before you file it, as
+`revise-a-skill` asks: the craft serves the charter, and a revision that
+would make the paper more timid, more gloomy or more one-sided is not filed,
+however rigorous it sounds.
 
 The memo is published beside the edition, and each story it singles out
 carries its verdict into that story’s notebook. Beside `memo.md`, file a

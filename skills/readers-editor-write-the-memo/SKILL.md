@@ -11,7 +11,28 @@ Choose the success and failure that most changed what the reader learned.
 Name what the paper got right, what it got wrong and what to do differently.
 Locate the passage or omission, show its effect on the reader and trace the
 choice that produced it. Let a useful success teach as much as a failure:
-a sharp question or telling comparison deserves to be carried forward.
+a sharp question or telling comparison deserves to be carried forward. A
+success is also a headline that put the good in front where the record
+supported it, and a failure is also an achievement the headline buried: a
+repair the body reports merged while the headline names only what it ended.
+Name the buried achievement as you name an overclaim, to the role whose
+choice buried it.
+
+Once a week, and on any day the first impression gives you a front page
+gloomier or brighter than the day’s record, give the memo a short passage it
+names as its reading of the week’s fronts. Take the lead and the long view of
+the last seven editions from the page of what Gazette has published and set
+each headline against its story: what the headline put in front, what the
+body reports done, and what it reports failed or unproven. Then say, in a
+sentence or two, whether the fronts taken together tell the forge as its
+record shows it, in both directions: whether a stranger reading the headlines
+alone would think the forge is failing while the stories report it mending,
+or working while the stories report its faults. This is a judgment, not a
+count; a week of failures truly told is a true week, and so is a week of
+releases. Name a drift to the role whose choices make it, usually the desk at
+the conference and the finish, and to the reader’s editor’s own revisions,
+since a skill revised toward one side is a choice too. That reading is what
+`revise-a-skill` reads the next revision against.
 
 File the judgment in `memo.md`. Keep it to one page and address the role that
 can act. The memo reaches every role the next morning, so state the finding in
