@@ -115,17 +115,25 @@ same words.
 A status word is a claim about the moment the reader meets the page.
 “Unmerged”, “still a proposal”, “not installed” and “remains open” were true
 when the observer or the reporter last looked, and a proposal filed minutes
-before that look can merge before the press. For each such word, find the
-time of the record behind it, and ask whether the record could have moved
-since: an open proposal with a fresh revision, a plan whose next step is a
-merge. Where it could, tie the status to the time it was seen, “still open
-when Gazette checked at 23:58 UTC”, rather than to the present. When a
-follow-up says a thing “is now” merged or installed after an earlier story
-said it was not, set the merge time beside the earlier edition’s publication
-time. If the earlier status was already wrong when it was printed, the page
-says so in one sentence and the reader’s editor’s correction does the rest;
-“now” alone tells the reader the change came after Gazette’s report and hides
-the error.
+before that look can merge before the press. A denial is a status word too:
+“planned”, “would”, “not yet tested”, “no reported results”. Each says a thing
+has not happened yet, and the record showing that it has can be filed between
+the capture and the press, sometimes opened and merged in the same second, so
+that no look could have caught it open. For each such word, find the time of
+the record behind it, and ask whether the record could have moved since: an
+open proposal with a fresh revision, a plan whose next step is a merge, a
+design whose next part is the very trial the sentence says has no results.
+Read the story’s own source for the step it schedules next. When that step is
+the one the sentence denies, the denial is the sentence on the page most
+likely to be stale by press time. Where the record could have moved, tie the
+status to the time it was seen, “still open when Gazette checked at 23:58
+UTC”, “no results had been published when Gazette checked at midnight UTC”,
+rather than to the present. When a follow-up says a thing “is now” merged or
+installed after an earlier story said it was not, set the merge time beside
+the earlier edition’s publication time. If the earlier status was already
+wrong when it was printed, the page says so in one sentence and the reader’s
+editor’s correction does the rest; “now” alone tells the reader the change
+came after Gazette’s report and hides the error.
 
 A limit can also reach the page as silence. A commission warns that a key or
 an author name does not establish who built a thing, and the page then names
@@ -232,7 +240,16 @@ it” when the service announces a pass, in paragraph 5, and gave the conditions
 a paragraph of three sentences of their own. Its first paragraph should have
 ended: “WeForge’s new instructions tell the coordinator to ‘proceed, and close
 it’ when that message arrives.” The conditions belonged in one sentence after
-it.
+it. Four days later the same fault returned in a form that a list of words
+like “unmerged” did not catch. Gazette’s 12 November lead said WeForge’s eight
+GitHub permission attempts were “specified tests, with no reported results”,
+and called the factory’s token and its trial “planned”. The story’s own source
+made the trial the plan’s next step. WeForge opened and merged the revised
+design carrying the trial’s results within one second, at 01:20:52 UTC, three
+minutes before the edition’s archive commit, and the operator had installed
+the token on November 11. The page should have printed: “WeForge had published
+no results when Gazette checked at midnight UTC; its plan runs the eight
+attempts next.” The next day’s brief had to tell readers the lead was wrong.
 
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
