@@ -56,7 +56,14 @@ reader wants to know what was possible until the change, for whom, and since
 when. Ask of every fix: what could happen before it, who could do it, and
 how long was that true? Put that before-state in the first sentence, in the
 record’s own account and attributed to it, and let the fix follow as what
-ended it. When the reporting holds a second program that made the opposite
+ended it. The headline carries the end. Its verb is the repair’s, and the
+before-state is the clause that says what it ended, as on 22 October below; a
+headline whose verb is the failure, with the repair left to the standfirst
+after a “but”, has told the reader the old news and kept the new for the small
+type. The same holds for a drill that caught its fault, a trial that found its
+limit and a review that overruled a plan: what the forge did about it is the
+news, and the fault stays in the headline at its size. When the reporting
+holds a second program that made the opposite
 choice, say why each chose as it did, from each one’s own record, so the
 reader meets two decisions rather than one program that missed a fix.
 
@@ -116,7 +123,15 @@ Gazette had already done this well on 22 October, under “WeForge corrects
 setup that let its own services reach the server’s signing key”: the
 headline told the repair by what it had let happen. The reporting question
 the before-state raises is the next one to ask: which editions were produced
-while the agents could reach the key?
+while the agents could reach the key? On 7 November the desk made the
+opposite error. The lead ran under “WeForge’s review kept a checker that
+accepted February 30”, and its standfirst ended “a November 6 repair restores
+the protections”. The before-state had taken the whole headline, and the
+repair, the day’s event, had fallen out of it. The record held two days of
+weakened checks, kept by review because the plan specified them, and six
+repair commits merged on November 6. The headline that keeps both is the
+Malaga form: “WeForge restores the checks its review let slip: for two days
+its rulebook accepted February 30”.
 
 Gazette’s lead of 8 November reported WeForge’s rule that an agent’s proposal
 on a choice costly to undo goes ahead after three days without an objection.
@@ -154,3 +169,5 @@ on the morning of November 10 and changed again that evening.
 
 In the newsrack, beside everything this reader has read this week about
 agents, what does your headline tell them that they have not already heard?
+And beside this week’s own front pages: does it tell them the forge is
+failing where its record shows it mending?
