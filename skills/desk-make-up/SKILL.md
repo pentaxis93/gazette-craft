@@ -32,20 +32,28 @@ The reason is that a lead rarely loses its place by being disproved. More
 often its cost turns out to be unrecorded, its rule unenforced and its
 working unshown, one limit at a time, while the words at the top stay
 clean. What is left is a sound design explained step by step. A failure on
-record, with its reach stated, outranks it, even when the rival's evidence
-falls short of the exact condition the conference wrote. When the
-reporting delivers the finding the conference said would weaken the lead,
-move the lead. Otherwise `finish.md` names the fact that outweighs it. A
-"remains consequential" without a fact behind it is the morning's ranking
-restated.
+record, with its reach stated, outranks it, and so does a repair on record,
+with what it ended stated; the one the reporting left whole takes the place,
+even when the rival's evidence falls short of the exact condition the
+conference wrote. Subtract from the rival as from the lead. A failure's
+reach, whether it was repaired and what it cost come off it as a repair's
+unbuilt part comes off the repair, and a failure whose limits were never
+taken off has not been ranked, only sounded. When the reporting delivers the
+finding the conference said would weaken the lead, move the lead. Otherwise
+`finish.md` names the fact that outweighs it. A "remains consequential"
+without a fact behind it is the morning's ranking restated.
 
 Size each contender against what Gazette has already printed. When the
 rival is a follow-up, look on the page of what Gazette has published for the
 earlier story that reported the same consequence, not only the same project.
 A second recorded instance of a failure readers have already met is larger
 than either instance alone, and the earlier story's own words often give the
-lead its size. Either finish may move a story between places. A top revised
-for its new place goes through the closing check like any other revision.
+lead its size. The repair of a failure readers have already met is the same
+size the failure was for them, and larger when the paper led with it: the
+reader who was told the forge broke is owed its mending at the same height on
+the page, and the mending is the news they have not heard. Either finish may
+move a story between places. A top revised for its new place goes through the
+closing check like any other revision.
 
 The long view's place takes the piece the conference commissioned for it,
 unless the reporting shows that another of the day's full stories is the
@@ -120,9 +128,12 @@ nothing enforces it, no failure is named and no run shows it working." "For
 the second time, a WeForge record says every job its agent coordinator handed
 out was blocked, and no change has yet been shown delivered through it." The
 second was the lead, under "WeForge's agent trial hits a second block on every
-job". The first, told through Gas City's own instructions, which start every
-task from the latest main branch, belonged under "Also today" or as the first
-brief. The two blocked trials, November 2 and November 5, with no delivered
+job". The block's own limits came off it the same way: the evening repair
+gave no count, no start time and no proof that the block lasted through a
+later installation, and the sentence that survived them was still the larger
+of the two. The first, told through Gas City's own instructions, which start
+every task from the latest main branch, belonged under "Also today" or as the
+first brief. The two blocked trials, November 2 and November 5, with no delivered
 change between them, were also a measure against the forge's own record, the
 material of an update in the long view's place: what the trials were meant to
 deliver, and what each has delivered so far.
