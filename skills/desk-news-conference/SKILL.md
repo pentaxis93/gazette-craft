@@ -74,6 +74,24 @@ can be the stronger story. The contender whose sentence is strongest once its
 limits are applied is the strongest alternative lead. Choose briefs for the
 other news worth telling.
 
+The subtraction falls on every contender alike, or it ranks nothing. A
+failure has limits as a repair has: its reach, how many jobs or projects it
+touched and for how long; whether it was repaired, and when; what it cost, and
+whether anyone bore that cost or the record shows only that someone could
+have. Take those away as you take away a repair’s unmerged, uninstalled or
+untried part, and compare what remains. A failure caught by its own project’s
+drill and repaired within the day is, with its limits applied, a drill that
+worked; a failure whose cost nobody bore is a defect, not a loss. A repair is
+news for what it ends, as `write-the-front-page` says, so its stranger’s
+sentence names the state it closed and how long that state held, with the
+unbuilt part beside it: “merged, not yet installed” is the limit, not the
+sentence. Before you rank, read the week’s front pages on the page of what
+Gazette has published. When the leads have run for days on what failed, over
+stories whose own bodies report the failure ended, the subtraction has been
+falling on one side, and the charter’s front page, the one that seizes a
+stranger with what now works as surely as with what broke, is the one to
+write.
+
 The subtraction can take too much. A limit removes what the record does not
 show; it does not remove what the record shows about today. A plan, a design
 or an accepted rule for work not yet built is news for what it says about the
@@ -160,6 +178,23 @@ deciding both what the agent was told and whether its work counted. That is a
 long view’s line, and two failures in one repair are not yet its evidence: it
 needs the coordinator’s other decisions in the record since it was adopted,
 counted, before the page can say how the coordinator has used that power.
+
+Gazette’s edition of 13 November 2026 led with “WeForge’s new alarm saved the
+warning but never woke its agent”. WeForge had run two live drills of its new
+alarm for stalled coding jobs on November 12. The first found every warning
+refused because the alarm used a sender name the real system did not
+recognise; the second found the warning saved without the coordinating agent
+being woken. Both faults were repaired and merged the same day, the second
+repair at 06:48 UTC, and Gazette’s own comparison of the old and repaired code
+confirmed the repairs’ accounts. The headline gave the second fault alone, and
+the standfirst gave the repairs after a “but”. With the failure’s limits
+applied, two faults found on one machine by the project’s own drill, each
+repaired within hours, the stranger’s sentence was: “WeForge drilled its new
+alarm twice, caught it failing twice and repaired it the same day; no full run
+has yet been shown succeeding.” That sentence ranks a drill that worked above
+an alarm that broke, because it is what the record showed about the day, and
+it keeps both faults in it. The headline written from it puts the drill and
+the repairs in front and the unreported rerun beside them.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead, in the words you would use at dinner: what happened, what readers
