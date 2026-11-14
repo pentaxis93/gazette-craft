@@ -72,12 +72,25 @@ second. For each such word, find the time of the record behind it, read the
 story’s own source for the step it schedules next, and ask whether the record
 could have moved since; when the next step is the one the sentence denies,
 that sentence is the one on the page most likely to be stale by press time.
-Where the record could have moved, tie the status to the time it was seen,
-“still open when Gazette checked at 23:58 UTC”, rather than to the present.
-When a follow-up says a thing is now merged or installed after an earlier
-story said it was not, set the merge time beside the earlier edition’s
-publication time; if the earlier status was already wrong when it was
-printed, the page says so in one sentence and the reader’s editor’s
+Where the record could have moved, tie the status to the time it was seen
+rather than to the present. That dated status is a limit like any other, and
+the rule for limits governs it: once, beside the claim it limits, in the
+words a reader tells time in, “still open when Gazette checked shortly after
+midnight UTC”, and to the minute only where minutes change the meaning, as
+when a record merged three minutes before the press. It goes in the
+standfirst only when it changes what the headline says; a headline whose verb
+is “repairs alarm code” has already told the reader the repair is code. A
+denial of a step that nothing in the record scheduled for that night is the
+newsroom’s search, not a fact about the subject, and comes out; so does a
+dated sentence that repeats a limit the page has already stated. A failure’s
+limits follow the same rule: its attributed duration and its uncounted reach
+are said once, where the failure is told. Then read the front page across
+its stories. When every piece closes on what the record had not shown by a
+given minute, the reader learns the paper’s clock and reads every repair as
+doubted. When a follow-up says a thing is now merged or installed after an
+earlier story said it was not, set the merge time beside the earlier
+edition’s publication time; if the earlier status was already wrong when it
+was printed, the page says so in one sentence and the reader’s editor’s
 correction does the rest, since “now” alone tells the reader the change came
 after Gazette’s report and hides the error.
 
@@ -207,6 +220,23 @@ installed the token on November 11. The page should have printed: “WeForge
 had published no results when Gazette checked at midnight UTC; its plan runs
 the eight attempts next.” The next day’s brief had to tell readers the lead
 was wrong.
+
+Gazette’s edition of 14 November 2026 printed eight clock times across six
+pieces. The lead’s standfirst ended “live recovery was unconfirmed through
+00:26 UTC on November 14”, and its sixth paragraph gave 00:25 and 00:26
+again. The long view dated its search to 00:42 and the Also today story to
+00:36, and all three briefs closed on “At 00:00 UTC November 14, the record
+did not establish”. One of those sentences was needed: the alarm repair had
+merged at 23:26 UTC, its installation was the next step, and that step could
+have come before the press. The package brief had already called its
+installer “separate later work”, and nothing in the converter’s record
+scheduled the live rerun its brief denied. The reader who met that front page
+took from it a paper doubting every repair it reported. The lead’s status
+belonged once, in its body: “WeForge had not reported the repair running when
+Gazette checked shortly after midnight UTC.” That left the standfirst free for
+what the reporting found: the times that stopped the alarm were the ones the
+coordinating agent’s own instructions told it to write. The briefs’ closing
+sentences should have been cut.
 
 The long view is finished by the same tests and two of its own. When it steps
 back from the event the lead reports, each names the other in one sentence,
