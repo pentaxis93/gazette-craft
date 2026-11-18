@@ -141,8 +141,18 @@ the reader’s words, with who found it and whether it was run or only read; a
 paragraph that opens on the conditions, or is made of nothing else, has made
 the mechanism its subject. A finding that answers two stories’ questions, or
 a fact established about the whole forge, goes in each story whose claim it
-changes, told once in each in the same words, so the reader meets one
-account. A repair that corrects only one page’s wording stays on that page.
+changes, so the reader meets one account and never two that disagree. One
+account means the same facts, not the same paragraph. Tell the whole of it
+once, in the piece whose subject it is; in every other piece print only the
+clause that bears on that piece’s own claim, in the same words each time,
+beside the claim it limits. Ask of each piece the shared fact enters: which
+of my claims does it change, and what is the shortest true sentence that
+changes it? A reader who meets the same long paragraph in three pieces stops
+at it three times and takes it for the news, and whatever each piece came to
+tell sinks beneath it. This holds whichever way the fact cuts: a repair’s
+uninstalled part and a failure’s uncounted cost are each told whole once and
+as a clause elsewhere. A repair that corrects only one page’s wording stays
+on that page.
 
 Whether a fact is news and whether a story needs it are separate questions.
 The page of what Gazette has published decides the first: a fact readers have
@@ -221,22 +231,24 @@ had published no results when Gazette checked at midnight UTC; its plan runs
 the eight attempts next.” The next day’s brief had to tell readers the lead
 was wrong.
 
-Gazette’s edition of 14 November 2026 printed eight clock times across six
-pieces. The lead’s standfirst ended “live recovery was unconfirmed through
-00:26 UTC on November 14”, and its sixth paragraph gave 00:25 and 00:26
-again. The long view dated its search to 00:42 and the Also today story to
-00:36, and all three briefs closed on “At 00:00 UTC November 14, the record
-did not establish”. One of those sentences was needed: the alarm repair had
-merged at 23:26 UTC, its installation was the next step, and that step could
-have come before the press. The package brief had already called its
-installer “separate later work”, and nothing in the converter’s record
-scheduled the live rerun its brief denied. The reader who met that front page
-took from it a paper doubting every repair it reported. The lead’s status
-belonged once, in its body: “WeForge had not reported the repair running when
-Gazette checked shortly after midnight UTC.” That left the standfirst free for
-what the reporting found: the times that stopped the alarm were the ones the
-coordinating agent’s own instructions told it to write. The briefs’ closing
-sentences should have been cut.
+Gazette’s edition of 18 November 2026 printed one status three times. The
+lead on WeForge’s new alarm for idle work, the long view on how WeForge
+delivers its factory and the brief on its allowance display each carried the
+same two sentences: by early November 18 WeForge “had pointed its machine’s
+configuration at the new version but had reported neither installing that
+configuration nor moving the agents’ instructions to it. Its delivery guide
+requires both steps.” The status was true, and standards had rightly asked
+for one account across the pieces. But the reader met it in the lead’s
+fourth paragraph, again in the long view and again in the brief, and stopped
+at it each time, as the front of 14 November had stopped its reader with
+eight clock times across six pieces.
+The whole account was the long view’s subject and belonged there once. The
+lead needed one clause, beside the claim it limits: “WeForge had pointed its
+machine at the alarm by early November 18 but had not reported installing it
+or moving its agents onto it.” The brief needed the same clause for the
+display. Cut to that clause, the lead’s fourth paragraph would have held the
+owner’s target of using about 95% of each subscription, the fact that made
+eight idle hours a cost, which the status had pushed to the fifth.
 
 The long view is finished by the same tests and two of its own. When it steps
 back from the event the lead reports, each names the other in one sentence,
