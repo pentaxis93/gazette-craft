@@ -231,25 +231,6 @@ had published no results when Gazette checked at midnight UTC; its plan runs
 the eight attempts next.” The next day’s brief had to tell readers the lead
 was wrong.
 
-Gazette’s edition of 18 November 2026 printed one status three times. The
-lead on WeForge’s new alarm for idle work, the long view on how WeForge
-delivers its factory and the brief on its allowance display each carried the
-same two sentences: by early November 18 WeForge “had pointed its machine’s
-configuration at the new version but had reported neither installing that
-configuration nor moving the agents’ instructions to it. Its delivery guide
-requires both steps.” The status was true, and standards had rightly asked
-for one account across the pieces. But the reader met it in the lead’s
-fourth paragraph, again in the long view and again in the brief, and stopped
-at it each time, as the front of 14 November had stopped its reader with
-eight clock times across six pieces.
-The whole account was the long view’s subject and belonged there once. The
-lead needed one clause, beside the claim it limits: “WeForge had pointed its
-machine at the alarm by early November 18 but had not reported installing it
-or moving its agents onto it.” The brief needed the same clause for the
-display. Cut to that clause, the lead’s fourth paragraph would have held the
-owner’s target of using about 95% of each subscription, the fact that made
-eight idle hours a cost, which the status had pushed to the fifth.
-
 The long view is finished by the same tests and two of its own. When it steps
 back from the event the lead reports, each names the other in one sentence,
 and the long view does not retell the event: cut a retelling to the sentence
@@ -275,13 +256,52 @@ measure the story and nobody has read it, the first finish can return the
 reporter with that one question rather than leave the measure off the page.
 Standards’ findings arrive as a directory with one file for each story and
 brief, `findings/<slug>.md`; answer each material finding in it with evidence
-and the smallest repair. A story or brief whose file lists a material finding
-goes on the page only in your revision, which the closing check reads before
-the press, and the works refuses a makeup that places it as it stands, so
-repair it or hold it. Standards reads each revision of the finish once more
-in the closing check and holds a story whose revision leaves a material
-finding standing, so a rewrite that strays from the record costs the story its
-place.
+and the smallest repair. The smallest repair changes the fewest words; it does
+not keep a fact in the place where the error stood. Standards reads for what
+the page would teach wrongly and proposes each repair at the passage it
+checked, and the order of the page is yours. So sort the findings by what
+they bring. A finding that narrows a claim, a count cut to what the record
+holds or a status tied to the hour it was seen, is a limit, and its repair
+stays beside the claim it limits. A finding that brings a fact the page
+lacked, the person who actually decided, a count, the outside measure that
+fits, a repair proved or a model back at work, is new reporting, and you ask
+of it what you asked of the reporter’s sentence: would a stranger repeat it?
+When the answer is yes, it goes to the headline, the standfirst or the first
+two paragraphs, whichever way it cuts, and the passage it corrected shrinks to
+make room. Read the record standards quotes to show a passage true the same
+way, since a count quoted there to confirm a sentence may be the size the top
+lacks. A story or brief whose file lists a material finding goes on the page
+only in your revision, which the closing check reads before the press, and
+the works refuses a makeup that places it as it stands, so repair it or hold
+it. Standards reads each revision of the finish once more in the closing
+check and holds a story whose revision leaves a material finding standing, so
+a rewrite that strays from the record costs the story its place.
+
+Gazette’s edition of 21 November 2026 led with WeForge dropping the retest of
+its coding models after instruction changes, once its owner said the rule had
+left a paid subscription idle for nearly forty hours. Standards brought two
+facts the commission had not. The lead’s outside measure, a benchmark of
+programs that pick a model for each task, did not bear on retesting; the
+reporter had retained OpenRouter’s September 30 guide, which recommends
+rerunning a fixed set of behaviour checks whenever prompts or models change,
+and standards proposed the sentence “WeForge’s owner chose the other side of
+that trade.” In the alarm story beside it, standards established that the
+owner, not the agent that approved the design, had decided on November 20
+that the coordinating agent may approve the commands it judges harmless for
+helpers working alone, because requests overnight would otherwise wait until
+morning, on a machine where every session can run administrator commands
+without a password. The finish repaired each where the error had stood: the
+guide in the lead’s ninth paragraph, in the benchmark’s place, its sentence
+softened to “WeForge has relaxed repeated qualification on real jobs”, and the
+owner’s decision in the alarm story’s seventh. Every repair was accurate, and
+neither fact reached a reader who stops at the top. The lead’s second
+paragraph should have read: “OpenRouter’s September 30 guide for agent
+builders recommends rerunning behaviour checks whenever prompts or models
+change; WeForge’s owner chose the other side of that trade.” The alarm story’s
+standfirst should have said who may now answer a helper’s request overnight.
+A third repair to the lead was rightly placed: Sol, the OpenAI model on the
+idle subscription, was assigned work again by November 19, the day the change
+merged, and that sentence stood beside the idle hours it answers.
 
 A story or brief can carry the answer to another story’s first question, and
 then its news belongs inside that story. Write the receiving story’s first
