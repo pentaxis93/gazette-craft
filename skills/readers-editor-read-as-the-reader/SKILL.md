@@ -36,7 +36,10 @@ success with the same precision so tomorrow’s newsroom can repeat the useful
 move.
 
 Read the long view against the earlier long views on the page of what Gazette
-has published, for whether it repeated one with nothing moved, and against its
+has published, for whether it repeated one with nothing moved, written as a
+sentence each: what each set against what, and the point it made. An update
+that sets the same plan against a later state of the same gap has made the
+earlier piece’s comparison its main point again. Read it also against its
 own measure, for whether the record that would have shrunk the piece was read
 as carefully as the record that enlarged it.
 

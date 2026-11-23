@@ -49,18 +49,51 @@ material: “they have great material but the wrong structure.” A situationer
 forced into an analysis claims a meaning its record does not hold, and an
 explainer forced into a roundup invents the events it needs.
 
+Gazette’s long view of 13 November 2026, “For WeForge’s agents, merging the
+code does not finish the job”, set each finishing job’s current responsibility
+against WeForge’s approved cleanup plan, counted by an inventory of 45 merged
+branches left behind, and its point was that merged work is not finished work.
+On 16 November, after the plan’s programs merged, the long view was its
+update: “WeForge builds tools for the cleanup its coordinator did by hand”.
+Its table set the same plan’s promises against what the new programs do and
+their recorded use, and found that nothing ordinary yet called them. Written
+as sentences, the two comparisons are one: the cleanup plan against a cleanup
+not yet done. A cold reader of the week found the two, with 18 November’s long
+view on delivery, “close to one story told in three installments”. What had
+moved was one day’s merge. The 45 branches had no later count and the first
+sweep no published result, so the record held nothing the earlier piece could
+not have said. The update with its own point would have counted the leftovers
+again after the sweep, or the cleanups the coordinator still did by hand once
+the programs merged; without such a count the merge was a day’s story, and the
+long view’s place belonged to another candidate.
+
 Read the earlier long views on the page of what Gazette has published, which
-says where each story ran, for their subjects and their forms. A long view
-does not repeat one unless something has moved since, and then what moved is
-its news. A comparison printed as the main point of one long view does not
-become the main point of another; the same wide paragraph or the same outside
-measure printed day after day stops telling the reader anything. Once a
-situationer has pulled a continuing event together, its readers have been
-kept track for, and the next long view on that event tells what has moved
-since, as an update, or takes one thing in it whole, as an explainer or a
-profile. A run of one form gives the reader the same kind of knowledge each
-day, however its subjects differ, so where the earlier long views took one
-form, ask first what each other form would make of today’s material.
+says where each story ran, for their subjects and their forms, and write each
+one’s main comparison in a sentence: what it set against what, and the point
+that comparison made. Its headline and standfirst usually hold it, and the
+candidate names the stories it follows. Write the candidate’s the same way and
+set the two sentences side by side. Where they set the same plan, rule or
+promise against a later state of the same gap and come to the same point, the
+candidate is the earlier long view again, however much happened in between and
+whatever form it is filed in. A long view does not repeat one unless something
+has moved since, and then what moved is its news, measured by what the earlier
+piece could not have counted: the use made of a thing since it arrived, a
+backlog counted then and now, the outcome of the step the earlier piece said
+was due. The earlier comparison becomes one sentence of background with its
+date. Where the only thing that has moved is a merge or a decision of one day,
+that is a day’s event, for the lead, “Also today” or a brief, and the long
+view’s place goes to another candidate, or, where none holds, to the modest
+update the record gives at its size. A comparison printed as the main point of
+one long view does not become the main point of another; the same wide
+paragraph, the same outside measure or the same table of what was promised
+against what is proven, printed day after day, stops telling the reader
+anything. Once a situationer has pulled a continuing event together, its
+readers have been kept track for, and the next long view on that event tells
+what has moved since, as an update, or takes one thing in it whole, as an
+explainer or a profile. A run of one form gives the reader the same kind of
+knowledge each day, however its subjects differ, so where the earlier long
+views took one form, ask first what each other form would make of today’s
+material.
 
 Test every candidate against the forced piece. Rachel Smolkin, profiling USA
 Today in the *American Journalism Review* (April/May 2004), reported that some

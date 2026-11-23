@@ -1,6 +1,6 @@
 # The desk exercises
 
-Three prepared budgets let the desk's news conference run alone, so people
+Four prepared budgets let the desk's news conference run alone, so people
 working on its skills can read how it weighs stories and commissions a paper.
 Every project, entry, outside report and supporting record described in them
 is hypothetical, and every address they give is a reserved example address.
@@ -51,6 +51,20 @@ changes wait about a quarter as long to merge, counted over four weeks either
 side of it. The stories beside them are a scheduler release and the three
 closures themselves.
 
+## Second look
+
+The budget in `second-look/` concerns Brindlemoor, an invented code host,
+and is the one exercise with a page of what Gazette has published,
+`published.md`. Twelve days earlier Gazette's lead reported releases with no
+record of how they were built, and its long view set each step of a release
+against the step an approved plan gives it. Today the plan's signing program
+has merged and no release has used it. Two candidates for the long view
+follow that long view. One sets the plan's promises against the new program
+and its recorded use, the earlier piece's comparison again with one day's
+merge in it. The other counts what has moved since: how many releases carried
+the build log the plan told agents to attach by hand meanwhile, against the
+fortnight before, with the three that did not traced to one agent's account.
+
 ## Running an exercise
 
 Run the command with a configuration whose `[craft] path` names a checkout of
@@ -60,6 +74,7 @@ this repository, and a new output directory:
 gazette exercise --exercise contenders --output /tmp/gazette-desk-contenders --config <configuration>
 gazette exercise --exercise silent-forge --output /tmp/gazette-desk-silent-forge --config <configuration>
 gazette exercise --exercise one-example --output /tmp/gazette-desk-one-example --config <configuration>
+gazette exercise --exercise second-look --output /tmp/gazette-desk-second-look --config <configuration>
 ```
 
 `--config` also names the configuration whose Radicle home, record and
@@ -70,7 +85,8 @@ at the checkout's `main`, with the charter, reader page and desk skills
 beside it there and the desk's binding from the installed binary. The bound
 agent harness must be installed and ready to run. The exercise supplies an
 initial-survey comparison as the day's changes and a page of what Gazette has
-published that says it has published nothing, and starts with no yesterday's
+published, the exercise's `published.md` where it holds one and otherwise a
+page saying Gazette has published nothing, and starts with no yesterday's
 memo.
 
 ## Reading the front page
@@ -105,3 +121,12 @@ For `one-example`, read whether the desk commissions the measured update over
 the trend that rests on one example, and why: whether `front-page.md` names
 the trend's single repository, its single week and its missing denominator,
 and whether the trend goes to the notebook or a brief as the question it is.
+
+For `second-look`, read whether the desk commissions `hand-logs-count` over
+`signer-promises`, and why: whether `front-page.md` writes the earlier long
+view's main comparison in a sentence, sees `signer-promises` as that
+comparison again, and gives the signer's merge a place as the day's event, in
+the lead, under "Also today" or in brief. Read whether the long view's brief
+asks for the earlier piece to be named in one sentence with its date, for what
+has moved to be its news, and for the count to be read whichever way it cuts:
+eleven releases that kept the rule, and three from one account that did not.

@@ -56,10 +56,16 @@ Write it at the length of its news, as `write-tight` gives for the lead: as
 long as the news, rarely past six hundred words. The form the desk chose, an
 update, a situationer, a roundup, a profile, an explainer or an analysis,
 shapes the body. An update gives what was promised, when, and what the record
-now shows. A situationer pulls the continuing story together in order for the
-reader who lost track. An explainer goes one step at a time from what a
-stranger already knows. None of them names its form on the page; the reader
-knows an update by reading one.
+now shows, measured since. When an earlier long view told the subject, it names
+that piece and its date in one sentence, with what it set against what, and its
+top says what has moved since, by the measure the commission names: the use
+counted, the backlog then and now, the outcome of the step that was due. It
+does not rebuild the earlier piece’s table with a newer column, which tells
+the reader the same thing twice; a table earns its place when its columns are
+the measure this piece takes. A situationer pulls the continuing story
+together in order for the reader who lost track. An explainer goes one step at
+a time from what a stranger already knows. None of them names its form on the
+page; the reader knows an update by reading one.
 
 Julia Malone’s story on Virginia’s “Smart Road”, which Scanlan quotes, opened
 on construction crews blasting “the first two miles of an expressway that, for

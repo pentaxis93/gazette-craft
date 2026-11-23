@@ -231,19 +231,25 @@ had published no results when Gazette checked at midnight UTC; its plan runs
 the eight attempts next.” The next day’s brief had to tell readers the lead
 was wrong.
 
-The long view is finished by the same tests and two of its own. When it steps
-back from the event the lead reports, each names the other in one sentence,
-and the long view does not retell the event: cut a retelling to the sentence
-that names the lead. When the reporting defeated its premise, the finding is
-the news, and the desk’s first choice is to run the piece the reporting
-supports, often a modest update saying that an expected pattern or promise did
-not hold, at the size the record gives it; a top that still announces the
-pattern over a body that reports its absence claims what the body takes back.
-When nothing is ready to print, hold it, and say in `finish.md` whether it was
-held as unfinished or because its premise was defeated. An unfinished long
-view returns to tomorrow’s budget with its reporting and the question still
-open; a defeated one does not return as it was, and its finding goes to the
-notebook.
+The long view is finished by the same tests and three of its own. When it
+steps back from the event the lead reports, each names the other in one
+sentence, and the long view does not retell the event: cut a retelling to the
+sentence that names the lead. When it follows an earlier long view, write each
+piece’s main comparison in a sentence, as `choose-the-long-view` does; where
+the page’s is the earlier one’s again, its top says what has moved since and
+the earlier comparison shrinks to the sentence that names that piece and its
+date, and where nothing has moved but one day’s event, the piece runs as the
+modest update the record supports, at that event’s size, or is held for
+another of the desk’s candidates. When the reporting defeated its premise, the
+finding is the news, and the desk’s first choice is to run the piece the
+reporting supports, often a modest update saying that an expected pattern or
+promise did not hold, at the size the record gives it; a top that still
+announces the pattern over a body that reports its absence claims what the
+body takes back. When nothing is ready to print, hold it, and say in
+`finish.md` whether it was held as unfinished or because its premise was
+defeated. An unfinished long view returns to tomorrow’s budget with its
+reporting and the question still open; a defeated one does not return as it
+was, and its finding goes to the notebook.
 
 The claims standards could not examine, which each findings file gives where
 it says what the records do not establish, and the newsroom’s own procedure,
