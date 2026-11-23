@@ -158,7 +158,12 @@ at it three times and takes it for the news, and whatever each piece came to
 tell sinks beneath it. This holds whichever way the fact cuts: a repair’s
 uninstalled part and a failure’s uncounted cost are each told whole once and
 as a clause elsewhere. A repair that corrects only one page’s wording stays
-on that page.
+on that page. An outside report is told once in the same way: one already
+printed in an earlier story, yesterday’s long view among them, comes out
+unless it measures something new in this one. And a report measures only
+where it stands. Every paragraph the finish moves, cuts or adds can leave a
+report where its claim used to be, so after revising, read each report again
+for the claim it measures and set it beside that claim.
 
 Whether a fact is news and whether a story needs it are separate questions.
 The page of what Gazette has published decides the first: a fact readers have

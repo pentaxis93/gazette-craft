@@ -33,7 +33,10 @@ job. Keep attribution where the reader needs to know who recorded, released,
 wrote or reported a thing, and for any claim, allegation or theory; trust the
 reader with the rest. Wider reporting earns a place when it helps the reader
 see why the story matters. Attribute it in the sentence to the outlet that
-reported it, and keep it apart from what Gazette established.
+reported it, and keep it apart from what Gazette established. Set it beside the
+passage it measures, and nowhere else. A report Gazette printed in an earlier
+story returns only where it measures something new in this one, since a
+reader who met it yesterday learns nothing from it again.
 
 USA Today’s writing guide, quoted by Katharine Seelye in “Neuharth’s
 technicolor baby” (*Columbia Journalism Review*, March/April 1983), says:

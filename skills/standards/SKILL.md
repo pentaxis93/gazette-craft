@@ -46,15 +46,35 @@ prints without it.
 The finish can revise a story or brief after your last read, and the closing
 check reads it once more before it goes to press. Its `revisions` input lists
 only what the finish revised, each with the findings you filed on it before.
-Read the revision against those findings and the evidence. Where the repair
-holds, file `findings/<slug>.md` again, its box written for the text as it
-will be published, listing among its material findings each finding the
-revision repaired. That file goes out beside the story, and its list is what
-the notebook prints as repaired before publication. Where a material finding
-still stands, file `held/<slug>.md` instead, saying what the reader would
-still be told wrongly and the evidence that shows it. A held story leaves the
-edition, and the desk makes up the page without it. Standards has the last
-word on what the paper publishes.
+Read the revision against those findings and the evidence, and read each
+outside report in it again for the claim it measures, since a finish that
+moves or cuts paragraphs can leave a report where its claim used to stand.
+Where the repair holds, file `findings/<slug>.md` again, its box written for
+the text as it will be published, listing among its material findings each
+finding the revision repaired. That file goes out beside the story, and its
+list is what the notebook prints as repaired before publication. Where a
+material finding still stands, file `held/<slug>.md` instead, saying what the
+reader would still be told wrongly and the evidence that shows it. A held
+story leaves the edition, and the desk makes up the page without it. Standards
+has the last word on what the paper publishes.
+
+Gazette’s lead of 19 November 2026 reported WeForge’s owner deciding that its
+coding factory cannot ship while agents hold direct administrator access. Its
+sixth paragraph gave the powers the decision leaves: agents could still merge
+programs that reach the administration key and change software on the owner’s
+devices. Google Threat Intelligence Group’s November 16 report of attackers
+altering Claude Code’s startup settings, so that launching it downloaded a
+backdoor, measures that claim: the stakes of code an agent environment starts.
+It stood in the eleventh paragraph, after the owner’s declined Claude login,
+where it measured nothing, and went to press there. That placement is a
+material finding, since a reader meets the retained powers without the measure
+of what they risk, and its repair is a move beside the sixth paragraph. On 15
+November the lead’s tenth paragraph gave three sentences of CodeRouter’s
+November 9 experiment on choosing models by completed work, between the commit
+credits and a pointer to a brief. The lead mentioned model choice only in its
+third paragraph, and the 14 November long view had printed the same experiment
+beside the rule it measures. It measured nothing new in the lead, and its
+repair is a cut.
 
 Suppose a build service’s headline announces revised queue rules. The
 reporting and service announcement establish that free accounts can no

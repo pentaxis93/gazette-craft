@@ -134,7 +134,11 @@ record on the forge has to show what the event does about it, and a record of
 one task supports a claim about one task. Check that each outside report
 bears on the part of the story it is set beside: it measures what the forge’s
 event is like, unlike, ahead of or behind, there and not somewhere else on
-the page. A report that bears on no part of the story is cut.
+the page. A report that bears on no part of the story is cut. A report set
+paragraphs away from the claim it measures is a finding, and its repair moves
+it beside that claim. A report Gazette printed in an earlier story is read
+against what it measured there: where it measures nothing new in this story,
+its repair is a cut.
 
 Read every first and every superlative against the ladder the reporter
 climbs. A first stated flat is enumerated: check it against the forge’s own
