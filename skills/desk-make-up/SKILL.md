@@ -16,9 +16,16 @@ the reader a different reason to stay: what no single day shows. Order the
 other stories by what the reader will most want to know, and arrange the
 briefs so their headlines reveal the day’s other news. A brief whose news has
 grown can take a story’s place and gets a page of its own; a story told whole
-in a paragraph can run among the briefs. The snapshot and the corrections take
-their standing places on the front page, except a snapshot line or corrected
-page whose findings list a material finding, which stays off it.
+in a paragraph can run among the briefs. Before placing, count the front as it
+will print: the lead and the long view whole, the headlines and standfirsts
+under “Also today”, the briefs, the snapshot and the corrections, with every
+headline, byline and table. Gazette’s fronts before the long view ran about
+1,750 words so counted at most. A front past that gives words back, first by
+cutting from a brief the sentence a full story already prints, then by holding
+the weakest brief for another day, and `finish.md` says what went for length.
+The snapshot and the corrections take their standing places on the front page,
+except a snapshot line or corrected page whose findings list a material
+finding, which stays off it.
 
 The morning’s order was ranked on the budget, and the reporting has since
 tested it, so rank again before you place anything. The conference wrote down

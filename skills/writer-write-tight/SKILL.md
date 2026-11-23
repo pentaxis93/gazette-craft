@@ -27,7 +27,11 @@ changes its meaning stands beside it once; the other side and the wider caveats
 follow in a block of their own.
 
 A lead or a long view runs as long as its news and rarely past six hundred
-words; a brief is a paragraph. Keep the detail that reveals a consequence or
+words of paragraphs; count them before filing. A story that needs more says
+in `writing.md` what the words past six hundred carry that it cannot do
+without. Most often they carry the reporter’s workings, a fact the page
+already told or background a sentence would give, and they come out. A brief
+is a paragraph. Keep the detail that reveals a consequence or
 makes a difficult relationship clear. Read sentences aloud and give each one a
 job. Keep attribution where the reader needs to know who recorded, released,
 wrote or reported a thing, and for any claim, allegation or theory; trust the

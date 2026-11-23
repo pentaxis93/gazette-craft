@@ -178,6 +178,12 @@ grant a power who holds that power now, and what else the holder has done: a
 permission told without its holder is a rule, and told with the holder, it
 is news.
 
+Count each full story’s words of paragraphs before you make up. Six hundred
+holds a day’s news; past it, `finish.md` says what the words beyond carry,
+and otherwise the story is cut to it: first a sentence another piece already
+prints, then the workings, then the background a newcomer can do without,
+never a limit that changes a claim’s meaning or a finding of the paper’s.
+
 Once the top announces the news the reporting established, read the whole
 page through once as the reader on the reader page, and mark each sentence
 where that reader stops. The commonest stops are a term printed without the

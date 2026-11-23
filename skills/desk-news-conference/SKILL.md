@@ -56,6 +56,16 @@ and the reader leaves asking for it. That story is a brief. So is an
 introduction of standing work whose only evidence is an account weeks old
 that measured an earlier version, on a day the forge brought events.
 
+The long view took its place on a page that was to grow no longer. Gazette’s
+fronts of 9 to 11 November 2026, before it, ran 1,593 to 1,755 words as
+printed, headlines, tables, bylines and corrections included, and seven later
+fronts, of 13 to 19 November, ran 1,854 to 2,436. Plan the front
+whole at the conference: two full stories of up to six hundred words each
+leave the rest of the page a few hundred, so a day with a story under “Also
+today” runs fewer briefs, a brief whose news a full story already tells is
+not commissioned, and the front is weighed against those earlier pages before
+the long view is chosen, not after.
+
 Rank the contenders by what is left of each once its own limits are taken
 away, and take the limits from every kind of story alike. A leak, a deletion
 that failed or a copy that survived sounds large because of its kind, and its
