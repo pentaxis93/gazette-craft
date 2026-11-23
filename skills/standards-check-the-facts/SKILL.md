@@ -49,7 +49,11 @@ page that announces less than the record is the other: it tells a capability
 smaller than the record shows, lets one of its tests stand in for what the
 tested thing does, names in its headline a failure the body reports ended, or
 withholds at the top what a later paragraph establishes, a repair merged, a
-drill that caught its fault, a run that succeeded. The repair of either
+drill that caught its fault, a run that succeeded, or a finding of Gazette’s
+own. A finding the paper reported on an earlier day and read again for this
+story is one of those when the page states it past the fifth paragraph as
+though new; told there as a callback, one sentence naming the earlier story
+and its date beside the claim it limits, it is placed. The repair of either
 finding brings the top to what the body and the record support, down or up,
 and keeps the status the record gives: an open patch is restored as an open
 patch doing all its record shows, a release as a release, and a merged repair

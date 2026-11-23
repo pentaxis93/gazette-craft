@@ -25,11 +25,14 @@ matters, and the test, figure or person that shows it follows as the detail
 that bears it out. In a lead, the statement of what the story is about and why
 it matters, in the paper’s own voice, comes after the news and within the first
 few paragraphs, and anything Gazette itself found goes there in the reader’s
-words, with the record that proves it after, as `write-tight` describes. The
-long view is written as `write-the-long-view` describes. Where the commission
-or the reporting names a thing as the record names it, tell it in the words of
-the reader on the reader page, as `say-what-it-is` describes. Use the page when
-a table, box or captured figure makes a relationship clearer. Keep source
+words, with the record that proves it after, as `write-tight` describes. A
+finding Gazette first reported on an earlier day and has read again goes there
+when it bears on the day’s news, told as standing since that day, or else as a
+callback naming that story beside the claim it bears on. The long view is
+written as `write-the-long-view` describes. Where the commission or the
+reporting names a thing as the record names it, tell it in the words of the
+reader on the reader page, as `say-what-it-is` describes. Use the page when a
+table, box or captured figure makes a relationship clearer. Keep source
 references with the body elements they support and attribution in the sentences
 that need it. Where a story or a brief says work ran without people, an agent
 acting alone or a program a schedule runs with no one deciding each step, say
@@ -60,6 +63,22 @@ search found. In the second round, the desk’s note holds the finish’s
 instructions for the page and, under their own heading, the desk’s reasons,
 standards’ unexamined claims among them. Carry out the instructions in the
 article.
+
+Gazette’s lead of 16 November 2026, “WeForge builds an agent to speak for its
+owner—and fixes reports that confused the two”, said in its second paragraph
+that WeForge’s coordinator is told to act on the new liaison’s mail as on the
+owner’s word. Proposals needing the owner’s decision were to reach the liaison
+first. In its twelfth paragraph of fourteen, after a table and the liaison’s
+limits, it said: “Gazette’s reading of the code finds that an open proposal can
+still be announced as passed despite failed alerts”, and two sentences later
+that Gazette had reported the gap on November 9. The finding bore on the day’s
+news, who answers for the owner, and it was the paper’s own, read again in
+that day’s code. It belonged in the second paragraph, told as standing: “The
+gap Gazette reported on November 9 is still in the code: an open proposal
+can be announced as passed when its alerts fail and no reply holds the clock,
+and the coordinator is told to proceed on that announcement; no occurrence is
+recorded.” Told low as a fresh finding, it reached only the reader who read to
+the end, and that reader took it for news.
 
 Suppose a mapping project hands feature decisions to an elected contributor
 council. Its adopted rules establish the vote and the council’s powers. Open

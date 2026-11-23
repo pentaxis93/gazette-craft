@@ -47,17 +47,23 @@ usually in the reporter’s account of why the story matters, and the writer
 has often already put it in the standfirst or the first paragraphs. Write it
 down. After your revision, find it again: it should stand in the headline,
 the standfirst or the first two paragraphs, and no lower than the writer had
-it. When the record holds a project’s own claim about itself and an event
-that tests it, the claim and the event together are often that sentence, a
-homepage’s boast beside the job the boast describes; read the reporter’s
-quotation of the claim against the page’s, since a page that keeps one of two
-quoted words may have dropped the one the event answers. Every sentence you
-add to the top pushes the rest down, so a maker, a count or a background
-paragraph moved upward needs a second look at what it displaced. When you
-replace a standfirst, the new one must still carry whatever the old one held
-that the first paragraphs do not, and `finish.md` says what it dropped and
-why. The finish is the last hand on the order of the page, and a fact moved
-down at the finish reaches no one who stops at the top.
+it. Anything Gazette itself found stands within the first five paragraphs,
+a finding re-read too: one the paper first reported on an earlier day and
+confirmed again in today’s record goes in the top as standing since that day
+when it bears on the day’s news, and otherwise becomes one sentence naming
+that story beside the claim it bears on, wherever that claim stands; a low
+paragraph telling it as a fresh finding is moved or cut to that sentence. When
+the record holds a project’s own claim about itself and an event that tests
+it, the claim and the event together are often that sentence, a homepage’s
+boast beside the job the boast describes; read the reporter’s quotation of the
+claim against the page’s, since a page that keeps one of two quoted words may
+have dropped the one the event answers. Every sentence you add to the top
+pushes the rest down, so a maker, a count or a background paragraph moved
+upward needs a second look at what it displaced. When you replace a
+standfirst, the new one must still carry whatever the old one held that the
+first paragraphs do not, and `finish.md` says what it dropped and why. The
+finish is the last hand on the order of the page, and a fact moved down at the
+finish reaches no one who stops at the top.
 
 A limit is a particular fact about the subject, stated beside the claim it
 limits. A sentence true of every key on every forge tells the reader nothing

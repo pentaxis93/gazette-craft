@@ -15,7 +15,14 @@ want to understand next. In a lead, the paragraph that says in the paper’s own
 voice what the story is about and why it matters follows the news, within the
 first few paragraphs and never past the fifth. Anything Gazette itself
 established, a count it made or a fault it read in the code, is stated there as
-what it lets happen, and the mechanism that proves it follows. The limit that
+what it lets happen, and the mechanism that proves it follows. A finding Gazette
+reported before and has read again in today’s record is still the paper’s
+finding. Where it bears on the day’s news it goes there too, told as standing
+since the date Gazette first reported it, so the reader knows it is not new
+and learns it still holds. Where it bears only on one passage below, it is a
+callback in that passage: one sentence naming the earlier story and its date,
+beside the claim it limits. A paragraph low in the story opening “Gazette’s
+reading finds” reads as a new discovery the page buried. The limit that
 changes its meaning stands beside it once; the other side and the wider caveats
 follow in a block of their own.
 
