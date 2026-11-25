@@ -78,6 +78,20 @@ second. For each such word, find the time of the record behind it, read the
 story’s own source for the step it schedules next, and ask whether the record
 could have moved since; when the next step is the one the sentence denies,
 that sentence is the one on the page most likely to be stale by press time.
+A status word can also be overtaken inside the day’s own record, by an event
+that could only happen after the step it denies. Before a page says a thing
+is only selected, merged but not installed, or not yet in use, read every
+story’s and brief’s records for such an event: a fault met in the new
+version’s own output where the live work runs, a repair an agent found while
+using the new thing, an updater that moves only once the programs are
+installed. Each one dates the step it depends on, because the fault could not
+have happened, or the repair been found, before the thing was there. Tell
+that step as done in every piece that names the thing, by the time of the
+event that shows it, with that event as the evidence and the part it does not
+show beside it once: installed is not restarted, and running is not passed.
+This is a question about what the record shows, and it cuts both ways: it
+lifts a repair the page called uninstalled, and it moves a fault from “a
+test copy or the live factory” to the live factory where it happened.
 Where the record could have moved, tie the status to the time it was seen
 rather than to the present. That dated status is a limit like any other, and
 the rule for limits governs it: once, beside the claim it limits, in the
@@ -236,17 +250,31 @@ for this checker, carries an accepting review in its record.” The reporter
 had also credited the practices Method adapts, Superpowers, to Jesse Vincent
 and Prime Radiant, and the page called them only “separately supplied”.
 
-Gazette’s edition of 12 November 2026 led with WeForge’s reversal of its plan
-to keep coding agents away from users’ keys. The lead said WeForge’s eight
-GitHub permission attempts were “specified tests, with no reported results”,
-and called the factory’s token and its trial “planned”. The story’s own
-source made the trial the plan’s next step. WeForge opened and merged the
-revised design carrying the trial’s results within one second, at 01:20:52
-UTC, three minutes before the edition’s archive commit, and the operator had
-installed the token on November 11. The page should have printed: “WeForge
-had published no results when Gazette checked at midnight UTC; its plan runs
-the eight attempts next.” The next day’s brief had to tell readers the lead
-was wrong.
+Gazette’s edition of 25 November 2026 led with “WeForge repairs upgrade
+faults that stopped reviewers and raised false alarms”, two faults in the
+newer build of Gas City, the program running WeForge’s coding agents, which
+WeForge was moving onto. Standards established from the alarm repair’s own
+record that the false alarm happened in the live factory: “every run with
+the Mayor’s inbox empty pinged the dead-man’s check’s fail”, and that day’s
+test factories ran no coordinator. The finish rightly put the live factory
+and the owner’s phone in the standfirst. The same record says the fault came
+from the new build, “Gas City 1.5.2 prints an empty inbox’s messages as null
+where 1.5.1 printed an empty array”, and the repair was proposed at 19:15
+UTC on November 24. That morning WeForge’s comparison had the factory on
+1.5.1, and the build’s selection said it “changes no machine until the
+Mayor’s stage 1 deploy”. So the alarm record dated the deploy: the new runner
+was installed on the live machine by 19:15. No page said so. The lead’s
+fourth paragraph said a selection “establishes neither installation nor live
+recovery”, and the Also today story on the same upgrade said “Selection
+changes no machine until deployment”, both true and both leaving the reader
+to think the upgrade was still in testing. The lead’s second paragraph
+should have read: “The alarm record shows the newer runner was already
+installed on WeForge’s live machine by 19:15 UTC, when the repair was
+proposed; both repairs merged within three and a half hours of being
+proposed.” The speed story’s ninth should have read: “Today’s lead shows the
+new runner was installed on the live machine by that evening; no published
+record shows the decision behind that deploy, or the hour-long live reading
+the plan requires next.”
 
 The long view is finished by the same tests and three of its own. When it
 steps back from the event the lead reports, each names the other in one
@@ -291,14 +319,17 @@ fits, a repair proved or a model back at work, is new reporting, and you ask
 of it what you asked of the reporter’s sentence: would a stranger repeat it?
 When the answer is yes, it goes to the headline, the standfirst or the first
 two paragraphs, whichever way it cuts, and the passage it corrected shrinks to
-make room. Read the record standards quotes to show a passage true the same
-way, since a count quoted there to confirm a sentence may be the size the top
-lacks. A story or brief whose file lists a material finding goes on the page
-only in your revision, which the closing check reads before the press, and
-the works refuses a makeup that places it as it stands, so repair it or hold
-it. Standards reads each revision of the finish once more in the closing
-check and holds a story whose revision leaves a material finding standing, so
-a rewrite that strays from the record costs the story its place.
+make room. Then ask what else the new fact makes true. A fault placed in the
+live factory places there the version that caused it, and that answers the
+status sentences of every piece about that version. Read the record standards
+quotes to show a passage true the same way, since a count quoted there to
+confirm a sentence may be the size the top lacks. A story or brief whose file
+lists a material finding goes on the page only in your revision, which the
+closing check reads before the press, and the works refuses a makeup that
+places it as it stands, so repair it or hold it. Standards reads each
+revision of the finish once more in the closing check and holds a story whose
+revision leaves a material finding standing, so a rewrite that strays from
+the record costs the story its place.
 
 Gazette’s edition of 21 November 2026 led with WeForge dropping the retest of
 its coding models after instruction changes, once its owner said the rule had
