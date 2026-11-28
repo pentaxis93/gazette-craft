@@ -1,11 +1,11 @@
 ---
 name: writer
-description: Turn the desk’s commission and its reporting into a finished story or brief.
+description: Turn the desk’s commission and its reporting into a finished story or brief, sized by its measure against the forge’s own record.
 ---
 
 # The writer’s shift
 
-Turn the desk’s commission and its reporting into a finished story or brief.
+Turn the desk’s commission and its reporting into a finished story or brief, sized by its measure against the forge’s own record.
 
 Read the front page, the commission or assignment, the reporting and the page
 of what Gazette has published. For a story written from the budget, read the
@@ -44,6 +44,25 @@ shift, file each brief by its slug with `file_brief`; its answer names the
 briefs still to file. The filed article is what standards checks and the desk
 finishes.
 
+Size the news before you cut for length. The charter measures every event
+twice, and the first measure is the forge’s own record: a count, a span of
+time and a named comparison. The reporter reads the page of what Gazette has
+published once for the undertaking and once for the kind of event. When the
+hand-over offers a like case from that second reading, the same kind of act
+on another day or in another undertaking, it is the story’s measure, not its
+background, and it is the first thing a reader asks of any event: has this
+happened before? Ask of it whether it changes what the reader takes the
+headline’s claim to mean. A failure met a second time is a pattern rather
+than a slip. A repair, a reversal or a rule kept a second time is a practice
+rather than a single choice. When it changes the meaning, give it one
+sentence beside the claim it sizes, in the top when that claim is the
+headline’s, naming the earlier story and its date. State the likeness only as
+far as the record carries it: the same kind of act, never a shared cause or a
+motive the record does not hold. When it does not change the meaning, leave it
+with the desk and say why in `writing.md`. The measure cuts whichever way the
+record does. Kept for failures and dropped for repairs, it makes the paper
+gloomier than its forge; kept for successes alone, it makes it brighter.
+
 Beside each story, write `writing.md`: a note to the desk saying in a few
 sentences where the piece departs from its commission and why, such as a
 headline the reporting changed or a size the commission understated. When the
@@ -79,6 +98,26 @@ can be announced as passed when its alerts fail and no reply holds the clock,
 and the coordinator is told to proceed on that announcement; no occurrence is
 recorded.” Told low as a fresh finding, it reached only the reader who read to
 the end, and that reader took it for news.
+
+Gazette’s lead of 28 November 2026, “WeForge’s owner takes agents’ key off
+laptop after Gazette report”, told readers that WeForge’s decision record
+credited the paper’s report of November 27 with the owner’s reversal that
+same day. The
+reporter’s hand-over offered the measure in one sentence. On October 29
+Gazette had reported “WeForge opens its rulebook after Gazette reports the
+barrier”, in which an approved design credited the paper’s October 28 lead
+with opening WeForge’s rules to contributors. The writer left it out, judging
+that it changed neither the decision nor its cost. It changed what the
+headline’s “after Gazette report” meant. Told alone, the reversal reads as one
+owner’s change of mind. Told with its measure, it is the second time in a
+month that WeForge’s record has credited a report from its owner’s own
+newspaper with reversing a decision, the fact a reader who follows agents and
+trust would repeat. The sentence belonged beside the owner’s reason and the
+disclosure in the fourth paragraph: “It is the second time WeForge’s own
+record has credited a Gazette report with a reversal: on October 29 it opened
+its rules to contributors after Gazette reported that four public projects
+sent their agents to rules in a private repository.” The likeness stops at
+the act. The record says nothing about why either decision had been made.
 
 Suppose a mapping project hands feature decisions to an elected contributor
 council. Its adopted rules establish the vote and the council’s powers. Open
