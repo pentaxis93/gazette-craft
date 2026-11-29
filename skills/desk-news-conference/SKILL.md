@@ -94,6 +94,28 @@ Read the week’s front pages on the page of what Gazette has published before
 you rank, since the front page the charter asks for seizes a stranger with
 what now works as surely as with what broke.
 
+Read that page a second way before you rank, for where each earlier telling
+ran and how often the reader has met the contender’s kind. What readers were
+told is decided by substance, and where it stood is part of the substance. A
+decision printed in a low paragraph of a story under another headline reached
+the reader who read that far; the stranger at the newsrack never met it, and
+the thing later built from it is news as a thing that now exists, sized by
+what it lets someone do, with the decision’s date as one sentence of
+background. A program whose failures and repairs have run under many
+headlines in a few weeks has a reader who already knows its kind. That
+contender’s sentence says what this one adds that the others did not, and its
+headline is not one the reader has read before in nearly the same words; when
+it adds nothing but another instance, the instance is a brief or a line in
+the next long view. The question cuts every way: it asks the same of a
+twelfth release as of a twelfth repair, of a capability as of a fault, and it
+never lowers a story whose record makes it larger than its kind. Then write
+the finding that could change the ranking as one the night’s record could
+hold. A rival that may rise only on a harm nobody has borne, or on a first
+live use that waits on a step the record shows untaken and belongs to someone
+who has not taken it, can never rise, and the ranking has been settled by its
+limit before any reporting returns. Compare the two sentences as they stand,
+by which more readers will want.
+
 Peter Prichard’s *The Making of McPaper* (1987, p. 6) records Nancy Woodhull’s
 launch-night judgment: “More readers will want to know about Princess Grace
 than Gemayel”. Andrew Milner’s “USA Today” entry in the *St. James
@@ -120,25 +142,6 @@ the fifth sized the contest: since 1999 Explorer had held 95% of the browser
 market. A stranger met a person to follow, and the size of what he faced,
 before a word about the browser’s features.
 
-Gazette’s edition of 31 October 2026 led with WeForge’s first hosted website,
-the project directory of its builder, pentaxis93. The same budget held
-WeForge’s accepted rule for whose test results its agents should trust: only
-a result signed by a designated testing key and naming the exact commit
-tested, because anyone can write a test record. The conference’s sentence for
-it was its limit: “WeForge has drawn up a way to identify trusted test
-results; it has not established a working merge gate.” It made the rule a
-brief. The budget had said what the rule judges, and the lead’s reporter had
-counted it: babbie, the key that proposes the work, stood behind all 106
-reviews on WeForge’s nine public projects, and the day’s own records showed
-two such reviews reporting 168 and 864 passing tests under the key that filed
-each proposal. With the present kept, the rule’s sentence holds its meaning
-while the tester is unbuilt: “Reviews on WeForge report tests passing under
-the key that proposed the change; WeForge has now written down whose results
-should count instead.” That sentence ranks against the lead’s, and the loser
-runs under “Also today”. The count beneath it, who has checked the tests
-across every public project and under which key, is a measure taken across
-the forge’s whole record, the material of a long view.
-
 Gazette’s edition of 13 November 2026 led with “WeForge’s new alarm saved the
 warning but never woke its agent”. WeForge had run two live drills of its new
 alarm for stalled coding jobs on November 12. The first found every warning
@@ -155,6 +158,28 @@ run has yet been shown succeeding.” That sentence ranks a drill that worked
 above an alarm that broke, because it is what the record showed about the
 day, and it keeps both faults in it. The headline written from it puts the
 drill and the repairs in front and the unreported rerun beside them.
+
+Gazette’s edition of 29 November 2026 led with “WeForge repairs alarm code
+after warnings crowd out checks”. On the evening of November 28, sending
+warnings about a dozen coding helpers that had gone quiet, 20 to 45 seconds a
+warning against a 45-second allowance, left WeForge’s later checks unwatched
+for about forty minutes, and agents merged a repair that checks first and
+sends afterward. It was at least the tenth story on that alarm since November
+13, and the third headline to open “WeForge repairs alarm code after”. The
+strongest rival was a command merged the same day that lets WeForge’s
+coordinating agent approve or decline another agent’s permission request. The
+conference judged it the implementation of an owner’s decision already
+reported, and let it rise only on a real decision made through it. The
+decision had run in the seventh paragraph of a November 21 story headlined on
+110 failed alarm runs. The command’s first real use waited, as the repair
+did, on installation on the agents’ machine, which no record showed, so the
+condition could not be met that night. With the same limits on both, the
+rival’s sentence was: “WeForge’s coordinating agent can now approve other
+agents’ commands; only its instructions keep it out of a session a person is
+using, on a machine where the agents’ account runs administrator commands
+without a password. It is not yet installed.” That is the sentence a reader
+who follows agents and trust would repeat. It belonged at the lead, with the
+alarm repair under “Also today”, told by its 45-second figure.
 
 Open `front-page.md` with the desk’s own answers for each contender for the
 lead, in the words you would use at dinner: what happened, what readers
