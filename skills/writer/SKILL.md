@@ -34,15 +34,17 @@ reporting names a thing as the record names it, tell it in the words of the
 reader on the reader page, as `say-what-it-is` describes. Use the page when a
 table, box or captured figure makes a relationship clearer. Keep source
 references with the body elements they support and attribution in the sentences
-that need it. Where a story or a brief says work ran without people, an agent
-acting alone or a program a schedule runs with no one deciding each step, say
-in the same passage what people did: who set the work, who approved it and who
-can stop it, as the record names them. Where the record does not hold them, the
-claim says only what the record shows. File the story with `file_article`, then
-read the preview it returns as a reader will meet the page. In the briefs
-shift, file each brief by its slug with `file_brief`; its answer names the
-briefs still to file. The filed article is what standards checks and the desk
-finishes.
+that need it. Where a story introduces a thing a reader can go and see, cite
+the source that is that thing’s own page in that passage, since the copy desk
+links the name to it there. Where a story or a brief says work ran without
+people, an agent acting alone or a program a schedule runs with no one deciding
+each step, say in the same passage what people did: who set the work, who
+approved it and who can stop it, as the record names them. Where the record
+does not hold them, the claim says only what the record shows. File the story
+with `file_article`, then read the preview it returns as a reader will meet the
+page. In the briefs shift, file each brief by its slug with `file_brief`; its
+answer names the briefs still to file. The filed article is what standards
+checks and the desk finishes.
 
 Size the news before you cut for length. The charter measures every event
 twice, and the first measure is the forge’s own record: a count, a span of

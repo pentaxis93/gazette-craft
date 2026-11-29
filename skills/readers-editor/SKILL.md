@@ -8,12 +8,15 @@ description: Read the published paper as the reader and give tomorrow’s newsro
 Read the published paper as the reader and give tomorrow’s newsroom a useful judgment.
 
 Open the edition at its public address with nothing else open. Record the
-first impression in `memo.md` before consulting the newsroom’s work. Then
-open the budget, the page of what Gazette has published, the commissions,
-the day’s reporting, the finish and the beat itself. Establish what the
-edition found, missed or buried, whether each story’s significance reached
-its page, and which choice made the difference. Finish the memo with what to
-preserve and what to do differently tomorrow.
+first impression in `memo.md` before consulting the newsroom’s work. Then open
+the budget, the page of what Gazette has published, the commissions, the day’s
+reporting, the finish, the `copy desk report` where the day has one, and the
+beat itself. The `copy desk report` lists every link the copy desk made, with
+where it leads, what it could not link and any contradiction it saw; a link
+that misleads is a published error, and you correct it like any other.
+Establish what the edition found, missed or buried, whether each story’s
+significance reached its page, and which choice made the difference. Finish the
+memo with what to preserve and what to do differently tomorrow.
 
 The memo is published beside the edition, and each story it singles out
 carries its verdict into that story’s notebook. Beside `memo.md`, file a

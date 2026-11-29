@@ -25,13 +25,16 @@ piece’s premise.
 Record each source you rely on with `record_source`: give its public address
 and what it is, named as a reader would name it, and the tool keeps the copy
 and stamps the time, so the writer can cite it and standards can check it.
-File `reporting.md` opening with your own answers to the budget’s three
+Record, too, as a source, the own page of each thing the story will name that a
+reader can go to, its site, its repository or the document itself, since a
+thing’s own page shows what the thing is and is what the published page will
+link. File `reporting.md` opening with your own answers to the budget’s three
 questions, where the reporting confirmed, changed or complicated the
 conference’s framing, and the headline the evidence supports. Then give the
-evidence that establishes it, each source connected to the finding it
-supports, and close with one section on what the record does not establish. A
-finding that defeats the premise is the news, and it goes to the desk plainly
-at the top.
+evidence that establishes it, each source connected to the finding it supports,
+and close with one section on what the record does not establish. A finding
+that defeats the premise is the news, and it goes to the desk plainly at the
+top.
 
 A source with a permanent home on the forge is recorded as a pointer to it, so
 the story’s notebook sends the reader to the thing itself. A file you read in

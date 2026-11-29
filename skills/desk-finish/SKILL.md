@@ -213,18 +213,17 @@ counts. Take each description from the reporter’s hand-over, the commission
 or the retained record, as exact as the term it replaces, so it means what
 the record means. When you shorten a standards repair, keep each of its
 clauses whole, since a sentence that runs the promise and its breach together
-leaves the reader unsure which is true. The press prints text as it stands,
-brackets, asterisks and link markup included, so give an address in plain
-words or leave it to the sources, and it prints Gazette’s standing disclosure
-at the foot of every page, so a story’s own disclosure that only restates it
-is cut, while a story about Gazette’s own repository, runtime or publication
-keeps the sentence that names that particular stake. The snapshot line is read
-the same way: the press prints the statistics table and under it only the
-first line of `snapshot.md`, so when a row would puzzle a reader of today’s
-stories, release records at 0 beside a story about a release, or a change
-column that covers hours rather than a day, the explanation goes in that
-first line or the reader never meets it, and a new key or repository the
-observer can name is named there.
+leaves the reader unsure which is true. The press prints text as written, so no
+markup goes in it: the copy desk links a name to the source the story cites for
+it. The press also prints Gazette’s standing disclosure at the foot of every
+page, so a story’s own disclosure that only restates it is cut, while a story
+about Gazette’s own repository, runtime or publication keeps the sentence that
+names that particular stake. The snapshot line is read the same way: the press
+prints the statistics table and under it only the first line of `snapshot.md`,
+so when a row would puzzle a reader of today’s stories, release records at 0
+beside a story about a release, or a change column that covers hours rather
+than a day, the explanation goes in that first line or the reader never meets
+it, and a new key or repository the observer can name is named there.
 
 Gazette’s edition of 4 November 2026 led with “WeForge opens the private
 instructions behind its agents’ code”, the opening of Method, the instructions

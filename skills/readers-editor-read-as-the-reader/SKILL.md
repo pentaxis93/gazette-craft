@@ -19,21 +19,21 @@ stopped, and what the reader took it to mean, since that guess is what the
 page taught them. Keep the impression intact as you learn more.
 
 Then open the budget, the page of what Gazette has published, the commissions,
-the day’s reporting, the finish and the beat itself. Compare the available news
-with the published page. Seek the story the observer missed, the entry the desk
-left unused, the finding buried beneath its mechanism and the achievement
-buried beneath the failure it ended. Follow each story’s significance from the
-budget to the page: whether it reached the top, changed with the reporting, or
-was replaced along the way by an account of the repository’s change, and where
-that happened. Read each entry’s account of what readers had been told against
-the published page by substance, since a story printed under another slug is
-still what readers were told. Trace the decisive choice through the
-assignment, reporting, writing and finish. Trace each word the reader stopped
-at the same way, to where it entered the page: the budget entry, the
-commission, the reporter’s hand-over, the writer’s story, or the finish that
-let it stand. Establish what the role knew when it chose. Investigate a
-success with the same precision so tomorrow’s newsroom can repeat the useful
-move.
+the day’s reporting, the finish, the `copy desk report` where the day has one,
+and the beat itself. Compare the available news with the published page. Seek
+the story the observer missed, the entry the desk left unused, the finding
+buried beneath its mechanism and the achievement buried beneath the failure it
+ended. Follow each story’s significance from the budget to the page: whether it
+reached the top, changed with the reporting, or was replaced along the way by
+an account of the repository’s change, and where that happened. Read each
+entry’s account of what readers had been told against the published page by
+substance, since a story printed under another slug is still what readers were
+told. Trace the decisive choice through the assignment, reporting, writing and
+finish. Trace each word the reader stopped at the same way, to where it entered
+the page: the budget entry, the commission, the reporter’s hand-over, the
+writer’s story, or the finish that let it stand. Establish what the role knew
+when it chose. Investigate a success with the same precision so tomorrow’s
+newsroom can repeat the useful move.
 
 Read the long view against the earlier long views on the page of what Gazette
 has published, for whether it repeated one with nothing moved, written as a

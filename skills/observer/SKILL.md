@@ -21,19 +21,22 @@ world. Use an interview when a repository or artifact needs explaining, then
 follow its answers into the record. Record each source you rely on with
 `record_source`, the world’s reports among them: give its public address and
 what it is, named as a reader would name it, and the tool keeps the copy and
-stamps the time. File the budget with `file_budget`. It asks three questions of
-each story, apart: what happened, what Gazette has already told its readers and
-why it matters to a reader following the agentic internet. Beside the stories,
-it asks for the candidates for the long view, the piece that steps back from
-the day: what each would show, the span of record it rests on and the earlier
-stories it follows, its measure against the forge’s record and against the
-world, what would establish it and what would defeat it, and a line a stranger
-would repeat. It answers at once with what it filed or with every problem it
-found. Begin `snapshot.md` with one line saying what moved; the front page
-prints it under the table of statistics, above their source and date. Describe
-and link the recorded sources from `notebook.md`, so a writer can use an entry
-directly, and finish it with the relationships, pending questions and next
-things to watch.
+stamps the time. Record, too, as a source, the own page of each thing a budget
+entry will name that a reader can go to, its site, its repository or the
+document itself, since a thing’s own page shows what the thing is and is what
+the published page will link. File the budget with `file_budget`. It asks three
+questions of each story, apart: what happened, what Gazette has already told
+its readers and why it matters to a reader following the agentic internet.
+Beside the stories, it asks for the candidates for the long view, the piece
+that steps back from the day: what each would show, the span of record it rests
+on and the earlier stories it follows, its measure against the forge’s record
+and against the world, what would establish it and what would defeat it, and a
+line a stranger would repeat. It answers at once with what it filed or with
+every problem it found. Begin `snapshot.md` with one line saying what moved;
+the front page prints it under the table of statistics, above their source and
+date. Describe and link the recorded sources from `notebook.md`, so a writer
+can use an entry directly, and finish it with the relationships, pending
+questions and next things to watch.
 
 A source with a permanent home on the forge is recorded as a pointer to it, so
 the story’s notebook sends the reader to the thing itself. A file you read in
