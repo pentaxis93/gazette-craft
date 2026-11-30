@@ -1,11 +1,11 @@
 ---
 name: writer-write-the-long-view
-description: Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops.
+description: Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead it shares a record with.
 ---
 
 # Write the long view
 
-Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops.
+Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead it shares a record with.
 
 A long view’s news is what no single day shows, so its top cannot be an
 event. It opens with a plain statement of what the piece shows, in the paper’s
@@ -44,13 +44,31 @@ failing more often over a body whose count is flat has been written past its
 evidence; rewrite the top to the count, or the piece is the modest update the
 count supports.
 
+A long view pulls several findings together, and the reader learns the most
+where two of them meet. Before writing, list the agents, sessions, calls or
+files each finding touches, by the names the record gives them. Where two
+findings name the same ones, name them in both sentences. Then ask whether the
+first finding produces the state the second one misses. A count in each
+sentence, “three conversations” and then “three sessions”, hides that they
+are the same three, and “separately” hides that one finding feeds the other.
+Named, the two findings are often one, and that one is usually the piece’s
+sharpest sentence. It belongs near the top. This cuts both ways: two findings
+that meet can show a check catching what another check missed, or a fault
+that one check causes and the other never sees.
+
 When the long view steps back from the event the lead reports, it names the
 lead in one sentence and does not retell the event: the reader met it a moment
 ago, and a second telling spends the long view’s top on old news. The sentence
 says what the lead reported and how this piece relates to it, “Today’s lead
 reports the latest of these builds”, and the lead carries the matching
-sentence. A long view about a subject the lead does not touch needs no such
-sentence.
+sentence. Leaving the event to the lead does not mean leaving out what the
+long view’s own record did to it. If an audit in the chain the piece follows
+flagged the event, a rule in it stopped work, or a repair in it answers the
+event, that meeting is the joining sentence, told by name and time. Say so in
+`writing.md` as well, so the desk can put it in the lead too. When two pieces
+split one record, each tends to leave the fact that joins them to the other,
+and then neither prints it. A long view about a subject the lead does not
+touch needs no such sentence.
 
 Write it at the length of its news, as `write-tight` gives for the lead: as
 long as the news, rarely past six hundred words. The form the desk chose, an
@@ -75,6 +93,27 @@ transportation bill can buy a whole hog for a community.” The scene was one
 road; the statement said what it showed about how money reaches a town, and
 the body had to bear it out. A long view without a scene starts at the
 statement.
+
+Gazette’s edition of 30 November 2026 led with “WeForge’s trial runs a model
+its spending guard marked refused”. Its long view, “WeForge’s model budget
+reaches a trial before daily work”, was a situationer on the same trial,
+following the owner’s model choices from settings to the audit of what ran.
+The commission left the refused launch to the lead, and the long view said
+only “Today’s lead reports the model that ran after the spending guard
+recorded a refusal.” Its own record, WeForge’s trial account, says the audit
+run at 19:42 UTC listed that Astra helper as a model nothing had allowed. The
+lead’s reporter had handed that fact to the long view. The page said “The
+audit found unapproved model use”, and neither piece told readers that the
+audit caught what the guard let through. The joining sentence should have
+read: “Today’s lead reports the model that ran after the guard recorded a
+refusal; five minutes later, this audit flagged it.” The same piece printed
+“Repairing stale settings restarted three conversations on unintended
+defaults” and, in the next sentence, that the audit “dated three standing
+sessions by older work records and skipped them”. The trial account names
+both threes: the coordinator, the liaison and the upkeep agent. Named, the two
+sentences are one finding. A repair tool can restart the agent that assigns
+all the work at maximum effort with no model chosen, and the audit built to
+catch that never reads it.
 
 Suppose, hypothetically, a long view on a forge where builds had stalled for
 two weeks reports that the third repair held. It opens: the three repairs made
