@@ -63,8 +63,20 @@ Gazette’s own pages are always the thing’s own, since a story’s page is th
 story. Where the text names an earlier Gazette story by its headline, link the
 headline to that story’s page. Where it calls one of the day’s stories by its
 place, as “today’s lead”, “today’s long view” or “today’s companion story”,
-link those words to that story’s page. A callback asks the reader to trust what
-Gazette reported before, and the link lets them go and read it.
+link those words to that story’s page. Where it calls an earlier story by its
+place, as “Gazette’s November 19 lead” or “yesterday’s long view”, link those
+words to the story that held that place. A callback asks the reader to trust
+what Gazette reported before, and the link lets them go and read it. Link a
+Gazette story whether or not the article cites it: its page is Gazette’s own.
+
+One phrase can name two stories, as “Gazette’s November 27 and November 28
+leads” does. Link each story, on the words that tell it from the other: here
+“November 27” to the November 27 lead and “November 28” to the November 28
+lead. A date alone names no page, but in this phrase each date names the lead
+of its day, so the date is that story’s name and takes its link. Leave the
+words the two share, “Gazette’s” and “leads”, plain. Do not leave the phrase
+plain, and do not link it whole to one of the stories: each page takes its own
+link, so a phrase that names two pages takes two links.
 
 Gazette’s edition of November 28, 2026 ran “Escape Wheel puts seven watch faces
 on the web as running code”, and the reader’s editor’s memo said of it: “The
@@ -103,3 +115,17 @@ the November 9 edition’s page. The headline names a story, so the headline
 links to that story’s page and not to the edition’s, and “Gazette’s November 9
 story” before it stays outside the link. The words decide which of Gazette’s
 pages is the thing’s own.
+
+Gazette’s edition of December 3, 2026 ran the brief “Gazette's linking agent
+finds an old story; two missed leads bring another repair”. Its third sentence
+says “The two misses named Gazette's November 27 and November 28 leads”, and
+the copy desk left the phrase plain, its note saying the phrase “names two
+earlier stories in one phrase, and a link can carry only one page”. The phrase
+takes two links. “November 27” links to the November 27 lead, “WeForge drops
+its promise to take agents’ key off the owner’s computers”, at
+`https://gazette.weforge.build/stories/2026-11-27-weforge-keeps-agents-key-to-owners-computers/`.
+“November 28” links to the November 28 lead, “WeForge’s owner takes agents’
+key off laptop after Gazette report”, at
+`https://gazette.weforge.build/stories/2026-11-28-weforge-restores-key-removal-after-gazette-report/`.
+“Gazette's” and “leads” stay plain. The brief cites neither story, and both
+are linked.
