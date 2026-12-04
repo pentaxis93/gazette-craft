@@ -59,11 +59,19 @@ boast beside the job the boast describes; read the reporter’s quotation of the
 claim against the page’s, since a page that keeps one of two quoted words may
 have dropped the one the event answers. Every sentence you add to the top
 pushes the rest down, so a maker, a count or a background paragraph moved
-upward needs a second look at what it displaced. When you replace a
-standfirst, the new one must still carry whatever the old one held that the
-first paragraphs do not, and `finish.md` says what it dropped and why. The
-finish is the last hand on the order of the page, and a fact moved down at the
-finish reaches no one who stops at the top.
+upward needs a second look at what it displaced, and so does a paragraph you
+split in two. When you replace a headline or a standfirst, the new one must
+still carry whatever the old one held that the first paragraphs do not, and
+`finish.md` says what it dropped and why. Read the new top against the body
+whichever way it cuts: a failure you bring into the headline brings beside it
+what the record shows was done about it, the repair merged or proposed, and a
+failure the old top named stays in the new one at its size. When a standards
+finding concerns one word of a top, change that word and keep what the top
+put in front. Standards read the top the writer filed; a top you write
+afterward is read only by the closing check, which can hold the piece
+but cannot mend it, so a new omission at the top costs the whole story its
+place. The finish is the last hand on the order of the page, and a fact moved
+down at the finish reaches no one who stops at the top.
 
 A limit is a particular fact about the subject, stated beside the claim it
 limits. A sentence true of every key on every forge tells the reader nothing
@@ -248,6 +256,19 @@ review was filed under one key, babbie,” and printed under the table:
 for this checker, carries an accepting review in its record.” The reporter
 had also credited the practices Method adapts, Superpowers, to Jesse Vincent
 and Prime Radiant, and the page called them only “separately supplied”.
+The same fault cost the edition of 4 December 2026 its long view. The
+writer’s headline was “Gazette’s linking agent finds earlier stories after its
+list gains their places”. Standards’ only objection to it was that a reader
+could take “its list” for the agent’s own memory, and the repair it proposed
+was one sentence in the body saying what the list was. The finish added that
+sentence and also rewrote the headline to “Gazette’s linking
+agent finds earlier stories but leaves two known leads unlinked”, while the
+instruction repair merged on December 3 for those two leads stayed in
+paragraph 8. The closing check held the piece for the repair missing from its
+top, and the front ran with no long view. Changing the word would have kept
+the piece and its news: “Gazette’s linking agent finds earlier stories once
+the paper’s page list names their places; a new rule covers the two it
+skipped”.
 
 Gazette’s edition of 25 November 2026 led with “WeForge repairs upgrade
 faults that stopped reviewers and raised false alarms”, two faults in the
