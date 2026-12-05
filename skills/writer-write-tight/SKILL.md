@@ -1,11 +1,11 @@
 ---
 name: writer-write-tight
-description: Keep the news in view from the headline through the last sentence.
+description: Open on the strongest finding the reporting supports and keep it in view through the last sentence.
 ---
 
-# Write tight
+# Write tight around the news
 
-Keep the news in view from the headline through the last sentence.
+Open on the strongest finding the reporting supports and keep it in view through the last sentence.
 
 Decide what the reader will understand at the end and choose one idea to carry
 it. The headline is a promise the first paragraph keeps. Make the headline,
@@ -25,6 +25,18 @@ beside the claim it limits. A paragraph low in the story opening “Gazette’s
 reading finds” reads as a new discovery the page buried. The limit that
 changes its meaning stands beside it once; the other side and the wider caveats
 follow in a block of their own.
+
+When the reporting changes what makes the story worth telling, reconsider
+its opening as well as its headline. Read the proposed first paragraph
+without the headline or standfirst: does it tell the discovery that makes
+this edition different? A finding's arrival before the fifth paragraph does
+not settle whether it belongs first. Put the consequence and its decisive
+measure together before the inventory of sessions, settings or earlier
+changes. If the record shows a failure ended, that end travels with the
+failure; if it shows a release failed in use, that result travels with the
+release. Choose by what the evidence makes most consequential, not by whether
+the finding is good or bad. Move the necessary history to the question it
+answers and cut repetitions rather than pushing the news down.
 
 A lead or a long view runs as long as its news and rarely past six hundred
 words of paragraphs; count them before filing. A story that needs more says
@@ -81,20 +93,22 @@ the reporting holds a fact that answers them, a count of users, a run that
 succeeded, a repair that followed a failure, print the fact in place of the
 doubt.
 
-Wikinews ran “First beta of Windows API ‘Wine’ released” on 27 October 2005
-(Creative Commons Attribution 2.5), opening on the arrival:
-
-> After 12 years of work, the first beta version of Wine (WINE = Wine Is Not
-> an Emulator) , entitled “version 0.9”, has been released today.
-
-The second paragraph told a reader what the software does: it lets operating
-systems other than Microsoft’s run programs written for Windows. The fourth
-stated what remained as a fact about the software, once: “more work is
-expected before the final release is made”. In the same paragraph it met the
-reader’s doubt about a beta with a fact: some had already used Wine for years
-to run games and office software. A stranger learned what had arrived, what
-it was for and how far it had to go, in that order, and learned from the
-years others had spent running it what it could already do.
+Gazette's lead of 5 December 2026 reported the newspaper's return to
+Anthropic's AI with its earlier faults repaired. The reporter also found
+that every one of its fact-checker's 65 command attempts over 44 days had
+failed. The writer put that discovery in the headline and paragraph 3 but
+kept the conference's first paragraph on the third model change in 50 hours.
+The finish then established that the repaired fact-checker had run 142
+commands that morning, including a recount of the historical failures.
+Those two results belong together at the opening: “Gazette's AI fact-checker
+can now run commands after all 65 attempts in 44 days failed. On December 5
+it ran 142, including a recount of those failures.” The return to Anthropic
+and the wider repairs explain that change next. The number of early sessions
+and the chronology of model switches can follow. This keeps both the working
+repair and the unexpectedly long failure; it claims no wrong published
+count, which the reporting did not establish. The headline's stronger news
+has become the body's opening, rather than an addition beneath an opening
+written before the discovery.
 
 Below the top, a story about software drifts into the software’s workings:
 the order of its checks, the setup of its tests, the rules a script applies
