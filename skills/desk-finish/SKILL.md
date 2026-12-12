@@ -67,10 +67,13 @@ whichever way it cuts: a failure you bring into the headline brings beside it
 what the record shows was done about it, the repair merged or proposed, and a
 failure the old top named stays in the new one at its size. When a standards
 finding concerns one word of a top, change that word and keep what the top
-put in front. Standards read the top the writer filed; a top you write
-afterward is read only by the closing check, which can hold the piece
-but cannot mend it, so a new omission at the top costs the whole story its
-place. The finish is the last hand on the order of the page, and a fact moved
+put in front. Standards read the page the writer filed; a top you write
+afterward, and any sentence you add that no finding asked for, is read only
+by the closing check, which can hold the piece but cannot mend it, so a new
+omission at the top or a new name nobody explains costs the whole story its
+place. Before adding what no finding asked for, read it as the stranger
+would, and leave out what you cannot make whole in the same sentence. The
+finish is the last hand on the order of the page, and a fact moved
 down at the finish reaches no one who stops at the top.
 
 A limit is a particular fact about the subject, stated beside the claim it
@@ -133,7 +136,15 @@ proves which identity filed the record, and anyone holding a copy of the
 repository can check it; the models or people a record credits are the
 record’s own account, carried under that signature, so print each as what it
 is. A key named on the page gets its description the first time: what it
-files, and how much. When the thing adapts work made outside the forge, name
+files, and how much, “the key under which WeForge’s agents file every
+proposal on the forge”, never the forge’s own term for it. An author name
+gets the same: say whose it is wherever the record or the paper already has.
+WeForge’s agents make their commits under the owner’s Git name, pentaxis93,
+as Gazette’s December 9 lead printed it; bare, the name reads to a stranger
+as a third person who did the work, and beside a sentence about the owner it
+reads as the owner doing it by hand. Print “the owner’s Git name,
+pentaxis93”, or leave the name out. When the thing adapts work made outside
+the forge, name
 those makers too, from the record that credits them, because borrowed work is
 attributed. When the news is something a review kept, an approval granted or
 a merge made, the reader’s first question is who decided, and the record
@@ -250,25 +261,26 @@ story’s reporter, standards and the observer had each recorded that neither
 change Method merged on November 3 carries an accepting review in its record,
 one of them the Rust replacement for that same checker. The finish should
 have kept the writer’s standfirst, given the maker one sentence, “Its 359
-commits since September 15 credit pentaxis93, and every issue, proposal and
-review was filed under one key, babbie,” and printed under the table:
+commits since September 15 carry the owner’s Git name, pentaxis93, and every
+issue, proposal and review was filed under one key, babbie,” and printed
+under the table:
 “Neither change Method merged on November 3, among them the Rust replacement
 for this checker, carries an accepting review in its record.” The reporter
 had also credited the practices Method adapts, Superpowers, to Jesse Vincent
 and Prime Radiant, and the page called them only “separately supplied”.
-The same fault cost the edition of 4 December 2026 its long view. The
-writer’s headline was “Gazette’s linking agent finds earlier stories after its
-list gains their places”. Standards’ only objection to it was that a reader
-could take “its list” for the agent’s own memory, and the repair it proposed
-was one sentence in the body saying what the list was. The finish added that
-sentence and also rewrote the headline to “Gazette’s linking
-agent finds earlier stories but leaves two known leads unlinked”, while the
-instruction repair merged on December 3 for those two leads stayed in
-paragraph 8. The closing check held the piece for the repair missing from its
-top, and the front ran with no long view. Changing the word would have kept
-the piece and its news: “Gazette’s linking agent finds earlier stories once
-the paper’s page list names their places; a new rule covers the two it
-skipped”.
+A change no finding asked for cost the edition of 4 December 2026 its long
+view. Standards asked for one sentence saying what the linking agent’s “list”
+was; the finish added it and also retitled the piece “Gazette’s linking agent
+finds earlier stories but leaves two known leads unlinked”, leaving the
+December 3 repair for those two leads in paragraph 8, and the closing check
+held it. It cost the edition of 12 December 2026 its lead. Standards asked
+the finish to say what Escape Wheel’s newly public checker tests and to move
+one comparison up; the finish did both and also added, unasked, “their
+commits credit pentaxis93 as author”, on a page that never said whose name
+that is, beside a paragraph on the owner’s delegated approval. The closing
+check held the piece, and the delivered repair of a problem Gazette had led
+on twice left the front. “Their commits carry the owner’s Git name,
+pentaxis93”, or no clause at all, would have kept it.
 
 Gazette’s edition of 25 November 2026 led with “WeForge repairs upgrade
 faults that stopped reviewers and raised false alarms”, two faults in the
