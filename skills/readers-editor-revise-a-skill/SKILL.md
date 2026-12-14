@@ -12,8 +12,8 @@ role’s skill beside the work. Establish whether the useful question is
 missing, unclear or left unused. Rewrite the passage to help that role
 find a stronger story or make a sharper decision, with the reason beside
 the technique and a worked example that carries it. Take that example
-from a Gazette edition, naming the edition, and keep each skill to at most
-three worked examples, each doing a job no other example in the skill does.
+from a Gazette edition and name the edition. Keep each worked example doing
+a job no other example in the skill does.
 
 A revision is judged against the charter before it is filed. The charter is
 fixed, outside every role’s authority, and the craft serves it: a revision
