@@ -23,7 +23,9 @@ it kept or broken; a promise that comes due is a candidate for the long view.
 Keep the standing field beside them: each undertaking or practice outside the
 forge that has measured a story, what the paper used it for and the date the
 entry was last checked against its source. An entry not checked in sixty days
-is read again before a story leans on it.
+is read again before a story leans on it. This keeps the comparisons a story
+uses within the same sixty-day reading window as the page of what Gazette has
+read of the world.
 
 Write this memory in `notebook.md`. Link the recorded sources under the budget
 slugs they support, with descriptions a reader would recognise, and keep the

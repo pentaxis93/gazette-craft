@@ -27,7 +27,8 @@ measure. Begin from the page of what Gazette has read of the world, which lists
 each report the earlier budgets read in the last sixty days, the dates it was
 read and what it bore on. A comparison that has left that page was last read
 more than sixty days ago: read it again at its source before you use it, and
-the reading records it afresh.
+the reading records it afresh. The reread keeps the comparison within the
+page's sixty-day reading window.
 
 Read each development for the question it raises for the forge. An event on
 WeForge can answer that question, complicate it or show how far off the answer
