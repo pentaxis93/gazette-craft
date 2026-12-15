@@ -1,11 +1,11 @@
 ---
 name: desk-commission-the-writing
-description: Hand the writer the story at the size the budget or the reporting found.
+description: Hand the writer the story at the size the budget or the reporting found, with the fact that joins it to any piece sharing its record.
 ---
 
 # Commission the writing
 
-Hand the writer the story at the size the budget or the reporting found.
+Hand the writer the story at the size the budget or the reporting found, with the fact that joins it to any piece sharing its record.
 
 Write the commission as the story you want to run. The writer reads it as
 that story, and its headline and opening as the desk’s hypothesis, which the
@@ -27,6 +27,17 @@ what the piece shows, names the form the desk chose, gives the span of record
 and the measure it rests on, and names the lead when the piece steps back from
 the lead’s event, so the writer joins the two in one sentence and leaves the
 event to the lead.
+
+When two of the day’s pieces share a record, tell each writer what joins them
+for a reader: the fact in one piece’s record that answers, tests, causes or
+catches something in the other, with its source. A remedy one story reports
+for a loss the other counts joins them; so does an audit in one that flagged
+the event in the other. A shared file, a common origin or a delivery schedule
+only shows that two documents touch, and a reader learns nothing from it.
+Give the joining fact, not fixed words for both pages to print. A writer
+treats words the desk supplies as settled and keeps them, even when the
+reporting returns a stronger link. So say in the commission that a link the
+reporting finds replaces the desk’s.
 
 Name that thing by what it is to the reader, in the words the reader page
 says they have, so the writer starts from those words. Where the record’s own
@@ -96,3 +107,22 @@ never saw it. The record calls the reviewer a delegate, and readers following
 the project will meet that word again, so the commission says the term
 reaches the page and gives the description to print beside it: one of the
 agents the project trusts to accept changes into its code.
+
+Gazette’s edition of 15 December 2026 ran a long view on WeForge’s list of
+nine losses by its go-between agent, and an Also today story on rehearsals of
+a rewrite of how agents hand instructions to each other. The conference
+commissioned both with one sentence to print: “WeForge’s task-store plan and
+its handoff rewrite change the same agent instructions, so its implementation
+plan requires them to be delivered separately.” Its own commission had
+already named the real link, “that is the companion’s question”, and the
+long view’s reporter handed it over in a table. WeForge’s design lists as its
+fourth loss “Hows the operator spoke were carried into a brief as
+requirements”, says the task list does not catch it, and leaves it to the
+handoff rewrite. Both writers printed the schedule. The long view shortened
+the fourth loss to “Interpreting requirements”. A reader of both pieces never
+learned that the experiment answered one of the losses the long view said the
+task list could not reach. The commission should have said: “Join the pieces
+by the design’s fourth loss, the owner’s passing suggestions carried into a
+brief as requirements. The task list cannot catch it, and today’s Also today
+story reports the rewrite WeForge tested for it. The source is the design’s
+table of losses, row 4.”
