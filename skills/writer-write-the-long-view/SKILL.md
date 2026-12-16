@@ -1,11 +1,11 @@
 ---
 name: writer-write-the-long-view
-description: Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead it shares a record with.
+description: Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead and the earlier stories it shares a record with.
 ---
 
 # Write the long view
 
-Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead it shares a record with.
+Write the piece that steps back from the day so a stranger learns first what it shows, then the record that shows it, the measure that sizes it and where it stops, joined by name to the lead and the earlier stories it shares a record with.
 
 A long view’s news is what no single day shows, so its top cannot be an
 event. It opens with a plain statement of what the piece shows, in the paper’s
@@ -70,6 +70,22 @@ split one record, each tends to leave the fact that joins them to the other,
 and then neither prints it. A long view about a subject the lead does not
 touch needs no such sentence.
 
+The same holds for what the paper has already printed on the subject, an
+earlier day’s lead included. A regular reader comes to the piece carrying
+that story, and a newcomer needs it to know why the mechanism matters; it is
+usually where the stake is. Ask of each earlier story the reporter lists: what
+did it show, and what does this piece add to it or take from it? Name it in a
+sentence, with what the record joins and what it does not, beside it. A
+commission that rules out a cause, “not a claim that this caused that”,
+forbids one sentence: that one thing made the other
+happen. It does not take the earlier story off the page, and dismissing it
+(“neither establishes a shared cause”) is not a way of measuring by it. Do the
+same with a figure the paper printed that the record has since changed: the
+change is news to every reader who kept the old figure, and it goes high, with
+both dates. This cuts both ways. The earlier story may report the cost that
+gives a repair its reason, or the promise an event now keeps; either belongs
+beside the piece’s top, not out of it.
+
 Write it at the length of its news, as `write-tight` gives for the lead: as
 long as the news, rarely past six hundred words. The form the desk chose, an
 update, a situationer, a roundup, a profile, an explainer or an analysis,
@@ -114,6 +130,27 @@ both threes: the coordinator, the liaison and the upkeep agent. Named, the two
 sentences are one finding. A repair tool can restart the agent that assigns
 all the work at maximum effort with no model chosen, and the audit built to
 catch that never reads it.
+
+Gazette’s long view of 16 December 2026, “What WeForge’s agents need to know
+before spending an AI allowance”, explained a December 15 repair: the
+coordinator’s display had shown a 19:01 reading as current at 19:46. The
+reporter handed the writer two facts that gave it a stake. WeForge’s settings
+set a target of spending each subscription to about 100% by its reset, the
+owner’s decision of November 22, replacing the 95% Gazette reported on
+November 13; the reporter wrote that the target “establishes pressure to use
+paid allowance before reset”. The day before, Gazette’s lead had reported what
+chasing an expiring allowance cost: four provider moves in thirteen minutes,
+the first ending running conversations. The commission said only that the
+display must not be blamed for that interruption. The page left yesterday’s
+lead out altogether, never said the target had changed, and printed “about
+100%” in its ninth paragraph, just after a test written against a 95% target.
+Its second paragraph should have read: “WeForge’s owner wants each paid AI
+subscription spent to about 100% by its reset, up from the 95% Gazette
+reported on November 13. Yesterday’s lead showed what chasing an expiring
+allowance can cost; this repair makes sure the figure being chased is
+current. WeForge’s account does not tie its old reading to those switches.”
+That is the explainer’s reason, the repair in front, and the limit beside the
+claim it limits.
 
 Suppose, hypothetically, a long view on a forge where builds had stalled for
 two weeks reports that the third repair held. It opens: the three repairs made
