@@ -35,6 +35,18 @@ sentence that joins them. The paper’s own record measures the event on the
 forge where it happened; an outside study measures it only from a distance,
 so give the desk both, the paper’s record first.
 
+That page gives each story its headline and standfirst. The rest of what
+readers were told is in the stories themselves. A figure printed four
+paragraphs into an Also today story, under a headline about something else,
+still reached the reader. So before the hand-over offers a number or a result
+as the day’s news, open the earlier stories on that undertaking at their
+public addresses, every one the page lists for the weeks your number covers,
+and search their text for the number’s subject. The search cuts both ways. If
+the paper already printed the figure, today’s reading is a follow-up, and the
+hand-over looks for what changed since. If the paper printed a failure that
+today’s clean record ends, that ending is news readers have been waiting
+for, and the hand-over names the stories that told the failure.
+
 An interview can lead you to the right files or explain how a mechanism
 works. Follow those leads until the retained record establishes the finding.
 For a technical result, learn the version, conditions and outcome that give
@@ -123,6 +135,26 @@ in six days Gazette has reported a WeForge agent failing its work by obeying
 its instructions: on November 6 a trial agent followed the settings that
 ranked highest, and on November 7 a review kept a checker that accepted
 February 30 because the plan said so.”
+
+Gazette’s long view of 17 December 2026 ran under “WeForge measures task
+reads below a second; its modest-machine goal remains unmet”. The reporter’s
+account of what readers had been told listed the stories of November 21, 22,
+25 and 26 and December 14. It noted that WeForge’s design had recorded a
+0.82-second task read on November 22. It did not list Gazette’s Also today
+story of November 23, “WeForge cuts mail-check work after agents went without
+messages”, whose body had told readers of “a task lookup taking a median 0.82
+seconds”. Readers had had sub-second task reads for 24 days. The same
+December 16 report held something they had not had. WeForge’s five-minute
+check for stalled work, whose six-hour stoppage led Gazette on November 14
+and whose 110 failed runs in six days Gazette counted on November 21, had
+recorded no failure since November 23, none in 1,396 runs over the latest six
+days. The page named only the November 21 count. The hand-over should have
+opened: “WeForge’s check for stalled work, whose stoppage Gazette led with on
+November 14, has recorded no failure since November 23, the project’s
+December 16 report says. Task reads, below a second since Gazette reported 0.82 seconds
+on November 23, held at 0.63.” One search of the earlier stories would have
+taken a repeated figure out of the headline and put a repair that held in
+its place.
 
 Record each source a finding rests on, so anyone can check the account
 against it, and in `reporting.md` connect each consequential finding to its
