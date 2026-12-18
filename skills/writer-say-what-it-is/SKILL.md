@@ -62,6 +62,20 @@ count printed ahead of that account asks the reader to hold a number for a
 thing they cannot picture, and a reader who stops there has learned only that
 something grew.
 
+A thing made outside the forge reaches the reader the same way, with one
+fact more: who makes it. When the cause or the remedy in a story lives in a
+tool the forge took from elsewhere, such as an agent platform, a task store or a
+library, say in the sentence that brings the tool in who makes it and what
+its makers tell their users it does. The reader on the reader page may run
+the same tool, or know its maker’s name before they know WeForge’s, and that
+is how they place the event: as one team’s setting, or as something any user
+of the tool may meet. The makers’ promise is also a measure, whichever way it
+cuts. A tool that kept its promise on the forge is a credit to its makers,
+and one that broke it is news to everyone who relies on it. Attribute the
+promise to the makers, say which version the forge runs, and keep what the
+forge changed for itself beside it. Then the page neither charges the makers
+with the forge’s settings nor credits the forge with the makers’ work.
+
 John Markoff reported a computer “virus” for The New York Times News Service
 in “Computer Network Disrupted by ‘Virus’” (3 November 1988; the Times printed
 it the next day). Its first sentence told the news: a nationwide Department of
@@ -120,6 +134,26 @@ that what remains is the original. Told in that order, the news is plain: to
 fit borrowed tools to its own use, WeForge keeps edited copies of their
 files, the copies grew from 5 to 19 between 9 and 10 November, and each
 must be checked again whenever the borrowed tools are upgraded.
+
+Gazette’s edition of 18 December 2026 led with WeForge raising its
+idle-record limit to a century after its cleaner closed eighteen records,
+among them the record of its owner’s standing decisions. The seventh
+paragraph said: “The age rule comes from Gas City, the outside software
+running WeForge’s agents.” The reporter had retained Gas City’s own site,
+which calls its Beads task records “the #1 memory upgrade for your coding
+agent. Durable, structured memory”, and its about page, which names Chris
+Sells and Julian Knutsen as Gas City’s builders and Steve Yegge as the
+creator of Beads. The reporter had also read the maintenance script in the
+version WeForge runs, which closes any record left untouched for thirty days
+unless it is marked priority 0 or 1. Told with its makers, the sentence reads:
+“The rule comes from Gas City, the agent-team platform built by Chris Sells
+and Julian Knutsen, which calls its Beads task records ‘durable, structured
+memory’ for coding agents. In the version WeForge runs, its maintenance
+closes any such record left untouched for thirty days unless it is marked
+top priority. The century limit is WeForge’s own setting.” A reader who keeps
+their agents’ memory in Beads now knows whether the story is theirs. Pages on
+11 and 14 December had also told the same platform as software that acted,
+with nobody who made it.
 
 Read the story aloud, once through, to the reader on the reader page: at which
 word do they stop, and before the first number, can they say what the story’s
