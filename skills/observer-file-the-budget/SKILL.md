@@ -1,11 +1,11 @@
 ---
 name: observer-file-the-budget
-description: Give the desk the stories it can choose between, each with what happened, what readers have been told and why it matters to them, and the candidates for the long view, each with what it would show and how it is measured.
+description: Give the desk the stories it can choose between, each with what happened, what readers have been told, why it matters to them and who can stop it, and the candidates for the long view, each with what it would show and how it is measured.
 ---
 
 # File the budget
 
-Give the desk the stories it can choose between, each with what happened, what readers have been told and why it matters to them, and the candidates for the long view, each with what it would show and how it is measured.
+Give the desk the stories it can choose between, each with what happened, what readers have been told, why it matters to them and who can stop it, and the candidates for the long view, each with what it would show and how it is measured.
 
 Decide which discoveries deserve the desk’s time, then file the budget with
 `file_budget`. The tool asks of each story three questions apart.
@@ -31,6 +31,29 @@ each new development a new slug; a slug Gazette has printed belongs to the
 story it named. An earlier story the record shows was wrong needs a
 correction, which the reader’s editor files; set down what the record shows in
 `notebook.md`.
+
+When the day’s event changes what outsiders can see or use, an opening, a
+grant, a withdrawal or a move into private, read the undertaking’s stories for
+every such move in both directions, not only the ones of the day’s kind. A
+reader told yesterday that something was taken away needs to know whether
+today’s grant reaches it; a reader told of an opening needs to know what a
+withdrawal leaves. List them by date and headline, and say in a sentence what
+the day’s event covers after them. That sentence sizes the news without
+shrinking it, and it cuts the same way for a withdrawal as for a grant.
+
+Gazette’s lead of 19 December 2026, “Escape Wheel lets others adapt and sell
+its watch faces and agent instructions”, reported the owner’s licence over the
+project’s faces and the instructions its agents follow. The budget said
+readers had been told of it in the December 4 brief on downloadable packages
+and the December 13 lead on ten opened instruction packages, and the page
+printed those two. It did not list the December 9 lead, in which the writing
+rules went private, or the briefs of December 17 and 18, in which the owner
+withdrew the exercises for people and agents and agents removed twenty-two
+exercise files and the instructions that wrote them, a removal merged the day
+before the licence. The entry should have said: the grant comes a day after
+that removal and covers what the repository now holds, and the exercises and
+their instructions are not in it. The grant stays the news; the reader learns
+which instructions it reaches.
 
 Beside the day’s events, file what stands on the forge untold: an undertaking,
 a repository, a release or a way of working that exists on the forge and that
@@ -86,6 +109,26 @@ their significance on their own. Say plainly when a story matters mainly to
 the people who use the work. The evidence or reporting that would establish
 the significance is what the desk commissions from, so name the record that
 would show it and the test that could defeat it.
+
+Say beside it who set the work, who approved it and what would stop it, each
+from a record you cite. The desk copies the budget’s sentence into its
+commission and the writer prints it, so a sentence written here travels. One
+that gives a role a power because roles like it usually have one, the
+coordinator can disable it, the owner can halt it, names a control nobody
+recorded. Write what the record names and whom it names; where it names no
+one, say so, and that gap is a question for the reporter. The question cuts
+the other way too: a stop the record does name, kept by a person over agents
+who otherwise act alone, belongs in the entry beside the autonomy it limits.
+
+The budget of 19 December 2026 said of Escape Wheel’s automatic publishing
+start, “The coordinator can disable future starts.” The conference copied it
+and the brief’s draft printed it. The records said only that the setting
+turning the start on sits in the team’s configuration, and that removing it
+stops future starts but not a worker already running; none named who may
+remove it, and standards cut the sentence. It was the newsroom’s fourth such
+sentence since one first reached a page on November 14, and the first to begin
+in the budget. The entry should have said what the records said, and that no
+record names who may turn the start off.
 
 Suppose, hypothetically, a scheduling project’s repository shows one agent
 identity’s patch approved by a second agent identity and merged on October 1,
