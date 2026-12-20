@@ -21,3 +21,10 @@ or clone it without credentials from
 read-only mirror of its main branch and tags. GitHub is not the forge this
 repository is developed with: it takes no issues or pull requests. Propose a
 change, or report a problem, with a patch or an issue on Radicle.
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](LICENSE).
+weforge-commons ADR 0042 (`rad:z4AwmzGV2fgzyck7sCvy8cwNqeJpY`,
+`docs/adr/0042-weforge-commons-and-gazette-craft-take-the-mit-license-and-weforge-infra-takes-none-while-it-is-private.md`)
+records the decision and its reason.
