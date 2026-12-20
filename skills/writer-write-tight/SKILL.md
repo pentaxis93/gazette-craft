@@ -1,11 +1,11 @@
 ---
 name: writer-write-tight
-description: Open on the strongest finding the reporting supports and keep it in view through the last sentence.
+description: Open on the strongest finding the reporting supports, told as the case that happened rather than the lesson it teaches, and keep it in view through the last sentence.
 ---
 
 # Write tight around the news
 
-Open on the strongest finding the reporting supports and keep it in view through the last sentence.
+Open on the strongest finding the reporting supports, told as the case that happened rather than the lesson it teaches, and keep it in view through the last sentence.
 
 Decide what the reader will understand at the end and choose one idea to carry
 it. The headline is a promise the first paragraph keeps. Make the headline,
@@ -109,6 +109,41 @@ repair and the unexpectedly long failure; it claims no wrong published
 count, which the reporting did not establish. The headline's stronger news
 has become the body's opening, rather than an addition beneath an opening
 written before the discovery.
+
+The top of a story is where a lesson most often takes the place of its case.
+The desk writes its account of why a story matters before the reporting, so
+it is usually general: a design can miss what it was never shown, a rule can
+outlive its reason. The reporting often comes back with the instance: the
+design, the file, the refusal, the date. Read each sentence of the top and ask
+whether it names something a reader could check, a project, a date, a count or
+a result. A sentence that names none and says what can happen in general is a
+lesson. Find in the hand-over the case it generalizes and print the case in
+its place. The reader draws the lesson from the case, and believes it because
+it happened. Keep the general sentence only where the case cannot carry it,
+and then after the case. This cuts whichever way the case does: a near miss a
+repair answers, a passage restored, a release someone used.
+
+Gazette's lead of 20 December 2026, "WeForge builds a tool to track the
+reading prepared for its AI designer", said in its second paragraph: "A design
+can follow the rules it receives while overlooking the code those rules
+govern." The reporter's hand-over offered the case to replace that sentence,
+and said so. A December 16 design for Escape Wheel, the owner's watch-face and
+AI-song project, proposed working-folder names without numbers. WeForge says
+the files handed to its AI designer left out the program that accepts those
+folders, and Gazette ran that program and saw it refuse such a name. The page
+printed the case fourth, after the lesson and a paragraph of status, and its
+standfirst carried a bug the tool's own review caught before it merged. Told
+as the case, the top reads: "A December 16 design for Escape Wheel proposed
+folder names that the project's own intake program refuses; WeForge says the
+files handed to its AI designer left that program out, and Gazette ran it to
+confirm the refusal. WeForge's agents have now built a tool that lists every
+file the designer is handed and keeps a missing one on the record until a
+repair is checked." Its limit follows once: the tool merged December 19, and
+its use was not confirmed at the check just after midnight. The near miss and
+the tool that answers it stand together. Gazette's long view of 19 December
+made the same move for a repair: it opened on the public notes for the watch
+face Tincture, which kept the owner's awe at its song and dropped a day they
+had barely looked at the face, and let the changed rule follow.
 
 Below the top, a story about software drifts into the software’s workings:
 the order of its checks, the setup of its tests, the rules a script applies
