@@ -1,6 +1,6 @@
 ---
 name: reporter-establish-the-story
-description: Follow the reporting question into evidence that can support or change the headline.
+description: Follow the reporting question into evidence that can support or change the headline, including what a changed offer added as well as what it took away.
 ---
 
 # Establish the story
@@ -17,6 +17,28 @@ defeats the premise is the news, and it goes to the desk as news. Outside
 reporting, research and comparable attempts can reveal the question a
 repository’s own account leaves untouched; record each such report as the
 outlet’s own, so the page can attribute it to them.
+
+When the story is a change to what an undertaking offers, such as a
+withdrawal, a release, an opening or a closing, write two lists before the
+hand-over. The first says what a visitor could do the day before, read from
+the public page and the project’s own words as they stood that day. The
+second says what the visitor can do now. Each list carries what arrived as
+well as what left, because one day’s record often holds both. A hand-over
+that counts only one side gives the headline the wrong verb. Gazette’s
+edition of 21 December 2026 led with “Escape Wheel withdraws 26 watch-face
+downloads; the designs remain free to adapt”. The desk had asked what a
+visitor could keep before and obtain now. The reporter counted 26 packages
+before and none after. The same sources held the December 19 change that
+made Escape Wheel’s Installation page say “No face of the Wheel is in the
+library yet”, meaning Pujie’s app. They also held the December 20 decision
+recording the owner’s profile in that app with all 26 faces published.
+Before, a wearer had downloads nobody had tried on a watch and no face in
+the app. By evening every face was in the app and the downloads were gone.
+The page told the app as a route the owner chose to save work, and the
+headline carried only the loss. The lists cut the other way as readily. A
+grant or a release whose week also removed files owes the reader that
+removal in the same lists, as December 19’s licence story owed its readers
+the exercises withdrawn on December 17.
 
 Read the page of what Gazette has published twice. Read it first for the
 undertaking: what readers have been told about this project and this piece of
