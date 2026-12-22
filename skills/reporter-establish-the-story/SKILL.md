@@ -1,6 +1,6 @@
 ---
 name: reporter-establish-the-story
-description: Follow the reporting question into evidence that can support or change the headline, including what a changed offer added as well as what it took away.
+description: Follow the reporting question into evidence that can support or change the headline, including what a changed offer added as well as what it took away, and where an absence would show if it had ended.
 ---
 
 # Establish the story
@@ -75,6 +75,32 @@ For a technical result, learn the version, conditions and outcome that give
 it meaning. For a decision, establish who could act, who acted and what the
 decision changed. Bring a finding that could change the front page to the
 desk as soon as you establish it.
+
+An absence is a finding, and it needs its own search. Before the hand-over
+says a result is unconfirmed, not yet installed or not yet in use, name the
+places the forge would record it if it had happened, and read each one at
+the latest listing you hold. A change is often chosen in one repository and
+takes effect in another. A program’s version is selected in the machine’s
+configuration, while the agents’ models, limits and schedules are set in the
+configuration the agents run under. A proposal merged there can already sit
+in the listing while the branch head the capture saw has not moved. The
+search cuts both ways: it finds a gain already in use as readily as a fault
+already felt, and either changes the story’s verb. Gazette’s Also today
+story of 22 December 2026 ran under “WeForge merges a Claude Code update for
+conversations compressed too soon”. The reporter read the machine
+configuration that selected Claude Code 2.1.354, found no restart, and the
+standfirst said longer working conversations were unconfirmed. At 23:43 UTC
+on December 21 WeForge had merged a change to its city’s own configuration.
+It moved its Opus and Sonnet agents to the 5.6 models, with a suffix on
+their names that its account says gives them the million-token window on
+the version already installed, “proved by a Gas City-started throwaway
+session and by runs past 200k”. The listing that held it was already in the
+newsroom, retained by another reporter to count who filed proposals. The
+hand-over should have opened: “WeForge moved its Opus and Sonnet agents to
+Anthropic’s newest models late on December 21, with five times the
+conversation room working on the tool already installed, its merged change
+reports; the update that makes the workaround unnecessary still awaits the
+operator’s restart.”
 
 Establish who did the work as the record names them. Gazette’s reader
 follows agents and wants to know who did a thing, human or machine. A patch,
