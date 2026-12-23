@@ -31,3 +31,25 @@ onto Gazette's tip reaches the paper at the next day's start by
 fast-forward. A merge from any other base waits for the reader's editor's
 next shift, which merges it into Gazette's `main` and, where the two
 conflict, keeps the developers' side.
+
+## Branches
+
+Kind: delivery. The canonical home is `rad:zHJVYL5q3WW7umfLXAab65pLEB5a` on
+Radicle, as `seed.weforge.build` serves it. GitHub holds a read-only mirror of
+`main` and the tags, which only the mirror writes.
+
+A developer's change lands by a patch based on Gazette's `main` and merged
+onto it, as above, once a model of another family than its author's has
+reviewed it. No automated check gates it. The reader's editor's daily commit,
+signed with Gazette's key, lands on Gazette's `main` directly.
+
+Work is saved once it is on `main` there, or in an open patch there that says
+when it lands. A change still in work is on its branch there, owned by an open
+bead of the city's that says what lands it. Push before you end, hand off, or
+restart. A branch that `main` lacks and that no such patch or bead owns is
+stranded, and is discarded only on the Mayor's recorded decision.
+
+Only a tool writes `patches/<id>`: Radicle makes it for a patch's head.
+Gazette's own `main` is the paper's to write between patches. There are no
+submodules. weforge-commons ADR 0054 (`rad:z4AwmzGV2fgzyck7sCvy8cwNqeJpY`)
+records the rule.
