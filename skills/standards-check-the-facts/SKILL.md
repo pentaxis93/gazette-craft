@@ -175,3 +175,24 @@ record holds no run of it. The desk weighs that line in deciding how far the
 claim reaches, and the page carries the facts about the subject. Withdraw an
 objection when the reporting answers it. Leave the desk with a clear factual
 decision to make.
+
+A headline you offer is a new claim, and the desk is likely to print it as
+it stands. Before it goes into a finding, read every half of it, the words
+you kept as closely as the words you changed, against your other findings on
+that page and for who did what. A headline mended for one finding can carry
+the very impression another finding names, or keep a writer’s loss of the
+actor and the deed. Put the missing fact where its finding needs it, often
+the first sentence or the standfirst, and change the headline as far as the
+headline itself is wrong. Gazette’s edition of 25 December 2026 led with
+“WeForge’s owner told agents to use up an AI allowance. Then 67,000 lines of
+code and plans had to go”. The conference had written “WeForge’s AI agents
+cut 67,000 lines of code and plans after their owner said slop was
+spreading”. The writer’s headline had the agents racing and then the lines
+having to go. The first finding rightly said the owner had ordered the race,
+and offered a headline “that keeps everything else”. The second said a
+reader would believe the 67,000 lines were what the race produced, when
+nearly half were plans written before it. The offered headline still set
+the race against the 67,000, and nobody in it cut anything. The first
+sentence could carry the owner’s order, and the headline could read: “On
+their owner’s orders, WeForge’s agents raced, then cut 67,000 lines, old
+plans among them”.
