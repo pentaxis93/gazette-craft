@@ -45,6 +45,17 @@ term must reach the page because the reader will meet it again, on the forge
 or in a later story, the commission says so and gives the plain description
 to print beside it.
 
+Write a joining sentence that stays true if the other piece is held, cut or
+run on another day, since each story is checked and placed by itself. The
+fact goes in the sentence whole, with its own source, and “today’s long
+view” or “the story below” is never what a count or a claim rests on. A
+held piece that runs later has its “today” and “yesterday” turned into
+dates. Gazette’s lead of 26 December 2026 said that on Christmas night
+agents closed 20 work items, “among them four of the 14 abandoned projects
+counted in today’s long view”. The long view was held at the closing check,
+and readers were sent to a page that did not exist. “Among them four
+projects the agents gave up with the second home” needed no companion.
+
 Say whether the story is an introduction or a follow-up. An introduction
 meets readers who have heard nothing of its subject. The page of what Gazette
 has published shows when they have heard of it before; then the story is a

@@ -176,23 +176,34 @@ claim reaches, and the page carries the facts about the subject. Withdraw an
 objection when the reporting answers it. Leave the desk with a clear factual
 decision to make.
 
-A headline you offer is a new claim, and the desk is likely to print it as
-it stands. Before it goes into a finding, read every half of it, the words
-you kept as closely as the words you changed, against your other findings on
-that page and for who did what. A headline mended for one finding can carry
-the very impression another finding names, or keep a writer’s loss of the
-actor and the deed. Put the missing fact where its finding needs it, often
-the first sentence or the standfirst, and change the headline as far as the
-headline itself is wrong. Gazette’s edition of 25 December 2026 led with
-“WeForge’s owner told agents to use up an AI allowance. Then 67,000 lines of
-code and plans had to go”. The conference had written “WeForge’s AI agents
-cut 67,000 lines of code and plans after their owner said slop was
-spreading”. The writer’s headline had the agents racing and then the lines
-having to go. The first finding rightly said the owner had ordered the race,
-and offered a headline “that keeps everything else”. The second said a
-reader would believe the 67,000 lines were what the race produced, when
-nearly half were plans written before it. The offered headline still set
-the race against the 67,000, and nobody in it cut anything. The first
-sentence could carry the owner’s order, and the headline could read: “On
+Any words you offer in a finding are a new claim, a headline, a sentence or
+a table’s cell alike, and the desk is likely to print them as they stand.
+Before they go into a finding, check them as you would a writer’s. Read every
+half, the words you kept as closely as the words you changed, against your
+other findings and against every other sentence on the page that speaks of
+the same things, and for who did what. Then go behind the label. A closing
+note, a title or a commit subject that calls a thing someone’s does not say
+who wrote, chose or approved it; read the fullest record of each item the
+words cover. Where the record bears out some members of a group and not
+others, offer words that say which.
+
+Gazette’s edition of 25 December 2026 led with “WeForge’s owner told agents
+to use up an AI allowance. Then 67,000 lines of code and plans had to go”. A
+first finding offered a headline to carry the owner’s order. A second finding
+on the same page said a reader would believe the race produced the 67,000
+lines, when nearly half were plans written before it, and the offered
+headline still set the race against that figure. Nobody in it cut anything.
+The first sentence could carry the order, and the headline could read: “On
 their owner’s orders, WeForge’s agents raced, then cut 67,000 lines, old
 plans among them”.
+
+On 26 December a long view counted finished projects later undone, four of
+them versions of one home page. A first finding asked the page to call all
+four the owner’s own words, on the strength of closing notes naming the third
+“the operator’s draft” and the fourth “the operator’s door draft”. The page’s
+own third paragraph said the fourth was a draft the owner had rejected and an
+agent had offered back as liked. The finish added the words as asked, the
+closing check found them false, and the edition ran with no long view. The
+finding could have offered what the record held: “Four of the eight were
+versions of one home page; the first two were the owner’s own words, used as
+written.”
